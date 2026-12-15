@@ -128,3 +128,15 @@ class DecemberFixesTests(APITestCase):
         self.assertTrue(n.title.startswith('Not approved'), n.title)
         self.assertNotIn('It’s live now', n.message)
         self.assertTrue(Product.objects.filter(id=p.id).exists())
+
+    def test_approved_removal_says_removed(self):
+        shop = User.objects.create_user(username='sh2', email='sh2@t.local', password='x', role='shop_manager')
+        cat = ProductCategory.objects.create(key='minerals', name='Calcium')
+        self.client.force_authenticate(shop)
+        self.assertEqual(self.client.delete(f'/api/admin/shop/categories/{cat.id}/').status_code, 202)
+        self.client.force_authenticate(self.admin)
+        cr = self.client.get('/api/admin/approvals/').data['results'][0]
+        self.assertEqual(self.client.post(f"/api/admin/approvals/{cr['id']}/approve/", {}, format='json').status_code, 200)
+        n = Notification.objects.filter(recipient=shop).latest('id')
+        self.assertTrue(n.title.startswith('Removed'), n.title)
+        self.assertNotIn('live now', n.message)

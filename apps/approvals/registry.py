@@ -201,7 +201,12 @@ def _tell_submitter(cr, k, obj, approved):
         return
     note = f' Note: {cr.review_note}' if cr.review_note else ''
     note_ar = f' ملاحظة: {cr.review_note}' if cr.review_note else ''
-    if approved:
+    if approved and cr.kind == 'delete':
+        # A removal is not "live": say plainly that it's gone (or hidden, when it was still in use).
+        title = bi(f'Removed: {cr.summary}', f'تمت الإزالة: {cr.summary}')
+        body = bi(f'The gym approved removing your {k.label.lower()}. Members no longer see it.{note}',
+                  f'وافق النادي على إزالة {k.label_ar}. لم يعد ظاهرًا للأعضاء.{note_ar}')
+    elif approved:
         title = bi(f'Approved: {cr.summary}', f'تمت الموافقة: {cr.summary}')
         body = bi(f'The gym approved your {k.label.lower()}. It’s live now.{note}',
                   f'وافق النادي على {k.label_ar}. أصبح ظاهرًا الآن.{note_ar}')

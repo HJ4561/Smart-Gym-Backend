@@ -14,6 +14,7 @@ MODEL = Path(__file__).resolve().parent / 'face_models' / 'face_detection_yunet_
 MODEL_SHA256 = '8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4'
 
 MIN_FACE_SCORE = 0.8      # YuNet confidence — same as the gate
+DETECT_SIDE = 640         # YuNet misses faces bigger than a few hundred px: look for them in a copy this size
 MIN_FACE_PX = 110         # face box width; SFace aligns faces to 112 px, smaller loses detail
 OTHER_FACE_SHARE = 0.25   # a second face at least a quarter the size of the main one counts
 EDGE_PX = 4               # a face box touching the border is cut off
@@ -65,10 +66,18 @@ def find_faces(img):
     detector = _get_detector()
     bgr = cv2.cvtColor(np.asarray(img.convert('RGB')), cv2.COLOR_RGB2BGR)
     h, w = bgr.shape[:2]
-    detector.setInputSize((w, h))
-    _, faces = detector.detect(bgr)
+    # A phone or webcam photo with the face filling it holds a face far bigger than YuNet's anchors, which then
+    # finds nothing ("no face"). Detect on a copy at most DETECT_SIDE px and scale the rows back to this photo.
+    scale = min(1.0, DETECT_SIDE / max(h, w))
+    small = cv2.resize(bgr, (max(1, round(w * scale)), max(1, round(h * scale))), interpolation=cv2.INTER_AREA)         if scale < 1 else bgr
+    sh, sw = small.shape[:2]
+    detector.setInputSize((sw, sh))
+    _, faces = detector.detect(small)
     if faces is None:
         return [], bgr
+    if scale < 1:
+        faces = faces.copy()
+        faces[:, :14] /= scale            # box (x, y, w, h) and the five landmarks; column 14 is the score
     return sorted(faces, key=lambda f: f[2] * f[3], reverse=True), bgr
 
 

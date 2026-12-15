@@ -114,12 +114,19 @@ class FaceEngine:
         self.recognizer = cv2.FaceRecognizerSF.create(paths['recognizer'], '')
 
     def detect(self, img):
-        """Return YuNet face rows (largest first), or an empty list."""
+        """Return YuNet face rows (largest first, in img's pixels), or an empty list."""
+        # YuNet misses faces bigger than a few hundred px (a large signup photo): look in a copy at most 640 px.
         h, w = img.shape[:2]
-        self.detector.setInputSize((w, h))
-        _, faces = self.detector.detect(img)
+        scale = min(1.0, 640 / max(h, w))
+        small = cv2.resize(img, (max(1, round(w * scale)), max(1, round(h * scale))), interpolation=cv2.INTER_AREA)             if scale < 1 else img
+        sh, sw = small.shape[:2]
+        self.detector.setInputSize((sw, sh))
+        _, faces = self.detector.detect(small)
         if faces is None:
             return []
+        if scale < 1:
+            faces = faces.copy()
+            faces[:, :14] /= scale        # box and landmarks back to img's pixels; column 14 is the score
         return sorted(faces, key=lambda f: f[2] * f[3], reverse=True)
 
     def embed(self, img, face):
