@@ -73,7 +73,7 @@ class AccountEmailTests(TestCase):
         msg = mail.outbox[-1]
         self.assertEqual(msg.subject, 'سمارت جيم — بيانات الدخول إلى بوابة المدربين')
         self.assertIn('بصفة مدرب', msg.body)
-        self.assertIn('/coach/login', msg.body)
+        self.assertIn('/login', msg.body)
         self.assertIsNone(staff_ops._invite(self.user('en', 'manager'), self.staff))
         self.assertEqual(mail.outbox[-1].subject, 'Smart Gym — your admin sign-in')
 

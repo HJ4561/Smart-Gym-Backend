@@ -31,7 +31,7 @@ logger = logging.getLogger(__name__)
 STAFF_ROLES = ['admin', 'manager', 'trainer', 'nutritionist', 'receptionist', 'shop_manager']
 PORTAL_ROLES = {'admin', 'manager'}             # the admin console
 SIGN_IN_ROLES = set(STAFF_ROLES)                # every role has its own portal
-LOGIN_PATH = {'admin': '/admin/login', 'manager': '/admin/login', 'trainer': '/coach/login'}   # others: /staff/login
+LOGIN_PATH = '/login'          # one sign-in page for every role; it opens the right portal
 PORTAL_NAMES = {'trainer': ('coach portal', 'بوابة المدربين'), 'nutritionist': ('nutritionist portal', 'بوابة أخصائي التغذية'),
                 'receptionist': ('front desk portal', 'بوابة الاستقبال'), 'shop_manager': ('shop portal', 'بوابة المتجر')}
 ROLE_LABELS = dict(User.ROLE_CHOICES)
@@ -102,7 +102,7 @@ def _invite(u, staff, reset=False):
     from apps.accounts.two_factor import forget_devices
     forget_devices(u)
     portal, portal_ar = PORTAL_NAMES.get(u.role, ('admin', 'لوحة الإدارة'))
-    link = f'{member_portal_url()}{LOGIN_PATH.get(u.role, "/staff/login")}'
+    link = f'{member_portal_url()}{LOGIN_PATH}'
     intro = (f'Your Smart Gym {portal} password was reset.' if reset
              else f'You’ve been added to the Smart Gym team as {ROLE_LABELS.get(u.role, u.role)}.')
     try:

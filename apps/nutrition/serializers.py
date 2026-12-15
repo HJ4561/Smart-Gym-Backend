@@ -113,6 +113,70 @@ class MealLogSerializer(serializers.ModelSerializer):
             'logged_at', 'logged_date',
         ]
         read_only_fields = ['id', 'logged_at', 'logged_date']
+        extra_kwargs = {
+            'meal_type': {'error_messages': {'required': 'Choose which meal this is.',
+                                             'invalid_choice': 'Choose which meal this is.',
+                                             'blank': 'Choose which meal this is.'}},
+            'description': {'error_messages': {'required': 'Say what you ate (at least 2 characters).',
+                                               'blank': 'Say what you ate (at least 2 characters).',
+                                               'max_length': 'Keep it under 200 characters.'}},
+        }
+
+    # field → (lowest, highest, whole number?, message when outside); a real meal stays within these.
+    LIMITS = {
+        'calories': (1, 5000, True, 'Calories: enter a whole number from 1 to 5000.'),
+        'protein_g': (0, 500, False, 'Protein: enter 0–500 g.'),
+        'carbs_g': (0, 1000, False, 'Carbs: enter 0–1000 g.'),
+        'fats_g': (0, 500, False, 'Fat: enter 0–500 g.'),
+    }
+
+    def to_internal_value(self, data):
+        errors, clean = {}, {}
+        if not self.partial and 'calories' not in data:
+            errors['calories'] = 'Enter the calories of this meal.'
+        for field, (lo, hi, whole, message) in self.LIMITS.items():
+            if field not in data:
+                continue
+            raw = str(data.get(field) if data.get(field) is not None else '').strip()
+            if raw == '':
+                if field == 'calories':
+                    errors[field] = 'Enter the calories of this meal.'
+                else:
+                    clean[field] = 0
+                continue
+            try:
+                value = float(raw)
+            except ValueError:
+                errors[field] = message
+                continue
+            if value != value or not lo <= value <= hi or (whole and value != int(value)):
+                errors[field] = message
+            elif not whole and round(value, 1) != value:
+                errors[field] = 'Use at most one decimal (e.g. 22.5).'
+            else:
+                clean[field] = int(value) if whole else value
+        merged = {k: data.get(k) for k in data.keys()}
+        merged.update(clean)
+        try:
+            values = super().to_internal_value(merged)
+        except serializers.ValidationError as exc:
+            if isinstance(exc.detail, dict):
+                exc.detail.update({k: [v] for k, v in errors.items()})
+            raise
+        if errors:
+            raise serializers.ValidationError(errors)
+        return values
+
+    def validate_description(self, value):
+        text = ' '.join(str(value or '').split())
+        if len(text) < 2:
+            raise serializers.ValidationError('Say what you ate (at least 2 characters).')
+        return text
+
+    def validate(self, attrs):
+        if not self.partial and 'calories' not in attrs:
+            raise serializers.ValidationError({'calories': 'Enter the calories of this meal.'})
+        return attrs
 
 
 # ============================================

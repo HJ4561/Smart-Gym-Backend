@@ -336,7 +336,7 @@ class CoachPortalTests(Base):
                                                   'role': 'trainer'}, format='json')
         self.assertEqual(r.status_code, 201, r.data)
         self.assertTrue(TrainerProfile.objects.filter(user__email='k@t.local').exists())
-        self.assertIn('/coach/login', mail.outbox[-1].body)
+        self.assertIn('/login', mail.outbox[-1].body)
         t = TrainerProfile.objects.create(user=User.objects.create_user(username='z', email='z@t.local', role='member'),
                                           title='Coach')
         p = self.client.post(f'/api/admin/trainers/{t.id}/portal-access/', {'password': 'Another-Pass-9'}, format='json')

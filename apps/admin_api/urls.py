@@ -34,6 +34,7 @@ urlpatterns = [
     path('machines/stats/', machines_ops.machine_stats, name='machine-stats'),
     path('machines/categories/', machines_ops.machine_categories, name='machine-categories'),
     path('machines/<int:exercise_id>/', machines_ops.machine_update, name='machine-update'),
+    path('machines/<int:exercise_id>/image/', machines_ops.machine_image, name='machine-image'),
     path('machines/<int:exercise_id>/regenerate-qr/', machines_ops.regenerate_qr, name='regenerate-qr'),
     path('machines/<int:exercise_id>/videos/', machines_ops.machine_videos, name='machine-videos'),
     path('machine-videos/<int:video_id>/', machines_ops.machine_video_detail, name='machine-video-detail'),

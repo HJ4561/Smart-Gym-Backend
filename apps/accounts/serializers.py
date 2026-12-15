@@ -118,6 +118,16 @@ class ProfileUpdateSerializer(serializers.ModelSerializer):
             'avatar', 'date_of_birth',
         ]
 
+    def validate_avatar(self, value):
+        """A profile photo: JPEG, PNG or WebP, under 4 MB (the same rules as every other upload)."""
+        if value is None:
+            return value
+        if value.size > 4 * 1024 * 1024:
+            raise serializers.ValidationError('Image must be under 4 MB.')
+        if getattr(value, 'content_type', None) not in ('image/jpeg', 'image/png', 'image/webp'):
+            raise serializers.ValidationError('Use a JPEG, PNG or WebP image.')
+        return value
+
     def validate(self, attrs):
         from types import SimpleNamespace
         from apps.core.validators import apply_person_fields

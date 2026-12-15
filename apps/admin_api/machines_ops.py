@@ -10,7 +10,8 @@ from decimal import Decimal, InvalidOperation
 from django.db.models import Count, ProtectedError, Q
 from django.shortcuts import get_object_or_404
 from django.utils import timezone
-from rest_framework.decorators import api_view, permission_classes
+from rest_framework.decorators import api_view, parser_classes, permission_classes
+from rest_framework.parsers import FormParser, MultiPartParser
 from rest_framework.response import Response
 
 from apps.core.i18n import read_ar, with_ar
@@ -161,6 +162,21 @@ def machines(request):
     ex.save()
     logger.info('Machine %s (%s) added by %s', ex.name, ex.qr_tag_id, request.user.email)
     return Response(_row(ex), status=201)
+
+
+@api_view(['POST'])
+@permission_classes([IsAdminUser])
+@parser_classes([MultiPartParser, FormParser])
+def machine_image(request, exercise_id):
+    """POST /api/admin/machines/<id>/image/ multipart {image} — the machine's photo (JPEG, PNG or WebP, under 4 MB)."""
+    from .catalog_ops import _save_image
+    ex = get_object_or_404(Exercise, id=exercise_id)
+    url, err = _save_image(request, 'machines')
+    if err:
+        return Response({'image': [err]}, status=400)
+    ex.image_url = url
+    ex.save(update_fields=['image_url'])
+    return Response(_row(ex))
 
 
 @api_view(['PATCH', 'DELETE'])

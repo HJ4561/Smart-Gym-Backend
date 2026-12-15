@@ -334,5 +334,5 @@ def add_scan(member, data):
     notify(member, 'nutrition', bi('New body scan result', 'نتيجة فحص جسم جديدة'),
            bi(f'Body fat {s.body_fat_percent}% · lean mass {s.lean_mass_kg} kg.',
               f'نسبة الدهون {s.body_fat_percent}% · الكتلة العضلية {s.lean_mass_kg} كجم.'),
-           icon='monitor_weight', action_label='See results', action_path='/dashboard/nutritionists')
+           icon='monitor_weight', action_label='See results', action_path='/dashboard/profile')   # body scans are on the member's profile
     return Response(_scan_row(s), status=201)

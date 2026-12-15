@@ -101,8 +101,9 @@ def me(request):
     GET  /api/auth/me/  → return current user
     PATCH /api/auth/me/ → update current user profile
     """
+    ctx = {'request': request}          # photo links come back as full addresses
     if request.method == 'GET':
-        return Response(UserSerializer(request.user).data)
+        return Response(UserSerializer(request.user, context=ctx).data)
 
     serializer = ProfileUpdateSerializer(
         request.user,
@@ -111,7 +112,7 @@ def me(request):
     )
     if serializer.is_valid():
         serializer.save()
-        return Response(UserSerializer(request.user).data)
+        return Response(UserSerializer(request.user, context=ctx).data)
     return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
 
 
@@ -243,7 +244,7 @@ def reset_password(request):
     from .two_factor import forget_devices
     forget_devices(user)
     ratelimit.clear('login_email', user.email.lower())     # a locked-out user can sign in again
-    login_path = {'admin': '/admin/login', 'manager': '/admin/login', 'trainer': '/coach/login'}.get(user.role, '/login')
+    login_path = '/login'          # one sign-in page for every role; it opens the right portal
     return Response({'detail': 'Password changed. You can sign in now.', 'login_path': login_path})
 
 

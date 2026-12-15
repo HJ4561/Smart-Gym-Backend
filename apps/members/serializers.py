@@ -25,7 +25,7 @@ class MembershipSerializer(serializers.ModelSerializer):
         fields = [
             'id', 'plan', 'status', 'start_date', 'expiry_date',
             'auto_renew', 'is_frozen', 'frozen_until',
-            'pass_id', 'nfc_token',
+            'pass_id', 'nfc_token', 'iqama_number',
             'lifetime_value', 'total_check_ins',
             'days_remaining', 'time_remaining', 'member_name',
             'id_verified_at', 'needs_first_visit_check',

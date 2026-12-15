@@ -1,4 +1,5 @@
 from rest_framework import status
+from django.db.models import Q
 from rest_framework.decorators import api_view, permission_classes
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
@@ -142,7 +143,8 @@ def payment_summary(request):
 
     settled = transactions.filter(status='settled')
     pending = transactions.filter(status='pending')
-    refunded = transactions.filter(status='refunded')
+    # A refund is its own (negative) ledger entry of type "refund"; older data may mark the payment "refunded".
+    refunded = transactions.filter(Q(transaction_type='refund') | Q(status='refunded'))
 
     total_spent = sum(t.amount for t in settled if t.amount > 0)
     pending_amount = sum(t.amount for t in pending)

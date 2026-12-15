@@ -7,6 +7,15 @@ apps.core.tests.test_messages fails when a new English message has no Arabic her
 """
 
 MESSAGES = {
+    'Choose which meal this is.': 'اختر نوع الوجبة.',
+    'Say what you ate (at least 2 characters).': 'اكتب ما تناولته (حرفان على الأقل).',
+    'Keep it under 200 characters.': 'اجعله أقل من 200 حرف.',
+    'Calories: enter a whole number from 1 to 5000.': 'السعرات: أدخل رقمًا صحيحًا من 1 إلى 5000.',
+    'Protein: enter 0–500 g.': 'البروتين: أدخل من 0 إلى 500 جم.',
+    'Carbs: enter 0–1000 g.': 'الكربوهيدرات: أدخل من 0 إلى 1000 جم.',
+    'Fat: enter 0–500 g.': 'الدهون: أدخل من 0 إلى 500 جم.',
+    'Use at most one decimal (e.g. 22.5).': 'استخدم منزلة عشرية واحدة على الأكثر (مثل 22.5).',
+    'Enter the calories of this meal.': 'أدخل سعرات هذه الوجبة.',
     'A facility can last 1 to {0} months (your plan length).': 'يمكن أن تمتد المرافق من شهر إلى {0} أشهر (مدة باقتك).',
     'A list of short texts.': 'قائمة من نصوص قصيرة.',
     'A member with this name is already registered. If that’s you, sign in to the member portal; otherwise add your middle or family name.':
