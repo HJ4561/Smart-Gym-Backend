@@ -37,7 +37,7 @@ class DecemberFixesTests(APITestCase):
     def test_new_female_site_is_the_female_gym(self):
         request = RequestFactory().get('/', HTTP_ORIGIN='https://smart-gym-female.vercel.app')
         self.assertEqual(sides.side_of_request(request), 'female')
-        request = RequestFactory().get('/', HTTP_ORIGIN='https://female-smart-gym.vercel.app')
+        request = RequestFactory().get('/', HTTP_ORIGIN='https://smart-gym-female.vercel.app/')
         self.assertEqual(sides.side_of_request(request), 'female')
         request = RequestFactory().get('/', HTTP_ORIGIN='https://gym-member-and-admin.vercel.app')
         self.assertEqual(sides.side_of_request(request), 'male')

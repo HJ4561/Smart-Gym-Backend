@@ -3,7 +3,7 @@ Two gyms, one backend: the male side and the female side. Every account and ever
 side, and nobody ever sees the other side's data.
 
 How a request gets its side (SideMiddleware, then SideJWTAuthentication):
-  1. the website it comes from (Origin / Referer): https://female-smart-gym.vercel.app → female,
+  1. the website it comes from (Origin / Referer): https://smart-gym-female.vercel.app → female,
      the male portal and public website → male; an `X-Gym-Side` header works for non-browser clients
      (the entrance script)
   2. once signed in, the account's own side — and an account can't be used from the other side's website

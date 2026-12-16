@@ -7,7 +7,7 @@ from apps.members.models import MembershipPlan
 from apps.shop.models import ProductCategory
 
 User = get_user_model()
-FEMALE = 'https://female-smart-gym.vercel.app'
+FEMALE = 'https://smart-gym-female.vercel.app'
 MALE = 'https://gym-member-and-admin.vercel.app'
 PASSWORD = 'Str0ng-Passw0rd!'
 
