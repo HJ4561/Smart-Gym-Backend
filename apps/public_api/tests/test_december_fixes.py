@@ -140,3 +140,34 @@ class DecemberFixesTests(APITestCase):
         n = Notification.objects.filter(recipient=shop).latest('id')
         self.assertTrue(n.title.startswith('Removed'), n.title)
         self.assertNotIn('live now', n.message)
+
+
+class FemaleSiteContentTests(APITestCase):
+    """The female website's texts and images are its own, edited in the female admin."""
+    FEMALE = {'HTTP_ORIGIN': 'https://smart-gym-female.vercel.app'}
+    MALE = {'HTTP_ORIGIN': 'https://smart-gym-three.vercel.app'}
+
+    def test_each_gym_gets_its_own_site_content(self):
+        female = self.client.get('/api/public/site-content/', **self.FEMALE).data
+        male = self.client.get('/api/public/site-content/', **self.MALE).data
+        self.assertIn('home.homeHero.titleLines.0', female['texts'])
+        self.assertNotIn('home.homeHero.titleLines.0', male['texts'])
+        self.assertTrue(male['texts'])
+        self.assertTrue(set(male['texts']).isdisjoint({'ct.contactHero.tag', 'svc.servicesHero.title'}))
+        row = female['texts']['ct.contactHero.tag']
+        self.assertEqual(row['en'], 'Contact & Concierge')
+        self.assertTrue(row['ar'])
+        self.assertTrue(any(k.startswith('home.') for k in female['images']))
+
+    def test_female_admin_edits_the_female_site(self):
+        from apps.core import sides
+        with sides.using_side('female'):
+            admin = User.objects.create_user(username='fa', email='fa@t.local', password='x', role='admin')
+        self.client.force_authenticate(admin)
+        pages = self.client.get('/api/admin/site-content/pages/', **self.FEMALE).data
+        self.assertIn('mem', [p['page'] for p in pages])
+        r = self.client.patch('/api/admin/site-content/texts/ct.contactHero.tag/', {'en': 'Talk to us', 'ar': 'تواصلي معنا'},
+                              format='json', **self.FEMALE)
+        self.assertEqual(r.status_code, 200, r.data)
+        female = self.client.get('/api/public/site-content/', **self.FEMALE).data
+        self.assertEqual(female['texts']['ct.contactHero.tag']['en'], 'Talk to us')

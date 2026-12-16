@@ -1,6 +1,8 @@
 """
 Seed site texts and image slots from seed/texts.json and seed/images.json
-(exported from the public site's src/i18n/strings.js and its IMG constants).
+(exported from the public site's src/i18n/strings.js and its IMG constants) for the male gym, and from
+seed/female_texts.json and seed/female_images.json (exported from the female site's text modules by its
+src/i18n/siteContent.js) for the female gym. Each gym has its own website, so its own slots.
 
 Safe to run repeatedly: new slots are added; for existing slots the shipped
 defaults are refreshed, and the live value follows them only if an admin
@@ -19,19 +21,31 @@ def _image_label(key, page):
     return f"{PAGES.get(page, page)} — {rest.replace('.', ' ').replace('_', ' ')}"
 
 
-def seed(SiteText, SiteImage):
-    """Takes the model classes so a data migration can pass historical models."""
-    texts = json.loads((SEED_DIR / 'texts.json').read_text(encoding='utf-8'))
-    images = json.loads((SEED_DIR / 'images.json').read_text(encoding='utf-8'))
-    stats = {'texts_added': 0, 'texts_refreshed': 0, 'images_added': 0, 'images_refreshed': 0}
+SEED_FILES = {'male': ('texts.json', 'images.json'), 'female': ('female_texts.json', 'female_images.json')}
 
-    existing = {t.key: t for t in SiteText.objects.all()}
+
+def seed(SiteText, SiteImage, side='male'):
+    """Takes the model classes so a data migration can pass historical models. Seeds one gym's website."""
+    text_file, image_file = SEED_FILES[side]
+    texts = json.loads((SEED_DIR / text_file).read_text(encoding='utf-8'))
+    images = json.loads((SEED_DIR / image_file).read_text(encoding='utf-8'))
+    stats = {'texts_added': 0, 'texts_refreshed': 0, 'images_added': 0, 'images_refreshed': 0}
+    # _base_manager: every row of this side, whatever side the current request belongs to. Migrations from before
+    # the two gyms pass models without a side: everything was the male gym then.
+    has_side = any(f.name == 'side' for f in SiteText._meta.get_fields())
+    side_kw = {'side': side} if has_side else {}
+    if not has_side and side != 'male':
+        return stats
+    texts_qs = SiteText._base_manager.filter(**side_kw)
+    images_qs = SiteImage._base_manager.filter(**side_kw)
+
+    existing = {t.key: t for t in texts_qs}
     new_rows = []
     for row in texts:
         obj = existing.get(row['key'])
         if obj is None:
             new_rows.append(SiteText(key=row['key'], page=row['page'], en=row['en'], ar=row['ar'],
-                                     default_en=row['en'], default_ar=row['ar']))
+                                     default_en=row['en'], default_ar=row['ar'], **side_kw))
             continue
         if (obj.default_en, obj.default_ar) == (row['en'], row['ar']):
             continue
@@ -44,13 +58,13 @@ def seed(SiteText, SiteImage):
     SiteText.objects.bulk_create(new_rows, batch_size=500)
     stats['texts_added'] = len(new_rows)
 
-    existing = {i.key: i for i in SiteImage.objects.all()}
+    existing = {i.key: i for i in images_qs}
     for row in images:
         obj = existing.get(row['key'])
         if obj is None:
-            SiteImage.objects.create(key=row['key'], page=row['page'],
-                                     label=_image_label(row['key'], row['page']),
-                                     default_url=row['default_url'])
+            SiteImage._base_manager.create(key=row['key'], page=row['page'], **side_kw,
+                                           label=_image_label(row['key'], row['page']),
+                                           default_url=row['default_url'])
             stats['images_added'] += 1
         elif obj.default_url != row['default_url']:
             obj.default_url = row['default_url']

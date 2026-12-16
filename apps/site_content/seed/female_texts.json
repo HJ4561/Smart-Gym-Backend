@@ -1,0 +1,5084 @@
+[
+ {
+  "key": "ct.contactHero.tag",
+  "page": "ct",
+  "en": "Contact & Concierge",
+  "ar": "التواصل والاستقبال"
+ },
+ {
+  "key": "ct.contactHero.title",
+  "page": "ct",
+  "en": "Let's get you started.",
+  "ar": "لنبدأ معكِ."
+ },
+ {
+  "key": "ct.contactHero.highlight",
+  "page": "ct",
+  "en": "get you started.",
+  "ar": "لنبدأ معكِ."
+ },
+ {
+  "key": "ct.contactHero.description",
+  "page": "ct",
+  "en": "Have a question or ready to experience our private women-only sanctuary? Reach out directly or reserve your complimentary first workout session. Our female concierge team is here for you.",
+  "ar": "لديكِ سؤال أو مستعدة لتجربة ملاذنا النسائي الخاص؟ تواصلي معنا مباشرة أو احجزي أول جلسة تدريب مجانية. فريق الاستقبال النسائي هنا من أجلك."
+ },
+ {
+  "key": "ct.contactHero.pills.0.label",
+  "page": "ct",
+  "en": "100% Female Concierge",
+  "ar": "خدمة عملاء نسائية 100%"
+ },
+ {
+  "key": "ct.contactHero.pills.1.label",
+  "page": "ct",
+  "en": "Zero Sales Pressure",
+  "ar": "بلا ضغط للبيع"
+ },
+ {
+  "key": "ct.contactHero.pills.2.label",
+  "page": "ct",
+  "en": "Instant WhatsApp Support",
+  "ar": "دعم فوري عبر واتساب"
+ },
+ {
+  "key": "ct.contactHero.imageAlt",
+  "page": "ct",
+  "en": "Smiling woman choosing an outfit at a row of private yellow lockers",
+  "ar": "امرأة مبتسمة تختار ملابسها أمام صف من الخزائن الصفراء الخاصة"
+ },
+ {
+  "key": "ct.contactHero.overlayTitle",
+  "page": "ct",
+  "en": "Concierge Desk Live",
+  "ar": "مكتب الاستقبال متاح الآن"
+ },
+ {
+  "key": "ct.contactHero.overlayCaption",
+  "page": "ct",
+  "en": "Open 7 days a week",
+  "ar": "مفتوح 7 أيام في الأسبوع"
+ },
+ {
+  "key": "ct.contactForm.tag",
+  "page": "ct",
+  "en": "Complimentary Discovery Visit",
+  "ar": "زيارة تعريفية مجانية"
+ },
+ {
+  "key": "ct.contactForm.title",
+  "page": "ct",
+  "en": "Book your free trial",
+  "ar": "احجزي تجربتك المجانية"
+ },
+ {
+  "key": "ct.contactForm.description",
+  "page": "ct",
+  "en": "Reserve a 1-day pass + complimentary InBody 570 biometric scan.",
+  "ar": "احجزي تصريحًا ليوم واحد + فحص InBody 570 مجاني."
+ },
+ {
+  "key": "ct.contactForm.topicLabel",
+  "page": "ct",
+  "en": "Inquiry Domain / Department",
+  "ar": "مجال الاستفسار / القسم"
+ },
+ {
+  "key": "ct.contactForm.subtopicLabel",
+  "page": "ct",
+  "en": "Sub-Topic",
+  "ar": "الموضوع الفرعي"
+ },
+ {
+  "key": "ct.contactForm.topics.0.label",
+  "page": "ct",
+  "en": "Membership",
+  "ar": "العضوية"
+ },
+ {
+  "key": "ct.contactForm.topics.0.apiValue",
+  "page": "ct",
+  "en": "MEMBERSHIP",
+  "ar": "العضوية"
+ },
+ {
+  "key": "ct.contactForm.topics.0.subtopics.0.label",
+  "page": "ct",
+  "en": "Tiers & Upgrades",
+  "ar": "المستويات والترقيات"
+ },
+ {
+  "key": "ct.contactForm.topics.0.subtopics.1.label",
+  "page": "ct",
+  "en": "Freezes & Travel Holds",
+  "ar": "التجميد وإيقاف السفر"
+ },
+ {
+  "key": "ct.contactForm.topics.0.subtopics.2.label",
+  "page": "ct",
+  "en": "Guest Passes",
+  "ar": "تصاريح الضيوف"
+ },
+ {
+  "key": "ct.contactForm.topics.0.subtopics.3.label",
+  "page": "ct",
+  "en": "Corporate Fleet Licensing",
+  "ar": "ترخيص للشركات"
+ },
+ {
+  "key": "ct.contactForm.topics.1.label",
+  "page": "ct",
+  "en": "Biometrics",
+  "ar": "القياسات الحيوية"
+ },
+ {
+  "key": "ct.contactForm.topics.1.apiValue",
+  "page": "ct",
+  "en": "BIOMETRICS",
+  "ar": "القياسات الحيوية"
+ },
+ {
+  "key": "ct.contactForm.topics.1.subtopics.0.label",
+  "page": "ct",
+  "en": "Sensor Pairing",
+  "ar": "اقتران المستشعر"
+ },
+ {
+  "key": "ct.contactForm.topics.1.subtopics.1.label",
+  "page": "ct",
+  "en": "Pass / Iris Issues",
+  "ar": "مشاكل البطاقة / القزحية"
+ },
+ {
+  "key": "ct.contactForm.topics.1.subtopics.2.label",
+  "page": "ct",
+  "en": "Telemetry Data Export",
+  "ar": "تصدير بيانات القياس"
+ },
+ {
+  "key": "ct.contactForm.topics.1.subtopics.3.label",
+  "page": "ct",
+  "en": "Hardware Serials",
+  "ar": "الأرقام التسلسلية للأجهزة"
+ },
+ {
+  "key": "ct.contactForm.topics.2.label",
+  "page": "ct",
+  "en": "Private Coach",
+  "ar": "مدربة خاصة"
+ },
+ {
+  "key": "ct.contactForm.topics.2.apiValue",
+  "page": "ct",
+  "en": "PRIVATE COACH",
+  "ar": "مدربة خاصة"
+ },
+ {
+  "key": "ct.contactForm.topics.2.subtopics.0.label",
+  "page": "ct",
+  "en": "Private Coaching Match",
+  "ar": "مطابقة التدريب الخاص"
+ },
+ {
+  "key": "ct.contactForm.topics.2.subtopics.1.label",
+  "page": "ct",
+  "en": "Program Audit",
+  "ar": "تدقيق البرامج"
+ },
+ {
+  "key": "ct.contactForm.topics.2.subtopics.2.label",
+  "page": "ct",
+  "en": "Small Group Sessions",
+  "ar": "جلسات مجموعات صغيرة"
+ },
+ {
+  "key": "ct.contactForm.topics.3.label",
+  "page": "ct",
+  "en": "Billing & Ops",
+  "ar": "الفوترة والتشغيل"
+ },
+ {
+  "key": "ct.contactForm.topics.3.apiValue",
+  "page": "ct",
+  "en": "BILLING & OPS",
+  "ar": "الفوترة والتشغيل"
+ },
+ {
+  "key": "ct.contactForm.topics.3.subtopics.0.label",
+  "page": "ct",
+  "en": "Invoice Query",
+  "ar": "استعلام الفاتورة"
+ },
+ {
+  "key": "ct.contactForm.topics.3.subtopics.1.label",
+  "page": "ct",
+  "en": "Payment Methods",
+  "ar": "طرق الدفع"
+ },
+ {
+  "key": "ct.contactForm.topics.3.subtopics.2.label",
+  "page": "ct",
+  "en": "Refund Status",
+  "ar": "حالة الاسترداد"
+ },
+ {
+  "key": "ct.contactForm.topics.3.subtopics.3.label",
+  "page": "ct",
+  "en": "Arena Slot Billing",
+  "ar": "احتساب حجز الملعب"
+ },
+ {
+  "key": "ct.contactForm.times.0.label",
+  "page": "ct",
+  "en": "Morning (7 AM - 11 AM)",
+  "ar": "الصباح (7 ص - 11 ص)"
+ },
+ {
+  "key": "ct.contactForm.times.1.label",
+  "page": "ct",
+  "en": "Afternoon (11 AM - 4 PM)",
+  "ar": "بعد الظهر (11 ص - 4 م)"
+ },
+ {
+  "key": "ct.contactForm.times.2.label",
+  "page": "ct",
+  "en": "Evening (4 PM - 11 PM)",
+  "ar": "المساء (4 م - 11 م)"
+ },
+ {
+  "key": "ct.contactForm.submitLabel",
+  "page": "ct",
+  "en": "Confirm Free Trial Booking",
+  "ar": "تأكيد حجز التجربة المجانية"
+ },
+ {
+  "key": "ct.contactForm.privacy",
+  "page": "ct",
+  "en": "Your information is 100% private and protected. We strictly respect female privacy.",
+  "ar": "معلوماتك خاصة ومحمية 100%. نحترم خصوصية المرأة بصرامة."
+ },
+ {
+  "key": "ct.contactResultText.success",
+  "page": "ct",
+  "en": "Thank you! Our concierge will contact you shortly to confirm your free trial.",
+  "ar": "شكرًا لكِ! سيتواصل معكِ فريق الاستقبال قريبًا لتأكيد تجربتك المجانية."
+ },
+ {
+  "key": "ct.contactResultText.error",
+  "page": "ct",
+  "en": "We could not send your request right now. Please try WhatsApp or call us.",
+  "ar": "تعذر إرسال طلبك الآن. جربي واتساب أو اتصلي بنا."
+ },
+ {
+  "key": "ct.contactResultText.rateLimited",
+  "page": "ct",
+  "en": "You have sent several requests already. Please try again later or reach us on WhatsApp.",
+  "ar": "أرسلتِ عدة طلبات بالفعل. حاولي لاحقًا أو تواصلي معنا عبر واتساب."
+ },
+ {
+  "key": "ct.contactMap.mapTitle",
+  "page": "ct",
+  "en": "SMARTGYM studio location on Google Maps",
+  "ar": "موقع استوديو سمارت جيم على خرائط Google"
+ },
+ {
+  "key": "ct.contactMap.directionsLabel",
+  "page": "ct",
+  "en": "Open the studio in Google Maps",
+  "ar": "فتح الاستوديو في خرائط Google"
+ },
+ {
+  "key": "ct.contactFaq.tag",
+  "page": "ct",
+  "en": "Frequently asked questions",
+  "ar": "الأسئلة الشائعة"
+ },
+ {
+  "key": "ct.contactFaq.title",
+  "page": "ct",
+  "en": "Everything you need to know.",
+  "ar": "كل ما تحتاجين معرفته."
+ },
+ {
+  "key": "ct.contactFaq.highlight",
+  "page": "ct",
+  "en": "need to know.",
+  "ar": "تحتاجين معرفته."
+ },
+ {
+  "key": "ct.contactFaq.items.0.question",
+  "page": "ct",
+  "en": "Where is the gym located and is it women-only?",
+  "ar": "أين يقع النادي وهل هو للنساء فقط؟"
+ },
+ {
+  "key": "ct.contactFaq.items.0.answer",
+  "page": "ct",
+  "en": "We are in the An-Nuzha district of Al Kharj, on Imam Muhammad bin Abdulwahhab Street next to Al-Birr Charity Society. The gym is exclusively for women, so you can train in complete privacy.",
+  "ar": "نحن في حي النزهة بالخرج، على شارع الإمام محمد بن عبدالوهاب بجوار جمعية البر الخيرية. النادي مخصص للنساء فقط، فتتدربين بخصوصية تامة."
+ },
+ {
+  "key": "ct.contactFaq.items.1.question",
+  "page": "ct",
+  "en": "Do I need to book a trial pass in advance?",
+  "ar": "هل أحتاج إلى حجز تصريح تجربة مسبقًا؟"
+ },
+ {
+  "key": "ct.contactFaq.items.1.answer",
+  "page": "ct",
+  "en": "Yes, to preserve our intimate environment and adhere to strict security protocols, all trial guests must book their spot at least 2 hours prior to arrival.",
+  "ar": "نعم، للحفاظ على بيئتنا الخاصة والالتزام ببروتوكولات الأمان، يجب على كل ضيفة تجربة حجز مكانها قبل وصولها بساعتين على الأقل."
+ },
+ {
+  "key": "ct.contactFaq.items.2.question",
+  "page": "ct",
+  "en": "What should I bring to my first trial session?",
+  "ar": "ماذا أحضر لأول جلسة تجريبية؟"
+ },
+ {
+  "key": "ct.contactFaq.items.2.answer",
+  "page": "ct",
+  "en": "Just bring comfortable workout attire and athletic training shoes. We provide complimentary digital lockers, Dyson hair styling tools, organic shower amenities, chilled electrolyte towels, and infused water.",
+  "ar": "أحضري فقط ملابس رياضية مريحة وحذاء رياضيًا. نوفر خزائن رقمية مجانية، أدوات تصفيف Dyson، مستلزمات استحمام عضوية، مناشف إلكتروليت باردة، ومياه منكهة."
+ },
+ {
+  "key": "ct.contactFaq.items.3.question",
+  "page": "ct",
+  "en": "What are your opening hours?",
+  "ar": "ما ساعات العمل؟"
+ },
+ {
+  "key": "ct.contactFaq.items.3.answer",
+  "page": "ct",
+  "en": "We are open every day: Saturday 11:00 AM – 11:00 PM, Sunday – Wednesday 7:00 AM – 11:00 PM, Thursday 7:00 AM – 10:00 PM, Friday 3:00 PM – 11:00 PM.",
+  "ar": "نفتح كل يوم: السبت 11:00 ص – 11:00 م، الأحد – الأربعاء 7:00 ص – 11:00 م، الخميس 7:00 ص – 10:00 م، الجمعة 3:00 م – 11:00 م."
+ },
+ {
+  "key": "ct.contactCta.tag",
+  "page": "ct",
+  "en": "Direct Head Coach Access",
+  "ar": "تواصل مباشر مع المدربة الرئيسية"
+ },
+ {
+  "key": "ct.contactCta.title",
+  "page": "ct",
+  "en": "Your stronger self is one message away.",
+  "ar": "نسختك الأقوى على بعد رسالة واحدة."
+ },
+ {
+  "key": "ct.contactCta.description",
+  "page": "ct",
+  "en": "Have specific questions about personal training, membership freeze, or privacy protocols? Speak directly with our Head Coach today.",
+  "ar": "لديكِ أسئلة محددة عن التدريب الشخصي أو تجميد العضوية أو بروتوكولات الخصوصية؟ تحدثي مباشرة مع المدربة الرئيسية اليوم."
+ },
+ {
+  "key": "ct.contactCta.ctaLabel",
+  "page": "ct",
+  "en": "Chat With Us on WhatsApp",
+  "ar": "راسلينا على واتساب"
+ },
+ {
+  "key": "ct.contactChips.label",
+  "page": "ct",
+  "en": "Contact details and opening hours",
+  "ar": "بيانات التواصل وساعات العمل"
+ },
+ {
+  "key": "ct.contactChips.items.0.caption",
+  "page": "ct",
+  "en": "Phone & WhatsApp",
+  "ar": "الهاتف وواتساب"
+ },
+ {
+  "key": "ct.contactChips.items.1.caption",
+  "page": "ct",
+  "en": "WhatsApp",
+  "ar": "واتساب"
+ },
+ {
+  "key": "ct.contactChips.items.2.caption",
+  "page": "ct",
+  "en": "Email",
+  "ar": "البريد الإلكتروني"
+ },
+ {
+  "key": "ct.contactChips.items.3.caption",
+  "page": "ct",
+  "en": "Saturday",
+  "ar": "السبت"
+ },
+ {
+  "key": "ct.contactChips.items.4.caption",
+  "page": "ct",
+  "en": "Sunday – Wednesday",
+  "ar": "الأحد – الأربعاء"
+ },
+ {
+  "key": "ct.contactChips.items.5.caption",
+  "page": "ct",
+  "en": "Thursday",
+  "ar": "الخميس"
+ },
+ {
+  "key": "ct.contactChips.items.6.caption",
+  "page": "ct",
+  "en": "Friday",
+  "ar": "الجمعة"
+ },
+ {
+  "key": "ct.contactChips.items.7.caption",
+  "page": "ct",
+  "en": "Find Us",
+  "ar": "موقعنا"
+ },
+ {
+  "key": "cta.ctaBannerText.contactLabel",
+  "page": "cta",
+  "en": "Contact Us",
+  "ar": "تواصلي معنا"
+ },
+ {
+  "key": "cta.ctaBannerText.panelTitle",
+  "page": "cta",
+  "en": "Speak with our team",
+  "ar": "تحدثي مع فريقنا"
+ },
+ {
+  "key": "cta.ctaBannerText.panelCaption",
+  "page": "cta",
+  "en": "Our women-only concierge is happy to help.",
+  "ar": "فريق الاستقبال النسائي سعيد بمساعدتك."
+ },
+ {
+  "key": "cta.ctaBannerText.perksLabel",
+  "page": "cta",
+  "en": "Studio promises",
+  "ar": "وعود الاستوديو"
+ },
+ {
+  "key": "cta.ctaBannerText.perks.0.label",
+  "page": "cta",
+  "en": "Women-only studio",
+  "ar": "استوديو نسائي"
+ },
+ {
+  "key": "cta.ctaBannerText.perks.1.label",
+  "page": "cta",
+  "en": "Free trial pass",
+  "ar": "تصريح تجربة مجاني"
+ },
+ {
+  "key": "cta.ctaBannerText.perks.2.label",
+  "page": "cta",
+  "en": "No lock-in contracts",
+  "ar": "بلا عقود ملزمة"
+ },
+ {
+  "key": "fac.facilitiesHero.tag",
+  "page": "fac",
+  "en": "About & Facilities",
+  "ar": "نبذة والمرافق"
+ },
+ {
+  "key": "fac.facilitiesHero.title",
+  "page": "fac",
+  "en": "Built for women. Designed to perform.",
+  "ar": "صُمم للنساء. صُمم للأداء."
+ },
+ {
+  "key": "fac.facilitiesHero.highlight",
+  "page": "fac",
+  "en": "Designed to perform.",
+  "ar": "صُمم للأداء."
+ },
+ {
+  "key": "fac.facilitiesHero.description",
+  "page": "fac",
+  "en": "A bespoke 100% private, temperature-controlled fitness sanctuary engineered exclusively for female physiological strength, psychological comfort, and holistic well-being.",
+  "ar": "ملاذ لياقة خاص 100% ومكيّف بعناية، مصمم حصريًا لقوة المرأة الجسدية وراحتها النفسية وصحتها الشاملة."
+ },
+ {
+  "key": "fac.facilitiesHero.pills.0.label",
+  "page": "fac",
+  "en": "100% Zero Prying Eyes",
+  "ar": "خصوصية تامة 100%"
+ },
+ {
+  "key": "fac.facilitiesHero.pills.1.label",
+  "page": "fac",
+  "en": "Biometric Female Access Only",
+  "ar": "دخول بالقياسات الحيوية للنساء فقط"
+ },
+ {
+  "key": "fac.facilitiesHero.pills.2.label",
+  "page": "fac",
+  "en": "Hospital-Grade Air Filtration",
+  "ar": "تنقية هواء بمستوى المستشفيات"
+ },
+ {
+  "key": "fac.facilitiesHero.imageAlt",
+  "page": "fac",
+  "en": "Free-weights area with dumbbell racks, benches and mirrors on the SMARTGYM floor",
+  "ar": "منطقة الأوزان الحرة مع رفوف الدمبلز والمقاعد والمرايا في صالة سمارت جيم"
+ },
+ {
+  "key": "fac.facilitiesHero.overlayTitle",
+  "page": "fac",
+  "en": "An-Nuzha Studio Open",
+  "ar": "استوديو النزهة مفتوح"
+ },
+ {
+  "key": "fac.facilitiesHero.overlayCaption",
+  "page": "fac",
+  "en": "Al Kharj, Saudi Arabia",
+  "ar": "الخرج، المملكة العربية السعودية"
+ },
+ {
+  "key": "fac.facilitiesStory.tag",
+  "page": "fac",
+  "en": "Our story",
+  "ar": "قصتنا"
+ },
+ {
+  "key": "fac.facilitiesStory.title",
+  "page": "fac",
+  "en": "Why we built SmartGym.",
+  "ar": "لماذا أنشأنا سمارت جيم."
+ },
+ {
+  "key": "fac.facilitiesStory.highlight",
+  "page": "fac",
+  "en": "SmartGym.",
+  "ar": "سمارت جيم."
+ },
+ {
+  "key": "fac.facilitiesStory.imageAlt",
+  "page": "fac",
+  "en": "Modern gym floor with dumbbell racks, treadmills, stability balls and a sprint track",
+  "ar": "صالة نادٍ عصرية مع رفوف الدمبلز وأجهزة المشي وكرات التوازن ومضمار الركض"
+ },
+ {
+  "key": "fac.facilitiesStory.badgeTitle",
+  "page": "fac",
+  "en": "Established 2021",
+  "ar": "تأسس 2021"
+ },
+ {
+  "key": "fac.facilitiesStory.badgeText",
+  "page": "fac",
+  "en": "Over 1,200 women empowered to lift heavy and live pain-free.",
+  "ar": "أكثر من 1,200 امرأة تمكّنّ من رفع أوزان ثقيلة والعيش بلا ألم."
+ },
+ {
+  "key": "fac.facilitiesStory.paragraphs.0",
+  "page": "fac",
+  "en": "For too long, women in Saudi Arabia faced compromises: co-ed gyms with uncomfortable gazes, overcrowded \"ladies hours\" slotted at inconvenient afternoon timings, or poorly equipped basements offering little more than pink cardio machines. We believed that women deserved far better.",
+  "ar": "لفترة طويلة، واجهت النساء في المملكة العربية السعودية تنازلات: نوادٍ مختلطة بنظرات غير مريحة، وأوقات نسائية مزدحمة في ساعات غير مناسبة، أو أقبية سيئة التجهيز لا تقدم أكثر من أجهزة كارديو وردية. آمنّا أن المرأة تستحق أفضل من ذلك بكثير."
+ },
+ {
+  "key": "fac.facilitiesStory.paragraphs.1",
+  "page": "fac",
+  "en": "SMARTGYM was intentionally founded in An-Nuzha, Al Kharj as an unapologetic, sanctuary-first environment. We designed a pristine architectural space where women can unroll their prayer mats, train in sports bras or workout abayas, master proper barbell biomechanics, and experience a world-class holistic wellness standard without reservation.",
+  "ar": "تأسس سمارت جيم عمدًا في النزهة بالخرج كبيئة ملاذ أولًا دون تنازلات. صممنا مساحة معمارية نقية تستطيع فيها المرأة فرش سجادة صلاتها، والتدرب بملابس رياضية أو بعباءة رياضية، وإتقان الأداء الصحيح بالبار، وتجربة معيار عالمي للعافية الشاملة دون أي تحفظ."
+ },
+ {
+  "key": "fac.facilitiesWhy.tag",
+  "page": "fac",
+  "en": "Why women-only",
+  "ar": "لماذا نادٍ نسائي"
+ },
+ {
+  "key": "fac.facilitiesWhy.title",
+  "page": "fac",
+  "en": "Uncompromised sanctuary for your peace of mind.",
+  "ar": "ملاذ لا يُساوم على راحة بالك."
+ },
+ {
+  "key": "fac.facilitiesWhy.highlight",
+  "page": "fac",
+  "en": "peace of mind.",
+  "ar": "راحة البال."
+ },
+ {
+  "key": "fac.facilitiesWhy.items.0.title",
+  "page": "fac",
+  "en": "Complete Privacy",
+  "ar": "خصوصية تامة"
+ },
+ {
+  "key": "fac.facilitiesWhy.items.0.text",
+  "page": "fac",
+  "en": "Double-glazed frosted architectural smart-glass, zero street-level visibility, and a secluded underground car park elevator straight into reception.",
+  "ar": "زجاج ذكي معتم مزدوج، دون أي رؤية من الشارع، ومصعد مستقل من موقف سيارات سفلي مباشرة إلى الاستقبال."
+ },
+ {
+  "key": "fac.facilitiesWhy.items.0.label",
+  "page": "fac",
+  "en": "Verified Discretion",
+  "ar": "خصوصية موثقة"
+ },
+ {
+  "key": "fac.facilitiesWhy.items.1.title",
+  "page": "fac",
+  "en": "No Male Staff or Visitors",
+  "ar": "لا موظفين أو زوار رجال"
+ },
+ {
+  "key": "fac.facilitiesWhy.items.1.text",
+  "page": "fac",
+  "en": "A 100% all-female crew. Certified trainers, physical therapists, housekeeping, operations managers, and electrical technical support are strictly female.",
+  "ar": "طاقم نسائي 100%: مدربات معتمدات، أخصائيات علاج طبيعي، فريق النظافة، مديرات التشغيل والدعم الفني جميعهن من النساء."
+ },
+ {
+  "key": "fac.facilitiesWhy.items.1.label",
+  "page": "fac",
+  "en": "100% Female Operated",
+  "ar": "تشغيل نسائي 100%"
+ },
+ {
+  "key": "fac.facilitiesWhy.items.2.title",
+  "page": "fac",
+  "en": "No-Judgment Environment",
+  "ar": "بيئة خالية من الأحكام"
+ },
+ {
+  "key": "fac.facilitiesWhy.items.2.text",
+  "page": "fac",
+  "en": "A warm, body-positive sanctuary. Whether lifting in an abaya, workout hijab, or sports tank, every member is celebrated and completely at ease.",
+  "ar": "ملاذ دافئ يحتفي بكل الأجسام. سواء تمرنتِ بالعباءة أو بحجاب رياضي أو بقميص رياضي، فكل عضوة مرحب بها ومرتاحة تمامًا."
+ },
+ {
+  "key": "fac.facilitiesWhy.items.2.label",
+  "page": "fac",
+  "en": "Safe Sisterhood",
+  "ar": "أخوية آمنة"
+ },
+ {
+  "key": "fac.facilitiesWhy.items.3.title",
+  "page": "fac",
+  "en": "Safe Timings for Everyone",
+  "ar": "أوقات آمنة للجميع"
+ },
+ {
+  "key": "fac.facilitiesWhy.items.3.text",
+  "page": "fac",
+  "en": "Open seven days a week with late evening hours. No restrictive time slots; train before morning rounds, during school hours, or after work.",
+  "ar": "مفتوح سبعة أيام في الأسبوع حتى ساعات المساء المتأخرة. بلا أوقات مقيدة؛ تدربي قبل الصباح أو أثناء ساعات المدرسة أو بعد العمل."
+ },
+ {
+  "key": "fac.facilitiesWhy.items.3.label",
+  "page": "fac",
+  "en": "Open 7 Days a Week",
+  "ar": "مفتوح 7 أيام في الأسبوع"
+ },
+ {
+  "key": "fac.facilitiesZones.tag",
+  "page": "fac",
+  "en": "What's inside",
+  "ar": "ما بداخله"
+ },
+ {
+  "key": "fac.facilitiesZones.title",
+  "page": "fac",
+  "en": "8 Dedicated zones engineered for focus and recovery.",
+  "ar": "8 مناطق مخصصة مصممة للتركيز والاستشفاء."
+ },
+ {
+  "key": "fac.facilitiesZones.highlight",
+  "page": "fac",
+  "en": "focus and recovery.",
+  "ar": "للتركيز والاستشفاء."
+ },
+ {
+  "key": "fac.facilitiesZones.liveTitle",
+  "page": "fac",
+  "en": "Explore the facilities of our studio.",
+  "ar": "اكتشفي مرافق الاستوديو."
+ },
+ {
+  "key": "fac.facilitiesZones.loading",
+  "page": "fac",
+  "en": "Loading facilities...",
+  "ar": "جارٍ تحميل المرافق..."
+ },
+ {
+  "key": "fac.facilitiesZones.locationLabel",
+  "page": "fac",
+  "en": "Location",
+  "ar": "الموقع"
+ },
+ {
+  "key": "fac.facilitiesZones.filters.0.label",
+  "page": "fac",
+  "en": "All Zones",
+  "ar": "كل المناطق"
+ },
+ {
+  "key": "fac.facilitiesZones.filters.1.label",
+  "page": "fac",
+  "en": "Training",
+  "ar": "التدريب"
+ },
+ {
+  "key": "fac.facilitiesZones.filters.2.label",
+  "page": "fac",
+  "en": "Recovery & Spa",
+  "ar": "الاستشفاء والسبا"
+ },
+ {
+  "key": "fac.facilitiesZones.items.0.title",
+  "page": "fac",
+  "en": "Strength Zone",
+  "ar": "منطقة القوة"
+ },
+ {
+  "key": "fac.facilitiesZones.items.0.text",
+  "page": "fac",
+  "en": "Custom Olympic barbells, calibrated bumper plates, ergonomic dumbells up to 35kg, and pelvic-friendly hip thrust stations.",
+  "ar": "بارات أولمبية مخصصة، أقراص مطاطية معايرة، دمبلز مريحة حتى 35 كجم، ومحطات دفع ورك مريحة للحوض."
+ },
+ {
+  "key": "fac.facilitiesZones.items.0.tag",
+  "page": "fac",
+  "en": "Female Anthropometrics",
+  "ar": "قياسات جسم المرأة"
+ },
+ {
+  "key": "fac.facilitiesZones.items.0.alt",
+  "page": "fac",
+  "en": "Pilates reformer with tower frame on a warm wooden studio floor",
+  "ar": "جهاز بيلاتس ريفورمر بإطار برج على أرضية استوديو خشبية دافئة"
+ },
+ {
+  "key": "fac.facilitiesZones.items.1.title",
+  "page": "fac",
+  "en": "Cardio Zone",
+  "ar": "منطقة الكارديو"
+ },
+ {
+  "key": "fac.facilitiesZones.items.1.text",
+  "page": "fac",
+  "en": "Low-impact Woodway treadmills, Concept2 rowers, ski-ergs, and elliptical trainers with personal biometric displays.",
+  "ar": "أجهزة مشي Woodway منخفضة التأثير، أجهزة تجديف Concept2، أجهزة تزلج، وأجهزة إليبتيكال بشاشات قياس حيوية شخصية."
+ },
+ {
+  "key": "fac.facilitiesZones.items.1.tag",
+  "page": "fac",
+  "en": "Low Joint Impact",
+  "ar": "تأثير منخفض على المفاصل"
+ },
+ {
+  "key": "fac.facilitiesZones.items.1.alt",
+  "page": "fac",
+  "en": "Concept2 rowers and ski-ergs beside a weights shelf",
+  "ar": "أجهزة تجديف Concept2 وأجهزة تزلج بجانب رف الأوزان"
+ },
+ {
+  "key": "fac.facilitiesZones.items.2.title",
+  "page": "fac",
+  "en": "Group Class Studio",
+  "ar": "استوديو الحصص الجماعية"
+ },
+ {
+  "key": "fac.facilitiesZones.items.2.text",
+  "page": "fac",
+  "en": "Sprung hardwood aerobic flooring, ambient dimmable lighting, and acoustic surround sound for high-energy sessions.",
+  "ar": "أرضية خشبية مرنة للتمارين الهوائية، إضاءة محيطة قابلة للتعتيم، وصوت محيطي عازل لجلسات عالية الطاقة."
+ },
+ {
+  "key": "fac.facilitiesZones.items.2.tag",
+  "page": "fac",
+  "en": "Acoustic Absorptive",
+  "ar": "عازل للصوت"
+ },
+ {
+  "key": "fac.facilitiesZones.items.2.alt",
+  "page": "fac",
+  "en": "Two girls practising gymnastics on a sunlit sprung hardwood floor",
+  "ar": "فتاتان تمارسان الجمباز على أرضية خشبية مرنة مشمسة"
+ },
+ {
+  "key": "fac.facilitiesZones.items.3.title",
+  "page": "fac",
+  "en": "Yoga & Stretch Room",
+  "ar": "غرفة اليوغا والتمدد"
+ },
+ {
+  "key": "fac.facilitiesZones.items.3.text",
+  "page": "fac",
+  "en": "Calming warm-toned zen sanctuary with cork mats, bolsters, wall ropes, and medical-grade aromatherapy diffusers.",
+  "ar": "ملاذ هادئ بألوان دافئة مع حصائر فلين ووسائد وحبال جدارية وموزعات عطرية طبية."
+ },
+ {
+  "key": "fac.facilitiesZones.items.3.tag",
+  "page": "fac",
+  "en": "Mindful Alignment",
+  "ar": "المحاذاة الواعية"
+ },
+ {
+  "key": "fac.facilitiesZones.items.3.alt",
+  "page": "fac",
+  "en": "Women stretching on mats in a wood-panelled group class",
+  "ar": "نساء يتمددن على الحصائر في حصة جماعية بجدران خشبية"
+ },
+ {
+  "key": "fac.facilitiesZones.items.4.title",
+  "page": "fac",
+  "en": "Private Changing Rooms",
+  "ar": "غرف تبديل خاصة"
+ },
+ {
+  "key": "fac.facilitiesZones.items.4.text",
+  "page": "fac",
+  "en": "Individual lockable dressing cubicles, premium Dyson hair styling stations, and organic body products for complete seclusion.",
+  "ar": "غرف تبديل فردية مقفلة، محطات تصفيف Dyson فاخرة، ومنتجات عضوية للعناية بالجسم لخصوصية تامة."
+ },
+ {
+  "key": "fac.facilitiesZones.items.4.tag",
+  "page": "fac",
+  "en": "Dyson Hair Suites",
+  "ar": "أجنحة تصفيف Dyson"
+ },
+ {
+  "key": "fac.facilitiesZones.items.4.alt",
+  "page": "fac",
+  "en": "Woman choosing an outfit at a row of private yellow lockers",
+  "ar": "امرأة تختار ملابسها أمام صف من الخزائن الصفراء الخاصة"
+ },
+ {
+  "key": "fac.facilitiesZones.items.5.title",
+  "page": "fac",
+  "en": "Showers & Spa",
+  "ar": "الاستحمام والسبا"
+ },
+ {
+  "key": "fac.facilitiesZones.items.5.text",
+  "page": "fac",
+  "en": "Rainfall shower heads, eucalyptus steam room, plush organic Egyptian cotton towel service, and keypad lockers.",
+  "ar": "رؤوس دش مطرية، غرفة بخار بالأوكالبتوس، خدمة مناشف قطن مصري عضوي فاخرة، وخزائن برمز."
+ },
+ {
+  "key": "fac.facilitiesZones.items.5.tag",
+  "page": "fac",
+  "en": "Eucalyptus Steam",
+  "ar": "بخار الأوكالبتوس"
+ },
+ {
+  "key": "fac.facilitiesZones.items.5.alt",
+  "page": "fac",
+  "en": "Woman relaxing with a towel after a workout",
+  "ar": "امرأة تسترخي بمنشفة بعد التمرين"
+ },
+ {
+  "key": "fac.facilitiesZones.items.6.title",
+  "page": "fac",
+  "en": "Recovery & Relaxation",
+  "ar": "الاستشفاء والاسترخاء"
+ },
+ {
+  "key": "fac.facilitiesZones.items.6.text",
+  "page": "fac",
+  "en": "Normatec pneumatic compression boots, percussion therapy guns, infrared sauna, and quiet herbal tea lounge.",
+  "ar": "أحذية ضغط Normatec، مسدسات تدليك، ساونا بالأشعة تحت الحمراء، وصالة هادئة للشاي العشبي."
+ },
+ {
+  "key": "fac.facilitiesZones.items.6.tag",
+  "page": "fac",
+  "en": "Infrared & Therapy",
+  "ar": "الأشعة تحت الحمراء والعلاج"
+ },
+ {
+  "key": "fac.facilitiesZones.items.6.alt",
+  "page": "fac",
+  "en": "Woman stretching her legs on a mat by a bright window",
+  "ar": "امرأة تمدد ساقيها على حصيرة بجانب نافذة مشرقة"
+ },
+ {
+  "key": "fac.facilitiesZones.items.7.title",
+  "page": "fac",
+  "en": "Juice Bar & Fuel Station",
+  "ar": "بار العصائر ومحطة الطاقة"
+ },
+ {
+  "key": "fac.facilitiesZones.items.7.text",
+  "page": "fac",
+  "en": "Fresh cold-pressed green juices, plant & grass-fed whey protein shakes, electrolyte coolers, and artisanal espresso.",
+  "ar": "عصائر خضراء طازجة معصورة على البارد، مخفوقات بروتين نباتي وبروتين مصل من أبقار مرعية، مشروبات إلكتروليت، وإسبريسو حرفي."
+ },
+ {
+  "key": "fac.facilitiesZones.items.7.tag",
+  "page": "fac",
+  "en": "Clean Nutrition",
+  "ar": "تغذية صحية"
+ },
+ {
+  "key": "fac.facilitiesZones.items.7.alt",
+  "page": "fac",
+  "en": "Juice bar counter with a fresh orange juice dispenser and healthy snacks",
+  "ar": "كاونتر بار العصائر مع موزع عصير برتقال طازج ووجبات خفيفة صحية"
+ },
+ {
+  "key": "fac.facilitiesEquipment.tag",
+  "page": "fac",
+  "en": "Engineering",
+  "ar": "الهندسة"
+ },
+ {
+  "key": "fac.facilitiesEquipment.title",
+  "page": "fac",
+  "en": "World-Class Equipment. Zero Compromise.",
+  "ar": "معدات عالمية المستوى. دون تنازلات."
+ },
+ {
+  "key": "fac.facilitiesEquipment.highlight",
+  "page": "fac",
+  "en": "Zero Compromise.",
+  "ar": "دون تنازلات."
+ },
+ {
+  "key": "fac.facilitiesEquipment.text",
+  "page": "fac",
+  "en": "Generic gyms buy equipment built for male proportions. SMARTGYM curates machines with tailored angles, narrower grips, and hip support to protect your joints while you progress.",
+  "ar": "النوادي العامة تشتري معدات مصممة لأجسام الرجال. سمارت جيم تختار أجهزة بزوايا مخصصة ومقابض أضيق ودعم للورك لحماية مفاصلك أثناء تقدمك."
+ },
+ {
+  "key": "fac.facilitiesEquipment.imageAlt",
+  "page": "fac",
+  "en": "Strength machines, plate-loaded benches and dumbbell racks on the gym floor",
+  "ar": "أجهزة قوة ومقاعد محمّلة بالأقراص ورفوف دمبلز في صالة النادي"
+ },
+ {
+  "key": "fac.facilitiesEquipment.imageBadge",
+  "page": "fac",
+  "en": "Calibrated for Female Biomechanics",
+  "ar": "مُعاير لميكانيكا جسم المرأة"
+ },
+ {
+  "key": "fac.facilitiesEquipment.points.0",
+  "page": "fac",
+  "en": "Custom-calibrated resistance stacks suited to female hip, knee, and shoulder biomechanics.",
+  "ar": "أوزان مقاومة معايرة لتناسب ميكانيكا الورك والركبة والكتف لدى المرأة."
+ },
+ {
+  "key": "fac.facilitiesEquipment.points.1",
+  "page": "fac",
+  "en": "Padded hip-thrust benches and glute-specific machines with non-slip lumbar bracing.",
+  "ar": "مقاعد دفع ورك مبطنة وأجهزة مخصصة للأرداف مع دعم قطني مانع للانزلاق."
+ },
+ {
+  "key": "fac.facilitiesEquipment.points.2",
+  "page": "fac",
+  "en": "InBody 570 body-composition scanners synced to our app.",
+  "ar": "أجهزة InBody 570 لتحليل تركيب الجسم متزامنة مع تطبيقنا."
+ },
+ {
+  "key": "fac.facilitiesTeam.tag",
+  "page": "fac",
+  "en": "Our team",
+  "ar": "فريقنا"
+ },
+ {
+  "key": "fac.facilitiesTeam.title",
+  "page": "fac",
+  "en": "Led by our certified female specialists.",
+  "ar": "بقيادة أخصائياتنا المعتمدات."
+ },
+ {
+  "key": "fac.facilitiesTeam.highlight",
+  "page": "fac",
+  "en": "certified female specialists.",
+  "ar": "أخصائياتنا المعتمدات."
+ },
+ {
+  "key": "fac.facilitiesTeam.subtitle",
+  "page": "fac",
+  "en": "Our coaches hold premier global credentials (CSCS, ACE, ISSA, STOTT Pilates) and specialize in women's physiology, pre/post-natal recovery, and endocrine wellness.",
+  "ar": "تحمل مدرباتنا أرقى الاعتمادات العالمية (CSCS، ACE، ISSA، STOTT Pilates) ويتخصصن في فسيولوجيا المرأة والتعافي قبل الولادة وبعدها وصحة الغدد."
+ },
+ {
+  "key": "fac.facilitiesTeam.loadingLabel",
+  "page": "fac",
+  "en": "Loading our team...",
+  "ar": "جارٍ تحميل فريقنا..."
+ },
+ {
+  "key": "fac.facilitiesTeam.ctaLabel",
+  "page": "fac",
+  "en": "Book Consultation",
+  "ar": "احجزي استشارة"
+ },
+ {
+  "key": "fac.facilitiesTeam.controls.carouselLabel",
+  "page": "fac",
+  "en": "Our team",
+  "ar": "فريقنا"
+ },
+ {
+  "key": "fac.facilitiesTeam.controls.previousLabel",
+  "page": "fac",
+  "en": "Show previous coach",
+  "ar": "المدربة السابقة"
+ },
+ {
+  "key": "fac.facilitiesTeam.controls.nextLabel",
+  "page": "fac",
+  "en": "Show next coach",
+  "ar": "المدربة التالية"
+ },
+ {
+  "key": "fac.facilitiesTeam.controls.showLabel",
+  "page": "fac",
+  "en": "Show coach",
+  "ar": "إظهار المدربة"
+ },
+ {
+  "key": "fac.facilitiesTeam.controls.dotsLabel",
+  "page": "fac",
+  "en": "Choose a coach",
+  "ar": "اختاري مدربة"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.0.name",
+  "page": "fac",
+  "en": "Coach Ayla Malik",
+  "ar": "المدربة أيلا مالك"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.0.badge",
+  "page": "fac",
+  "en": "Head Coach",
+  "ar": "المدربة الرئيسية"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.0.role",
+  "page": "fac",
+  "en": "Head Coach & Biomechanics Specialist",
+  "ar": "المدربة الرئيسية وأخصائية الميكانيكا الحيوية"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.0.bio",
+  "page": "fac",
+  "en": "Former national athlete with CSCS & MSc Sports Science. 9+ years optimizing female kinetic chains.",
+  "ar": "رياضية وطنية سابقة حاصلة على CSCS وماجستير علوم الرياضة. أكثر من 9 سنوات في تحسين السلاسل الحركية للمرأة."
+ },
+ {
+  "key": "fac.facilitiesTeam.items.0.tags.0",
+  "page": "fac",
+  "en": "CSCS Certified",
+  "ar": "معتمدة CSCS"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.0.tags.1",
+  "page": "fac",
+  "en": "Barbell Master",
+  "ar": "خبيرة البار"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.0.imageAlt",
+  "page": "fac",
+  "en": "Portrait of Coach Ayla Malik, head coach",
+  "ar": "صورة المدربة أيلا مالك، المدربة الرئيسية"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.1.name",
+  "page": "fac",
+  "en": "Coach Zara Siddiqui",
+  "ar": "المدربة زارا صديقي"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.1.badge",
+  "page": "fac",
+  "en": "HIIT Coach",
+  "ar": "مدربة HIIT"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.1.role",
+  "page": "fac",
+  "en": "Functional HIIT & Strength Coach",
+  "ar": "مدربة HIIT والقوة الوظيفية"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.1.bio",
+  "page": "fac",
+  "en": "ACE Certified Personal Trainer specializing in metabolic conditioning and stamina development.",
+  "ar": "مدربة شخصية معتمدة من ACE متخصصة في التكييف الأيضي وتطوير القدرة على التحمل."
+ },
+ {
+  "key": "fac.facilitiesTeam.items.1.tags.0",
+  "page": "fac",
+  "en": "ACE - CPT",
+  "ar": ""
+ },
+ {
+  "key": "fac.facilitiesTeam.items.1.tags.1",
+  "page": "fac",
+  "en": "Cardio Conditioning",
+  "ar": "تكييف القلب"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.1.imageAlt",
+  "page": "fac",
+  "en": "Portrait of Coach Zara Siddiqui, HIIT coach",
+  "ar": "صورة المدربة زارا صديقي، مدربة HIIT"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.2.name",
+  "page": "fac",
+  "en": "Coach Maya Khan",
+  "ar": "المدربة مايا خان"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.2.badge",
+  "page": "fac",
+  "en": "Pre/Post Natal",
+  "ar": "قبل/بعد الولادة"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.2.role",
+  "page": "fac",
+  "en": "Pelvic Floor & Natal Specialist",
+  "ar": "أخصائية قاع الحوض والأمومة"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.2.bio",
+  "page": "fac",
+  "en": "Certified Diastasis Recti and post-partum rehabilitation practitioner with 7 years clinical guidance.",
+  "ar": "أخصائية معتمدة في علاج انفصال عضلات البطن وإعادة التأهيل بعد الولادة مع 7 سنوات من الخبرة السريرية."
+ },
+ {
+  "key": "fac.facilitiesTeam.items.2.tags.0",
+  "page": "fac",
+  "en": "Prenatal Dip.",
+  "ar": ""
+ },
+ {
+  "key": "fac.facilitiesTeam.items.2.tags.1",
+  "page": "fac",
+  "en": "Pelvic Health",
+  "ar": "صحة الحوض"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.2.imageAlt",
+  "page": "fac",
+  "en": "Portrait of Coach Maya Khan, pelvic floor specialist",
+  "ar": "صورة المدربة مايا خان، أخصائية قاع الحوض"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.3.name",
+  "page": "fac",
+  "en": "Coach Fatima Noor",
+  "ar": "المدربة فاطمة نور"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.3.badge",
+  "page": "fac",
+  "en": "Pilates",
+  "ar": "بيلاتس"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.3.role",
+  "page": "fac",
+  "en": "STOTT Pilates & Core Master",
+  "ar": "خبيرة بيلاتس STOTT والجذع"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.3.bio",
+  "page": "fac",
+  "en": "International STOTT Pilates instructor focusing on spinal decompression, posture, and deep abdominal strength.",
+  "ar": "مدربة بيلاتس STOTT دولية تركز على تخفيف ضغط العمود الفقري والوضعية وقوة عضلات البطن العميقة."
+ },
+ {
+  "key": "fac.facilitiesTeam.items.3.tags.0",
+  "page": "fac",
+  "en": "STOTT Certified",
+  "ar": "معتمدة STOTT"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.3.tags.1",
+  "page": "fac",
+  "en": "Reformer Lead",
+  "ar": "رائدة الريفورمر"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.3.imageAlt",
+  "page": "fac",
+  "en": "Portrait of Coach Fatima Noor, Pilates master",
+  "ar": "صورة المدربة فاطمة نور، خبيرة البيلاتس"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.4.name",
+  "page": "fac",
+  "en": "Coach Hira Farooq",
+  "ar": "المدربة حرا فاروق"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.4.badge",
+  "page": "fac",
+  "en": "Yoga & Mobility",
+  "ar": "اليوغا والمرونة"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.4.role",
+  "page": "fac",
+  "en": "Mobility & Restorative Yoga Guide",
+  "ar": "دليل المرونة واليوغا الاستشفائية"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.4.bio",
+  "page": "fac",
+  "en": "RYT-500 certified. Blends gentle restorative asanas with nervous-system down-regulation techniques.",
+  "ar": "معتمدة RYT-500. تمزج وضعيات استشفائية لطيفة مع تقنيات تهدئة الجهاز العصبي."
+ },
+ {
+  "key": "fac.facilitiesTeam.items.4.tags.0",
+  "page": "fac",
+  "en": "RYT-500",
+  "ar": ""
+ },
+ {
+  "key": "fac.facilitiesTeam.items.4.tags.1",
+  "page": "fac",
+  "en": "Fascial Release",
+  "ar": "تحرير اللفافة العضلية"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.4.imageAlt",
+  "page": "fac",
+  "en": "Portrait of Coach Hira Farooq, yoga instructor",
+  "ar": "صورة المدربة حرا فاروق، مدربة اليوغا"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.5.name",
+  "page": "fac",
+  "en": "Coach Mahnoor Tariq",
+  "ar": "المدربة ماهنور طارق"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.5.badge",
+  "page": "fac",
+  "en": "S&C Coach",
+  "ar": "مدربة القوة والتكييف"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.5.role",
+  "page": "fac",
+  "en": "Senior Strength & Conditioning",
+  "ar": "مدربة قوة وتكييف أولى"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.5.bio",
+  "page": "fac",
+  "en": "ISSA Master Trainer specialized in female bone density preservation and progressive overload protocols.",
+  "ar": "مدربة ISSA ماستر متخصصة في الحفاظ على كثافة عظام المرأة وبرامج زيادة الحمل التدريجي."
+ },
+ {
+  "key": "fac.facilitiesTeam.items.5.tags.0",
+  "page": "fac",
+  "en": "ISSA Master",
+  "ar": "ISSA ماستر"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.5.tags.1",
+  "page": "fac",
+  "en": "Bone Density",
+  "ar": "كثافة العظام"
+ },
+ {
+  "key": "fac.facilitiesTeam.items.5.imageAlt",
+  "page": "fac",
+  "en": "Portrait of Coach Mahnoor Tariq, strength coach",
+  "ar": "صورة المدربة ماهنور طارق، مدربة القوة"
+ },
+ {
+  "key": "fac.facilitiesHygiene.tag",
+  "page": "fac",
+  "en": "Safety & Hygiene Protocols",
+  "ar": "بروتوكولات السلامة والنظافة"
+ },
+ {
+  "key": "fac.facilitiesHygiene.title",
+  "page": "fac",
+  "en": "Clinical standards of sanitation and discretion.",
+  "ar": "معايير طبية في النظافة والخصوصية."
+ },
+ {
+  "key": "fac.facilitiesHygiene.highlight",
+  "page": "fac",
+  "en": "sanitation and discretion.",
+  "ar": "النظافة والخصوصية."
+ },
+ {
+  "key": "fac.facilitiesHygiene.items.0.title",
+  "page": "fac",
+  "en": "Daily Sanitization",
+  "ar": "تعقيم يومي"
+ },
+ {
+  "key": "fac.facilitiesHygiene.items.0.description",
+  "page": "fac",
+  "en": "Hospital-grade fogging disinfection every 2 hours and UV-C wand sterilization applied across all high-touch surfaces.",
+  "ar": "تعقيم بالرذاذ بمستوى المستشفيات كل ساعتين وتعقيم بالأشعة فوق البنفسجية لكل الأسطح كثيرة اللمس."
+ },
+ {
+  "key": "fac.facilitiesHygiene.items.0.footer",
+  "page": "fac",
+  "en": "2-Hour Continuous Cycle",
+  "ar": "دورة متواصلة لمدة ساعتين"
+ },
+ {
+  "key": "fac.facilitiesHygiene.items.1.title",
+  "page": "fac",
+  "en": "Strict CCTV Discretion",
+  "ar": "تحفظ صارم في كاميرات المراقبة"
+ },
+ {
+  "key": "fac.facilitiesHygiene.items.1.description",
+  "page": "fac",
+  "en": "Surveillance cameras are strictly confined to exterior gates and reception. Zero cameras on workout floors, studios, or locker areas.",
+  "ar": "كاميرات المراقبة مقتصرة على البوابات الخارجية والاستقبال. لا كاميرات في صالات التمرين أو الاستوديوهات أو غرف الخزائن."
+ },
+ {
+  "key": "fac.facilitiesHygiene.items.1.footer",
+  "page": "fac",
+  "en": "Guaranteed Unmonitored Floors",
+  "ar": "صالات مضمونة بلا مراقبة"
+ },
+ {
+  "key": "fac.facilitiesHygiene.items.2.title",
+  "page": "fac",
+  "en": "Sanitized Fresh Equipment",
+  "ar": "معدات نظيفة ومعقمة"
+ },
+ {
+  "key": "fac.facilitiesHygiene.items.2.description",
+  "page": "fac",
+  "en": "Individual antimicrobial microfibre towels provided at reception, with sealed medical-grade wipe stations spaced every 3 meters.",
+  "ar": "مناشف ميكروفايبر فردية مضادة للميكروبات تُقدم في الاستقبال، مع محطات مناديل طبية معقمة كل 3 أمتار."
+ },
+ {
+  "key": "fac.facilitiesHygiene.items.2.footer",
+  "page": "fac",
+  "en": "Medical-Grade Consumables",
+  "ar": "مستلزمات بمستوى طبي"
+ },
+ {
+  "key": "fac.facilitiesHygiene.items.3.title",
+  "page": "fac",
+  "en": "Zero-Photo Privacy Policy",
+  "ar": "سياسة خصوصية بلا تصوير"
+ },
+ {
+  "key": "fac.facilitiesHygiene.items.3.description",
+  "page": "fac",
+  "en": "Strictly enforced no-camera rule on active training floors. Member anonymity is fiercely guarded by all management staff.",
+  "ar": "قاعدة صارمة بمنع الكاميرات في صالات التدريب. تحرص الإدارة بشدة على خصوصية العضوات."
+ },
+ {
+  "key": "fac.facilitiesHygiene.items.3.footer",
+  "page": "fac",
+  "en": "Total Member Anonymity",
+  "ar": "خصوصية تامة للعضوات"
+ },
+ {
+  "key": "fac.facilitiesCta.tag",
+  "page": "fac",
+  "en": "Complimentary Guided Tour",
+  "ar": "جولة إرشادية مجانية"
+ },
+ {
+  "key": "fac.facilitiesCta.title",
+  "page": "fac",
+  "en": "Come see it yourself.",
+  "ar": "تعالي وشاهديه بنفسك."
+ },
+ {
+  "key": "fac.facilitiesCta.highlight",
+  "page": "fac",
+  "en": "yourself.",
+  "ar": "بنفسك."
+ },
+ {
+  "key": "fac.facilitiesCta.description",
+  "page": "fac",
+  "en": "Experience our private sanctuary in person with a guided 15-minute walkthrough and tea consultation with our head coaching team.",
+  "ar": "اختبري ملاذنا الخاص بنفسك مع جولة إرشادية لمدة 15 دقيقة واستشارة على الشاي مع فريق التدريب الرئيسي."
+ },
+ {
+  "key": "fac.facilitiesCta.ctaLabel",
+  "page": "fac",
+  "en": "Book a Visit",
+  "ar": "احجزي زيارة"
+ },
+ {
+  "key": "foot.footerCta.title",
+  "page": "foot",
+  "en": "Ready to feel strong, safe and supported?",
+  "ar": "مستعدة لتشعري بالقوة والأمان والدعم؟"
+ },
+ {
+  "key": "foot.footerCta.description",
+  "page": "foot",
+  "en": "Book a free trial class in our private, women-only studio.",
+  "ar": "احجزي حصة تجريبية مجانية في استوديونا الخاص للنساء فقط."
+ },
+ {
+  "key": "foot.footerCta.buttonLabel",
+  "page": "foot",
+  "en": "Book Free Trial",
+  "ar": "احجزي تجربة مجانية"
+ },
+ {
+  "key": "foot.footerText.quickLinksTitle",
+  "page": "foot",
+  "en": "Quick Links",
+  "ar": "روابط سريعة"
+ },
+ {
+  "key": "foot.footerText.trainingTitle",
+  "page": "foot",
+  "en": "Training & Plans",
+  "ar": "التدريب والخطط"
+ },
+ {
+  "key": "foot.footerText.contactTitle",
+  "page": "foot",
+  "en": "Contact",
+  "ar": "تواصل"
+ },
+ {
+  "key": "foot.footerText.socialsLabel",
+  "page": "foot",
+  "en": "Social media",
+  "ar": "وسائل التواصل الاجتماعي"
+ },
+ {
+  "key": "foot.footerText.bottomNote",
+  "page": "foot",
+  "en": "A sanctuary engineered exclusively for women's strength and wellness.",
+  "ar": "ملاذ مصمم حصريًا لقوة المرأة وصحتها."
+ },
+ {
+  "key": "foot.FOOTER_TRAINING_LINKS.0.label",
+  "page": "foot",
+  "en": "All Programs",
+  "ar": "كل البرامج"
+ },
+ {
+  "key": "foot.FOOTER_TRAINING_LINKS.1.label",
+  "page": "foot",
+  "en": "Class Schedule",
+  "ar": "جدول الحصص"
+ },
+ {
+  "key": "foot.FOOTER_TRAINING_LINKS.2.label",
+  "page": "foot",
+  "en": "Personal Training",
+  "ar": "التدريب الشخصي"
+ },
+ {
+  "key": "foot.FOOTER_TRAINING_LINKS.3.label",
+  "page": "foot",
+  "en": "Pricing",
+  "ar": "الأسعار"
+ },
+ {
+  "key": "foot.FOOTER_TRAINING_LINKS.4.label",
+  "page": "foot",
+  "en": "FAQs",
+  "ar": "الأسئلة الشائعة"
+ },
+ {
+  "key": "foot.FOOTER_TRAINING_LINKS.5.label",
+  "page": "foot",
+  "en": "Book a Free Trial",
+  "ar": "احجزي تجربة مجانية"
+ },
+ {
+  "key": "home.homeHero.titleLines.0",
+  "page": "home",
+  "en": "Stronger",
+  "ar": "أقوى"
+ },
+ {
+  "key": "home.homeHero.titleLines.2",
+  "page": "home",
+  "en": "here.",
+  "ar": ""
+ },
+ {
+  "key": "home.homeHero.rotatingWords.0",
+  "page": "home",
+  "en": "Stronger",
+  "ar": "أقوى"
+ },
+ {
+  "key": "home.homeHero.rotatingWords.1",
+  "page": "home",
+  "en": "Faster",
+  "ar": "أسرع"
+ },
+ {
+  "key": "home.homeHero.rotatingWords.2",
+  "page": "home",
+  "en": "Bolder",
+  "ar": "أجرأ"
+ },
+ {
+  "key": "home.homeHero.rotatingWords.3",
+  "page": "home",
+  "en": "Fitter",
+  "ar": "أكثر لياقة"
+ },
+ {
+  "key": "home.homeHero.description",
+  "page": "home",
+  "en": "A private, safe and powerful fitness sanctuary built exclusively for women, with elite certified female coaches.",
+  "ar": "ملاذ لياقة خاص وآمن وقوي مخصص للنساء فقط، مع مدربات معتمدات محترفات."
+ },
+ {
+  "key": "home.homeHero.primaryCta",
+  "page": "home",
+  "en": "Book Free Trial",
+  "ar": "احجزي تجربة مجانية"
+ },
+ {
+  "key": "home.homeHero.secondaryCta",
+  "page": "home",
+  "en": "View Membership",
+  "ar": "عرض العضوية"
+ },
+ {
+  "key": "home.homeStats.0.label",
+  "page": "home",
+  "en": "Active Members",
+  "ar": "العضوات النشطات"
+ },
+ {
+  "key": "home.homeStats.1.label",
+  "page": "home",
+  "en": "Female Coaches",
+  "ar": "مدربات"
+ },
+ {
+  "key": "home.homeStats.2.label",
+  "page": "home",
+  "en": "Weekly Classes",
+  "ar": "الحصص الأسبوعية"
+ },
+ {
+  "key": "home.homeStats.3.label",
+  "page": "home",
+  "en": "Women-Only Space",
+  "ar": "مساحة نسائية"
+ },
+ {
+  "key": "home.whyChoose.tag",
+  "page": "home",
+  "en": "Why choose us",
+  "ar": "لماذا تختاريننا"
+ },
+ {
+  "key": "home.whyChoose.title",
+  "page": "home",
+  "en": "Engineered specifically for women's strength.",
+  "ar": "مصمم خصيصًا لقوة المرأة."
+ },
+ {
+  "key": "home.whyChoose.highlight",
+  "page": "home",
+  "en": "women's strength.",
+  "ar": "قوة المرأة."
+ },
+ {
+  "key": "home.whyChoose.subtitle",
+  "page": "home",
+  "en": "Every detail is built around you: total privacy, expert female coaches and results you can measure.",
+  "ar": "كل تفصيل مصمم من أجلك: خصوصية تامة ومدربات خبيرات ونتائج يمكن قياسها."
+ },
+ {
+  "key": "home.whyChoose.dialLabel",
+  "page": "home",
+  "en": "Eight reasons to train at SMARTGYM",
+  "ar": "ثمانية أسباب للتدرب في سمارت جيم"
+ },
+ {
+  "key": "home.whyChoose.reasons.0.title",
+  "page": "home",
+  "en": "Women-Only Privacy",
+  "ar": "خصوصية نسائية"
+ },
+ {
+  "key": "home.whyChoose.reasons.1.title",
+  "page": "home",
+  "en": "Certified Female Coaches",
+  "ar": "مدربات معتمدات"
+ },
+ {
+  "key": "home.whyChoose.reasons.2.title",
+  "page": "home",
+  "en": "Zero Cameras on Floors",
+  "ar": "لا كاميرات في الصالات"
+ },
+ {
+  "key": "home.whyChoose.reasons.3.title",
+  "page": "home",
+  "en": "Clinical Hygiene",
+  "ar": "نظافة طبية"
+ },
+ {
+  "key": "home.whyChoose.reasons.4.title",
+  "page": "home",
+  "en": "Smart Progress Tracking",
+  "ar": "متابعة تقدم ذكية"
+ },
+ {
+  "key": "home.whyChoose.reasons.5.title",
+  "page": "home",
+  "en": "30+ Weekly Classes",
+  "ar": "أكثر من 30 حصة أسبوعيًا"
+ },
+ {
+  "key": "home.whyChoose.reasons.6.title",
+  "page": "home",
+  "en": "Spa-Grade Recovery",
+  "ar": "استشفاء بمستوى السبا"
+ },
+ {
+  "key": "home.whyChoose.reasons.7.title",
+  "page": "home",
+  "en": "Open Early, Close Late",
+  "ar": "نفتح مبكرًا ونغلق متأخرًا"
+ },
+ {
+  "key": "home.homePrograms.tag",
+  "page": "home",
+  "en": "Our programs",
+  "ar": "برامجنا"
+ },
+ {
+  "key": "home.homePrograms.title",
+  "page": "home",
+  "en": "Tailored classes for every journey.",
+  "ar": "حصص مصممة لكل رحلة."
+ },
+ {
+  "key": "home.homePrograms.highlight",
+  "page": "home",
+  "en": "every journey.",
+  "ar": "كل رحلة."
+ },
+ {
+  "key": "home.homePrograms.items.0.title",
+  "page": "home",
+  "en": "Weight Loss",
+  "ar": "إنقاص الوزن"
+ },
+ {
+  "key": "home.homePrograms.items.0.description",
+  "page": "home",
+  "en": "Metabolic conditioning engineered for sustainable fat oxidation.",
+  "ar": "تكييف أيضي مصمم لأكسدة دهون مستدامة."
+ },
+ {
+  "key": "home.homePrograms.items.0.duration",
+  "page": "home",
+  "en": "45 min",
+  "ar": "45 دقيقة"
+ },
+ {
+  "key": "home.homePrograms.items.0.alt",
+  "page": "home",
+  "en": "Woman in a white sports top swinging heavy battle ropes with fierce focus",
+  "ar": "امرأة بقميص رياضي أبيض تحرك حبال المعركة بتركيز شديد"
+ },
+ {
+  "key": "home.homePrograms.items.1.title",
+  "page": "home",
+  "en": "Strength Training",
+  "ar": "تدريب القوة"
+ },
+ {
+  "key": "home.homePrograms.items.1.description",
+  "page": "home",
+  "en": "Progressive barbell and dumbbell lifting focused on bone density and tone.",
+  "ar": "رفع تدريجي بالبار والدمبلز يركز على كثافة العظام وشد الجسم."
+ },
+ {
+  "key": "home.homePrograms.items.1.duration",
+  "page": "home",
+  "en": "55 min",
+  "ar": "55 دقيقة"
+ },
+ {
+  "key": "home.homePrograms.items.1.alt",
+  "page": "home",
+  "en": "Woman in sportswear setting up for a barbell deadlift in an industrial gym",
+  "ar": "امرأة بملابس رياضية تستعد للرفعة الميتة بالبار في نادٍ صناعي"
+ },
+ {
+  "key": "home.homePrograms.items.2.title",
+  "page": "home",
+  "en": "Yoga & Stretch",
+  "ar": "اليوغا والتمدد"
+ },
+ {
+  "key": "home.homePrograms.items.2.description",
+  "page": "home",
+  "en": "Restorative vinyasa flows to restore fascia, mobility, and deep breath.",
+  "ar": "تدفقات فينياسا استشفائية لاستعادة اللفافة والمرونة والتنفس العميق."
+ },
+ {
+  "key": "home.homePrograms.items.2.duration",
+  "page": "home",
+  "en": "60 min",
+  "ar": "60 دقيقة"
+ },
+ {
+  "key": "home.homePrograms.items.2.alt",
+  "page": "home",
+  "en": "Woman in white leggings and a teal top holding a seated backbend pose on a yoga mat",
+  "ar": "امرأة بلقنز أبيض وقميص فيروزي تؤدي وضعية انحناء للخلف على حصيرة اليوغا"
+ },
+ {
+  "key": "home.homePrograms.items.3.title",
+  "page": "home",
+  "en": "Zumba Dance",
+  "ar": "رقص زومبا"
+ },
+ {
+  "key": "home.homePrograms.items.3.description",
+  "page": "home",
+  "en": "Upbeat rhythmic cardio choreographed to empowering international beats.",
+  "ar": "كارديو إيقاعي مبهج على أنغام عالمية ملهمة."
+ },
+ {
+  "key": "home.homePrograms.items.3.duration",
+  "page": "home",
+  "en": "50 min",
+  "ar": "50 دقيقة"
+ },
+ {
+  "key": "home.homePrograms.items.3.alt",
+  "page": "home",
+  "en": "Instructor and women following a dance workout in a bright studio",
+  "ar": "مدربة ونساء يتبعن تمرين رقص في استوديو مشرق"
+ },
+ {
+  "key": "home.homePrograms.items.4.title",
+  "page": "home",
+  "en": "Mat Pilates",
+  "ar": "بيلاتس على الحصيرة"
+ },
+ {
+  "key": "home.homePrograms.items.4.description",
+  "page": "home",
+  "en": "Isometric core alignment, deep pelvic floor strength, and postural refinement.",
+  "ar": "محاذاة الجذع الثابتة، قوة قاع الحوض العميقة، وتحسين الوضعية."
+ },
+ {
+  "key": "home.homePrograms.items.4.duration",
+  "page": "home",
+  "en": "45 min",
+  "ar": "45 دقيقة"
+ },
+ {
+  "key": "home.homePrograms.items.4.alt",
+  "page": "home",
+  "en": "Three women stretching sideways over arc barrels in a bright Pilates studio",
+  "ar": "ثلاث نساء يتمددن جانبيًا على براميل مقوسة في استوديو بيلاتس مشرق"
+ },
+ {
+  "key": "home.homePrograms.items.5.title",
+  "page": "home",
+  "en": "HIIT Cardio",
+  "ar": "كارديو HIIT"
+ },
+ {
+  "key": "home.homePrograms.items.5.description",
+  "page": "home",
+  "en": "High-intensity intervals structured to elevate endurance without joint strain.",
+  "ar": "فترات عالية الشدة مصممة لرفع التحمل دون إجهاد المفاصل."
+ },
+ {
+  "key": "home.homePrograms.items.5.duration",
+  "page": "home",
+  "en": "40 min",
+  "ar": "40 دقيقة"
+ },
+ {
+  "key": "home.homePrograms.items.5.alt",
+  "page": "home",
+  "en": "Athletic woman driving battle ropes against a white brick wall",
+  "ar": "امرأة رياضية تحرك حبال المعركة أمام جدار من الطوب الأبيض"
+ },
+ {
+  "key": "home.homePrograms.viewAllLabel",
+  "page": "home",
+  "en": "View all",
+  "ar": "عرض الكل"
+ },
+ {
+  "key": "home.homePrograms.joinLabel",
+  "page": "home",
+  "en": "Join",
+  "ar": "انضمي"
+ },
+ {
+  "key": "home.coachFallbackText.name",
+  "page": "home",
+  "en": "Coach",
+  "ar": "المدربة"
+ },
+ {
+  "key": "home.coachFallbackText.badge",
+  "page": "home",
+  "en": "Coach",
+  "ar": "المدربة"
+ },
+ {
+  "key": "home.coachFallbackText.role",
+  "page": "home",
+  "en": "Fitness Coach",
+  "ar": "مدربة لياقة"
+ },
+ {
+  "key": "home.homeCoaches.tag",
+  "page": "home",
+  "en": "Meet your coaches",
+  "ar": "تعرفي على مدرباتك"
+ },
+ {
+  "key": "home.homeCoaches.title",
+  "page": "home",
+  "en": "Guided by our top female fitness specialists.",
+  "ar": "بإشراف أفضل أخصائيات اللياقة لدينا."
+ },
+ {
+  "key": "home.homeCoaches.highlight",
+  "page": "home",
+  "en": "top female fitness specialists.",
+  "ar": "أفضل أخصائيات اللياقة لدينا."
+ },
+ {
+  "key": "home.homeCoaches.subtitle",
+  "page": "home",
+  "en": "Passionate coaches holding international accreditations who prioritize safe technique, empowerment, and individual pacing.",
+  "ar": "مدربات شغوفات يحملن اعتمادات دولية ويضعن الأداء الآمن والتمكين والتدرج الفردي أولًا."
+ },
+ {
+  "key": "home.homeCoaches.loadingLabel",
+  "page": "home",
+  "en": "Loading our coaches...",
+  "ar": "جارٍ تحميل مدرباتنا..."
+ },
+ {
+  "key": "home.homeCoaches.ctaLabel",
+  "page": "home",
+  "en": "Book Session",
+  "ar": "احجزي جلسة"
+ },
+ {
+  "key": "home.homeCoaches.controls.carouselLabel",
+  "page": "home",
+  "en": "Our coaches",
+  "ar": "مدرباتنا"
+ },
+ {
+  "key": "home.homeCoaches.controls.previousLabel",
+  "page": "home",
+  "en": "Show previous coach",
+  "ar": "المدربة السابقة"
+ },
+ {
+  "key": "home.homeCoaches.controls.nextLabel",
+  "page": "home",
+  "en": "Show next coach",
+  "ar": "المدربة التالية"
+ },
+ {
+  "key": "home.homeCoaches.controls.pauseLabel",
+  "page": "home",
+  "en": "Pause automatic rotation",
+  "ar": "إيقاف التدوير التلقائي"
+ },
+ {
+  "key": "home.homeCoaches.controls.playLabel",
+  "page": "home",
+  "en": "Start automatic rotation",
+  "ar": "بدء التدوير التلقائي"
+ },
+ {
+  "key": "home.homeCoaches.controls.showLabel",
+  "page": "home",
+  "en": "Show coach",
+  "ar": "إظهار المدربة"
+ },
+ {
+  "key": "home.homeCoaches.controls.dotsLabel",
+  "page": "home",
+  "en": "Choose a coach",
+  "ar": "اختاري مدربة"
+ },
+ {
+  "key": "home.homeCoaches.items.0.name",
+  "page": "home",
+  "en": "Ayla Malik",
+  "ar": ""
+ },
+ {
+  "key": "home.homeCoaches.items.0.badge",
+  "page": "home",
+  "en": "Head Coach",
+  "ar": "المدربة الرئيسية"
+ },
+ {
+  "key": "home.homeCoaches.items.0.role",
+  "page": "home",
+  "en": "Head Coach & Biomechanics Specialist",
+  "ar": "المدربة الرئيسية وأخصائية الميكانيكا الحيوية"
+ },
+ {
+  "key": "home.homeCoaches.items.0.bio",
+  "page": "home",
+  "en": "Former national athlete with CSCS & MSc Sports Science. 9+ years optimizing female kinetic chains.",
+  "ar": "رياضية وطنية سابقة حاصلة على CSCS وماجستير علوم الرياضة. أكثر من 9 سنوات في تحسين السلاسل الحركية للمرأة."
+ },
+ {
+  "key": "home.homeCoaches.items.0.tags.0",
+  "page": "home",
+  "en": "CSCS Certified",
+  "ar": "معتمدة CSCS"
+ },
+ {
+  "key": "home.homeCoaches.items.0.tags.1",
+  "page": "home",
+  "en": "Barbell Master",
+  "ar": "خبيرة البار"
+ },
+ {
+  "key": "home.homeCoaches.items.0.imageAlt",
+  "page": "home",
+  "en": "Portrait of Coach Ayla Malik, head coach",
+  "ar": "صورة المدربة أيلا مالك، المدربة الرئيسية"
+ },
+ {
+  "key": "home.homeCoaches.items.1.name",
+  "page": "home",
+  "en": "Zara Siddiqui",
+  "ar": ""
+ },
+ {
+  "key": "home.homeCoaches.items.1.badge",
+  "page": "home",
+  "en": "HIIT Coach",
+  "ar": "مدربة HIIT"
+ },
+ {
+  "key": "home.homeCoaches.items.1.role",
+  "page": "home",
+  "en": "Functional HIIT & Strength Coach",
+  "ar": "مدربة HIIT والقوة الوظيفية"
+ },
+ {
+  "key": "home.homeCoaches.items.1.bio",
+  "page": "home",
+  "en": "ACE Certified Personal Trainer specializing in metabolic conditioning and stamina development.",
+  "ar": "مدربة شخصية معتمدة من ACE متخصصة في التكييف الأيضي وتطوير القدرة على التحمل."
+ },
+ {
+  "key": "home.homeCoaches.items.1.tags.0",
+  "page": "home",
+  "en": "ACE - CPT",
+  "ar": ""
+ },
+ {
+  "key": "home.homeCoaches.items.1.tags.1",
+  "page": "home",
+  "en": "Cardio Conditioning",
+  "ar": "تكييف القلب"
+ },
+ {
+  "key": "home.homeCoaches.items.1.imageAlt",
+  "page": "home",
+  "en": "Portrait of Coach Zara Siddiqui, HIIT coach",
+  "ar": "صورة المدربة زارا صديقي، مدربة HIIT"
+ },
+ {
+  "key": "home.homeCoaches.items.2.name",
+  "page": "home",
+  "en": "Maya Khan",
+  "ar": ""
+ },
+ {
+  "key": "home.homeCoaches.items.2.badge",
+  "page": "home",
+  "en": "Pre/Post Natal",
+  "ar": "قبل/بعد الولادة"
+ },
+ {
+  "key": "home.homeCoaches.items.2.role",
+  "page": "home",
+  "en": "Pelvic Floor & Natal Specialist",
+  "ar": "أخصائية قاع الحوض والأمومة"
+ },
+ {
+  "key": "home.homeCoaches.items.2.bio",
+  "page": "home",
+  "en": "Certified Diastasis Recti and post-partum rehabilitation practitioner with 7 years clinical guidance.",
+  "ar": "أخصائية معتمدة في علاج انفصال عضلات البطن وإعادة التأهيل بعد الولادة مع 7 سنوات من الخبرة السريرية."
+ },
+ {
+  "key": "home.homeCoaches.items.2.tags.0",
+  "page": "home",
+  "en": "Prenatal Dip.",
+  "ar": ""
+ },
+ {
+  "key": "home.homeCoaches.items.2.tags.1",
+  "page": "home",
+  "en": "Pelvic Health",
+  "ar": "صحة الحوض"
+ },
+ {
+  "key": "home.homeCoaches.items.2.imageAlt",
+  "page": "home",
+  "en": "Portrait of Coach Maya Khan, pelvic floor specialist",
+  "ar": "صورة المدربة مايا خان، أخصائية قاع الحوض"
+ },
+ {
+  "key": "home.homeCoaches.items.3.name",
+  "page": "home",
+  "en": "Fatima Noor",
+  "ar": ""
+ },
+ {
+  "key": "home.homeCoaches.items.3.badge",
+  "page": "home",
+  "en": "Pilates",
+  "ar": "بيلاتس"
+ },
+ {
+  "key": "home.homeCoaches.items.3.role",
+  "page": "home",
+  "en": "STOTT Pilates & Core Master",
+  "ar": "خبيرة بيلاتس STOTT والجذع"
+ },
+ {
+  "key": "home.homeCoaches.items.3.bio",
+  "page": "home",
+  "en": "International STOTT Pilates instructor focusing on spinal decompression, posture, and deep abdominal strength.",
+  "ar": "مدربة بيلاتس STOTT دولية تركز على تخفيف ضغط العمود الفقري والوضعية وقوة عضلات البطن العميقة."
+ },
+ {
+  "key": "home.homeCoaches.items.3.tags.0",
+  "page": "home",
+  "en": "STOTT Certified",
+  "ar": "معتمدة STOTT"
+ },
+ {
+  "key": "home.homeCoaches.items.3.tags.1",
+  "page": "home",
+  "en": "Reformer Lead",
+  "ar": "رائدة الريفورمر"
+ },
+ {
+  "key": "home.homeCoaches.items.3.imageAlt",
+  "page": "home",
+  "en": "Portrait of Coach Fatima Noor, Pilates master",
+  "ar": "صورة المدربة فاطمة نور، خبيرة البيلاتس"
+ },
+ {
+  "key": "home.homeCoaches.items.4.name",
+  "page": "home",
+  "en": "Hira Farooq",
+  "ar": ""
+ },
+ {
+  "key": "home.homeCoaches.items.4.badge",
+  "page": "home",
+  "en": "Yoga & Mobility",
+  "ar": "اليوغا والمرونة"
+ },
+ {
+  "key": "home.homeCoaches.items.4.role",
+  "page": "home",
+  "en": "Mobility & Restorative Yoga Guide",
+  "ar": "دليل المرونة واليوغا الاستشفائية"
+ },
+ {
+  "key": "home.homeCoaches.items.4.bio",
+  "page": "home",
+  "en": "RYT-500 certified. Blends gentle restorative asanas with nervous-system down-regulation techniques.",
+  "ar": "معتمدة RYT-500. تمزج وضعيات استشفائية لطيفة مع تقنيات تهدئة الجهاز العصبي."
+ },
+ {
+  "key": "home.homeCoaches.items.4.tags.0",
+  "page": "home",
+  "en": "RYT-500",
+  "ar": ""
+ },
+ {
+  "key": "home.homeCoaches.items.4.tags.1",
+  "page": "home",
+  "en": "Fascial Release",
+  "ar": "تحرير اللفافة العضلية"
+ },
+ {
+  "key": "home.homeCoaches.items.4.imageAlt",
+  "page": "home",
+  "en": "Portrait of Coach Hira Farooq, yoga instructor",
+  "ar": "صورة المدربة حرا فاروق، مدربة اليوغا"
+ },
+ {
+  "key": "home.homeCoaches.items.5.name",
+  "page": "home",
+  "en": "Mahnoor Tariq",
+  "ar": ""
+ },
+ {
+  "key": "home.homeCoaches.items.5.badge",
+  "page": "home",
+  "en": "S&C Coach",
+  "ar": "مدربة القوة والتكييف"
+ },
+ {
+  "key": "home.homeCoaches.items.5.role",
+  "page": "home",
+  "en": "Senior Strength & Conditioning",
+  "ar": "مدربة قوة وتكييف أولى"
+ },
+ {
+  "key": "home.homeCoaches.items.5.bio",
+  "page": "home",
+  "en": "ISSA Master Trainer specialized in female bone density preservation and progressive overload protocols.",
+  "ar": "مدربة ISSA ماستر متخصصة في الحفاظ على كثافة عظام المرأة وبرامج زيادة الحمل التدريجي."
+ },
+ {
+  "key": "home.homeCoaches.items.5.tags.0",
+  "page": "home",
+  "en": "ISSA Master",
+  "ar": "ISSA ماستر"
+ },
+ {
+  "key": "home.homeCoaches.items.5.tags.1",
+  "page": "home",
+  "en": "Bone Density",
+  "ar": "كثافة العظام"
+ },
+ {
+  "key": "home.homeCoaches.items.5.imageAlt",
+  "page": "home",
+  "en": "Portrait of Coach Mahnoor Tariq, strength coach",
+  "ar": "صورة المدربة ماهنور طارق، مدربة القوة"
+ },
+ {
+  "key": "home.homeConsult.tag",
+  "page": "home",
+  "en": "Zero Commitment Opportunity",
+  "ar": "فرصة بلا التزام"
+ },
+ {
+  "key": "home.homeConsult.title",
+  "page": "home",
+  "en": "Start with a free consult.",
+  "ar": "ابدئي باستشارة مجانية."
+ },
+ {
+  "key": "home.homeConsult.highlight",
+  "page": "home",
+  "en": "free consult.",
+  "ar": "استشارة مجانية."
+ },
+ {
+  "key": "home.homeConsult.description",
+  "page": "home",
+  "en": "Complimentary 30-minute private consultation and InBody composition assessment with our head coach. Not the right fit? You owe nothing.",
+  "ar": "استشارة خاصة مجانية لمدة 30 دقيقة وتقييم InBody مع المدربة الرئيسية. لم يناسبك الأمر؟ لا تدفعين شيئًا."
+ },
+ {
+  "key": "home.homeConsult.ctaLabel",
+  "page": "home",
+  "en": "Book Free Consult",
+  "ar": "احجزي استشارة مجانية"
+ },
+ {
+  "key": "home.homeTestimonials.tag",
+  "page": "home",
+  "en": "Real women. Real results.",
+  "ar": "نساء حقيقيات. نتائج حقيقية."
+ },
+ {
+  "key": "home.homeTestimonials.title",
+  "page": "home",
+  "en": "Inspiring journeys from our community.",
+  "ar": "رحلات ملهمة من مجتمعنا."
+ },
+ {
+  "key": "home.homeTestimonials.highlight",
+  "page": "home",
+  "en": "our community.",
+  "ar": "مجتمعنا."
+ },
+ {
+  "key": "home.homeTestimonials.controls.carouselLabel",
+  "page": "home",
+  "en": "Member stories",
+  "ar": "قصص العضوات"
+ },
+ {
+  "key": "home.homeTestimonials.controls.previousLabel",
+  "page": "home",
+  "en": "Show previous story",
+  "ar": "القصة السابقة"
+ },
+ {
+  "key": "home.homeTestimonials.controls.nextLabel",
+  "page": "home",
+  "en": "Show next story",
+  "ar": "القصة التالية"
+ },
+ {
+  "key": "home.homeTestimonials.controls.showLabel",
+  "page": "home",
+  "en": "Show story of",
+  "ar": "عرض قصة"
+ },
+ {
+  "key": "home.homeTestimonials.controls.dotsLabel",
+  "page": "home",
+  "en": "Choose a story",
+  "ar": "اختاري قصة"
+ },
+ {
+  "key": "home.homeTestimonials.items.0.result",
+  "page": "home",
+  "en": "Lost 8 kg in 3 months",
+  "ar": "خسرت 8 كجم في 3 أشهر"
+ },
+ {
+  "key": "home.homeTestimonials.items.0.quote",
+  "page": "home",
+  "en": "The absolute privacy and female-only atmosphere gave me the confidence to finally lift weights. I never felt judged, only lifted up by Coach Ayla and fellow members.",
+  "ar": "منحتني الخصوصية التامة والأجواء النسائية الثقة لأرفع الأوزان أخيرًا. لم أشعر أبدًا بالحكم عليّ، بل بالدعم من المدربة أيلا والعضوات."
+ },
+ {
+  "key": "home.homeTestimonials.items.0.name",
+  "page": "home",
+  "en": "Hina R.",
+  "ar": ""
+ },
+ {
+  "key": "home.homeTestimonials.items.0.meta",
+  "page": "home",
+  "en": "Member since Jan 2024",
+  "ar": "عضوة منذ يناير 2024"
+ },
+ {
+  "key": "home.homeTestimonials.items.0.imageAlt",
+  "page": "home",
+  "en": "Portrait of Hina R., SMARTGYM member",
+  "ar": "صورة هناء ر.، عضوة في سمارت جيم"
+ },
+ {
+  "key": "home.homeTestimonials.items.1.result",
+  "page": "home",
+  "en": "Reduced back pain",
+  "ar": "تخفيف آلام الظهر"
+ },
+ {
+  "key": "home.homeTestimonials.items.1.quote",
+  "page": "home",
+  "en": "As a busy doctor, the structured 45-minute sessions transformed my daily stamina. The clean facilities and sauna are my evening ritual to decompress.",
+  "ar": "كطبيبة مشغولة، غيّرت الجلسات المنظمة لمدة 45 دقيقة قدرتي على التحمل اليومية. المرافق النظيفة والساونا أصبحت طقسي المسائي للاسترخاء."
+ },
+ {
+  "key": "home.homeTestimonials.items.1.name",
+  "page": "home",
+  "en": "Dr. Saman K.",
+  "ar": ""
+ },
+ {
+  "key": "home.homeTestimonials.items.1.meta",
+  "page": "home",
+  "en": "Cardiologist & Member",
+  "ar": "طبيبة قلب وعضوة"
+ },
+ {
+  "key": "home.homeTestimonials.items.1.imageAlt",
+  "page": "home",
+  "en": "Portrait of Dr. Saman K., SMARTGYM member",
+  "ar": "صورة د. سمن ك.، عضوة في سمارت جيم"
+ },
+ {
+  "key": "home.homeTestimonials.items.2.result",
+  "page": "home",
+  "en": "Postpartum recovery",
+  "ar": "التعافي بعد الولادة"
+ },
+ {
+  "key": "home.homeTestimonials.items.2.quote",
+  "page": "home",
+  "en": "Coach Maya tailored every workout to my core rehab after my second C-section. Truly a life-changing, supportive haven that rebuilt my posture from scratch.",
+  "ar": "صممت المدربة مايا كل تمرين لتأهيل عضلات البطن بعد ولادتي القيصرية الثانية. ملاذ داعم غيّر حياتي وأعاد بناء وضعيتي من البداية."
+ },
+ {
+  "key": "home.homeTestimonials.items.2.name",
+  "page": "home",
+  "en": "Anum B.",
+  "ar": ""
+ },
+ {
+  "key": "home.homeTestimonials.items.2.meta",
+  "page": "home",
+  "en": "Member since 2023",
+  "ar": "عضوة منذ 2023"
+ },
+ {
+  "key": "home.homeTestimonials.items.2.imageAlt",
+  "page": "home",
+  "en": "Portrait of Anum B., SMARTGYM member",
+  "ar": "صورة أنعم ب.، عضوة في سمارت جيم"
+ },
+ {
+  "key": "home.homeTestimonials.items.3.result",
+  "page": "home",
+  "en": "Stronger every week",
+  "ar": "أقوى كل أسبوع"
+ },
+ {
+  "key": "home.homeTestimonials.items.3.quote",
+  "page": "home",
+  "en": "I walked in nervous and walked out proud. Coach Zara's HIIT classes made me love training, and nobody ever made me feel watched.",
+  "ar": "دخلت متوترة وخرجت فخورة. جعلتني حصص HIIT مع المدربة زارا أحب التدريب، ولم أشعر أبدًا بأن أحدًا يراقبني."
+ },
+ {
+  "key": "home.homeTestimonials.items.3.name",
+  "page": "home",
+  "en": "Mariam S.",
+  "ar": ""
+ },
+ {
+  "key": "home.homeTestimonials.items.3.meta",
+  "page": "home",
+  "en": "Member since Mar 2024",
+  "ar": "عضوة منذ مارس 2024"
+ },
+ {
+  "key": "home.homeTestimonials.items.3.imageAlt",
+  "page": "home",
+  "en": "Portrait of Mariam S., SMARTGYM member",
+  "ar": "صورة مريم س.، عضوة في سمارت جيم"
+ },
+ {
+  "key": "home.homeTestimonials.items.4.result",
+  "page": "home",
+  "en": "Better posture",
+  "ar": "وضعية أفضل"
+ },
+ {
+  "key": "home.homeTestimonials.items.4.quote",
+  "page": "home",
+  "en": "Long hours at a desk had ruined my back. Coach Fatima's Pilates sessions fixed my posture, and the studio feels calm and completely private.",
+  "ar": "أفسدت ساعات المكتب الطويلة ظهري. أصلحت جلسات البيلاتس مع المدربة فاطمة وضعيتي، والاستوديو هادئ وخاص تمامًا."
+ },
+ {
+  "key": "home.homeTestimonials.items.4.name",
+  "page": "home",
+  "en": "Areeba T.",
+  "ar": ""
+ },
+ {
+  "key": "home.homeTestimonials.items.4.meta",
+  "page": "home",
+  "en": "Software Engineer & Member",
+  "ar": "مهندسة برمجيات وعضوة"
+ },
+ {
+  "key": "home.homeTestimonials.items.4.imageAlt",
+  "page": "home",
+  "en": "Portrait of Areeba T., SMARTGYM member",
+  "ar": "صورة أريبة ت.، عضوة في سمارت جيم"
+ },
+ {
+  "key": "home.homeTestimonials.items.5.result",
+  "page": "home",
+  "en": "First pull-up",
+  "ar": "أول عقلة"
+ },
+ {
+  "key": "home.homeTestimonials.items.5.quote",
+  "page": "home",
+  "en": "Coach Mahnoor taught me progressive overload step by step. Six months in, I finished my first pull-up and I have not stopped smiling since.",
+  "ar": "علّمتني المدربة ماهنور زيادة الحمل خطوة بخطوة. بعد ستة أشهر أكملت أول عقلة لي ولم أتوقف عن الابتسام منذ ذلك الحين."
+ },
+ {
+  "key": "home.homeTestimonials.items.5.name",
+  "page": "home",
+  "en": "Sadia M.",
+  "ar": ""
+ },
+ {
+  "key": "home.homeTestimonials.items.5.meta",
+  "page": "home",
+  "en": "Member since 2024",
+  "ar": "عضوة منذ 2024"
+ },
+ {
+  "key": "home.homeTestimonials.items.5.imageAlt",
+  "page": "home",
+  "en": "Portrait of Sadia M., SMARTGYM member",
+  "ar": "صورة سعدية م.، عضوة في سمارت جيم"
+ },
+ {
+  "key": "home.homePricing.tag",
+  "page": "home",
+  "en": "Find your plan",
+  "ar": "اعثري على باقتك"
+ },
+ {
+  "key": "home.homePricing.title",
+  "page": "home",
+  "en": "Transparent pricing. No hidden fees.",
+  "ar": "أسعار واضحة. بلا رسوم مخفية."
+ },
+ {
+  "key": "home.homePricing.highlight",
+  "page": "home",
+  "en": "No hidden fees.",
+  "ar": "لا رسوم مخفية."
+ },
+ {
+  "key": "home.homePricing.subtitle",
+  "page": "home",
+  "en": "Select an inclusive tier designed to elevate your strength with zero lock-in contracts.",
+  "ar": "اختاري مستوى شاملًا مصممًا لرفع قوتك دون عقود ملزمة."
+ },
+ {
+  "key": "home.homePricing.viewAllLabel",
+  "page": "home",
+  "en": "View all plans",
+  "ar": "عرض كل الباقات"
+ },
+ {
+  "key": "home.homeGallery.tag",
+  "page": "home",
+  "en": "Our Sanctuary",
+  "ar": "ملاذنا"
+ },
+ {
+  "key": "home.homeGallery.title",
+  "page": "home",
+  "en": "Inside our private studio.",
+  "ar": "داخل استوديونا الخاص."
+ },
+ {
+  "key": "home.homeGallery.highlight",
+  "page": "home",
+  "en": "private studio.",
+  "ar": "استوديونا الخاص."
+ },
+ {
+  "key": "home.homeGallery.subtitle",
+  "page": "home",
+  "en": "Take a glance inside our bespoke, temperature-controlled, fully private fitness environment.",
+  "ar": "ألقي نظرة داخل بيئة اللياقة الخاصة والمكيفة بالكامل."
+ },
+ {
+  "key": "home.homeGallery.items.0.alt",
+  "page": "home",
+  "en": "Gold-framed strength machines lining the main gym floor under linear ceiling lights",
+  "ar": "أجهزة قوة بإطارات ذهبية على امتداد صالة النادي تحت أضواء سقف خطية"
+ },
+ {
+  "key": "home.homeGallery.items.1.alt",
+  "page": "home",
+  "en": "Free weight area with dumbbell racks, barbell stands and a gold bench press station",
+  "ar": "منطقة الأوزان الحرة مع رفوف الدمبلز وحوامل البار ومحطة بنش برس ذهبية"
+ },
+ {
+  "key": "home.homeGallery.items.2.alt",
+  "page": "home",
+  "en": "Row of treadmills beside sunlit windows in the cardio zone",
+  "ar": "صف من أجهزة المشي بجانب نوافذ مشمسة في منطقة الكارديو"
+ },
+ {
+  "key": "home.homeGallery.items.3.alt",
+  "page": "home",
+  "en": "Cardio zone with treadmills and cross trainers behind a planter of green plants",
+  "ar": "منطقة الكارديو مع أجهزة المشي والإليبتيكال خلف أحواض نباتات خضراء"
+ },
+ {
+  "key": "home.homeGallery.items.4.alt",
+  "page": "home",
+  "en": "Colour-coded competition weight plates beside a gold power rack",
+  "ar": "أقراص أوزان ملونة بجانب رف قوة ذهبي"
+ },
+ {
+  "key": "home.homeGallery.items.5.alt",
+  "page": "home",
+  "en": "SMARTGYM outdoor turf court glowing under a sunset sky",
+  "ar": "ملعب سمارت جيم الخارجي يتوهج تحت سماء الغروب"
+ },
+ {
+  "key": "ins.insightsHero.tag",
+  "page": "ins",
+  "en": "Expert Fitness & Wellness Insights",
+  "ar": "رؤى خبيرة في اللياقة والعافية"
+ },
+ {
+  "key": "ins.insightsHero.title",
+  "page": "ins",
+  "en": "Knowledge that empowers your strength.",
+  "ar": "معرفة تقوّي قوتك."
+ },
+ {
+  "key": "ins.insightsHero.highlight",
+  "page": "ins",
+  "en": "strength.",
+  "ar": "قوتك."
+ },
+ {
+  "key": "ins.insightsHero.description",
+  "page": "ins",
+  "en": "Evidence-based physiology, hormone-informed nutrition, and regenerative protocols curated specifically for the modern woman's lifestyle.",
+  "ar": "علوم وظائف أعضاء مبنية على الأدلة، وتغذية مراعية للهرمونات، وبرامج تجديد مختارة لنمط حياة المرأة العصرية."
+ },
+ {
+  "key": "ins.insightsHero.pills.0.label",
+  "page": "ins",
+  "en": "Written by Female Specialists",
+  "ar": "بقلم أخصائيات"
+ },
+ {
+  "key": "ins.insightsHero.pills.1.label",
+  "page": "ins",
+  "en": "Evidence-Based Guidance",
+  "ar": "إرشاد مبني على الأدلة"
+ },
+ {
+  "key": "ins.insightsHero.pills.2.label",
+  "page": "ins",
+  "en": "Hormone-Informed Nutrition",
+  "ar": "تغذية مراعية للهرمونات"
+ },
+ {
+  "key": "ins.insightsHero.imageAlt",
+  "page": "ins",
+  "en": "Women stretching together on mats in a warm wood-panelled studio",
+  "ar": "نساء يتمددن معًا على الحصائر في استوديو دافئ بجدران خشبية"
+ },
+ {
+  "key": "ins.insightsHero.overlayTitle",
+  "page": "ins",
+  "en": "Expert Library",
+  "ar": "مكتبة الخبيرات"
+ },
+ {
+  "key": "ins.insightsHero.overlayCaption",
+  "page": "ins",
+  "en": "Curated by our specialists",
+  "ar": "اختيار أخصائياتنا"
+ },
+ {
+  "key": "ins.insightsGrid.searchPlaceholder",
+  "page": "ins",
+  "en": "Search articles, workouts, recipes, topics...",
+  "ar": "ابحثي في المقالات والتمارين والوصفات والمواضيع..."
+ },
+ {
+  "key": "ins.insightsGrid.searchLabel",
+  "page": "ins",
+  "en": "Search articles",
+  "ar": "البحث في المقالات"
+ },
+ {
+  "key": "ins.insightsGrid.categoryName",
+  "page": "ins",
+  "en": "Category",
+  "ar": "الفئة"
+ },
+ {
+  "key": "ins.insightsGrid.sortName",
+  "page": "ins",
+  "en": "Sort",
+  "ar": "الترتيب"
+ },
+ {
+  "key": "ins.insightsGrid.categories.0",
+  "page": "ins",
+  "en": "Training Science",
+  "ar": "علوم التدريب"
+ },
+ {
+  "key": "ins.insightsGrid.categories.1",
+  "page": "ins",
+  "en": "Nutrition & Macros",
+  "ar": "التغذية والعناصر الغذائية"
+ },
+ {
+  "key": "ins.insightsGrid.categories.2",
+  "page": "ins",
+  "en": "Recovery",
+  "ar": "الاستشفاء"
+ },
+ {
+  "key": "ins.insightsGrid.categories.3",
+  "page": "ins",
+  "en": "Women's Health",
+  "ar": "صحة المرأة"
+ },
+ {
+  "key": "ins.insightsGrid.categories.4",
+  "page": "ins",
+  "en": "Success Stories",
+  "ar": "قصص نجاح"
+ },
+ {
+  "key": "ins.insightsGrid.sortOptions.0.label",
+  "page": "ins",
+  "en": "Newest",
+  "ar": "الأحدث"
+ },
+ {
+  "key": "ins.insightsGrid.sortOptions.1.label",
+  "page": "ins",
+  "en": "Oldest",
+  "ar": "الأقدم"
+ },
+ {
+  "key": "ins.insightsGrid.gridTag",
+  "page": "ins",
+  "en": "In-Depth Guides",
+  "ar": "أدلة متعمقة"
+ },
+ {
+  "key": "ins.insightsGrid.gridTitle",
+  "page": "ins",
+  "en": "Curated Reads for Wellness",
+  "ar": "قراءات مختارة للعافية"
+ },
+ {
+  "key": "ins.insightsGrid.loading",
+  "page": "ins",
+  "en": "Loading articles...",
+  "ar": "جارٍ تحميل المقالات..."
+ },
+ {
+  "key": "ins.insightsGrid.emptyMessage",
+  "page": "ins",
+  "en": "No articles match your search. Try another keyword or category.",
+  "ar": "لا توجد مقالات مطابقة لبحثك. جربي كلمة أو فئة أخرى."
+ },
+ {
+  "key": "ins.articleCategoryLabels.training",
+  "page": "ins",
+  "en": "Training Science",
+  "ar": "علوم التدريب"
+ },
+ {
+  "key": "ins.articleCategoryLabels.nutrition",
+  "page": "ins",
+  "en": "Nutrition & Macros",
+  "ar": "التغذية والعناصر الغذائية"
+ },
+ {
+  "key": "ins.articleCategoryLabels.recovery",
+  "page": "ins",
+  "en": "Recovery",
+  "ar": "الاستشفاء"
+ },
+ {
+  "key": "ins.articleCategoryLabels.cases",
+  "page": "ins",
+  "en": "Success Stories",
+  "ar": "قصص نجاح"
+ },
+ {
+  "key": "ins.articles.0.title",
+  "page": "ins",
+  "en": "Why Women Should Lift Heavy: Debunking the 'Bulky' Myth for Good",
+  "ar": "لماذا يجب أن ترفع المرأة أوزانًا ثقيلة: دحض خرافة \"التضخم\" نهائيًا"
+ },
+ {
+  "key": "ins.articles.0.excerpt",
+  "page": "ins",
+  "en": "The physiological facts of testosterone levels, bone mineral density, and metabolic efficiency for women.",
+  "ar": "الحقائق الفسيولوجية لمستويات التستوستيرون وكثافة العظام والكفاءة الأيضية لدى المرأة."
+ },
+ {
+  "key": "ins.articles.0.alt",
+  "page": "ins",
+  "en": "Trainer coaching a client through a plank exercise in a bright gym",
+  "ar": "مدربة توجه عميلة في تمرين البلانك في نادٍ مشرق"
+ },
+ {
+  "key": "ins.articles.1.title",
+  "page": "ins",
+  "en": "Managing PCOS Through Dietary Adjustments and Protein Pacing",
+  "ar": "التعامل مع تكيس المبايض عبر تعديلات غذائية وتوزيع البروتين"
+ },
+ {
+  "key": "ins.articles.1.excerpt",
+  "page": "ins",
+  "en": "Evidence-based nutritional protocols to stabilize insulin resistance and sustain high energy levels throughout busy days.",
+  "ar": "أنظمة غذائية مبنية على الأدلة لتثبيت مقاومة الإنسولين والحفاظ على طاقة عالية طوال أيامك المزدحمة."
+ },
+ {
+  "key": "ins.articles.1.alt",
+  "page": "ins",
+  "en": "Silhouette of a woman meditating on a wooden deck at sunrise",
+  "ar": "صورة ظلية لامرأة تتأمل على سطح خشبي عند الشروق"
+ },
+ {
+  "key": "ins.articles.2.title",
+  "page": "ins",
+  "en": "The Restorative Power of Contrast Steam & Deep Sleep for Cortisol",
+  "ar": "القوة الاستشفائية لتباين البخار والنوم العميق على الكورتيزول"
+ },
+ {
+  "key": "ins.articles.2.excerpt",
+  "page": "ins",
+  "en": "How eucalyptus steam suites and parasympathetic down-regulation accelerate muscular repair and reduce stress.",
+  "ar": "كيف تسرّع أجنحة بخار الأوكالبتوس والاسترخاء العصبي إصلاح العضلات وتخفف التوتر."
+ },
+ {
+  "key": "ins.articles.2.alt",
+  "page": "ins",
+  "en": "Close-up of a hand gripping a loaded barbell on a gym floor",
+  "ar": "صورة مقربة ليد تمسك باربل محمّلًا على أرضية النادي"
+ },
+ {
+  "key": "ins.articles.3.title",
+  "page": "ins",
+  "en": "Pelvic Floor and Deep Core Recovery: Safe Postnatal Return to Fitness",
+  "ar": "تعافي قاع الحوض والجذع العميق: عودة آمنة للياقة بعد الولادة"
+ },
+ {
+  "key": "ins.articles.3.excerpt",
+  "page": "ins",
+  "en": "Diastasis recti assessment and targeted breath mechanics to restore midline stability before jumping back into HIIT.",
+  "ar": "تقييم انفصال عضلات البطن وتمارين تنفس موجهة لاستعادة ثبات الخط الأوسط قبل العودة إلى تمارين HIIT."
+ },
+ {
+  "key": "ins.articles.3.alt",
+  "page": "ins",
+  "en": "Hand holding a television remote in front of a screen",
+  "ar": "يد تمسك جهاز تحكم أمام شاشة"
+ },
+ {
+  "key": "ins.articles.4.title",
+  "page": "ins",
+  "en": "From Gym Intimidation to Deadlifting 80kg: Dr. Saman's 6-Month Journey",
+  "ar": "من رهبة النادي إلى رفع 80 كجم: رحلة د. سمن خلال 6 أشهر"
+ },
+ {
+  "key": "ins.articles.4.excerpt",
+  "page": "ins",
+  "en": "How a practicing cardiologist found an unapologetic sanctuary for strength, mental clarity, and sustainable health.",
+  "ar": "كيف وجدت طبيبة قلب ممارسة ملاذًا للقوة والصفاء الذهني والصحة المستدامة."
+ },
+ {
+  "key": "ins.articles.4.alt",
+  "page": "ins",
+  "en": "Fit woman in sportswear doing sit-ups in a gym",
+  "ar": "امرأة رياضية بملابس رياضية تؤدي تمارين البطن في النادي"
+ },
+ {
+  "key": "ins.articles.5.title",
+  "page": "ins",
+  "en": "Pre-Workout vs Post-Workout Fueling: What Women Need to Know",
+  "ar": "التغذية قبل التمرين وبعده: ما تحتاج المرأة معرفته"
+ },
+ {
+  "key": "ins.articles.5.excerpt",
+  "page": "ins",
+  "en": "Simple local dietary swaps to ensure your muscles are primed before training and properly replenished afterwards.",
+  "ar": "بدائل غذائية محلية بسيطة لضمان جاهزية عضلاتك قبل التدريب وتعويضها جيدًا بعده."
+ },
+ {
+  "key": "ins.articles.5.alt",
+  "page": "ins",
+  "en": "Woman in orange leggings doing crunches on a wooden floor",
+  "ar": "امرأة بلقنز برتقالي تؤدي تمارين البطن على أرضية خشبية"
+ },
+ {
+  "key": "ins.articles.6.title",
+  "page": "ins",
+  "en": "Zone 2 Cardio vs HIIT: Balancing Heart Health Without Spiking Adrenals",
+  "ar": "كارديو المنطقة 2 مقابل HIIT: الموازنة بين صحة القلب دون إجهاد الغدة الكظرية"
+ },
+ {
+  "key": "ins.articles.6.excerpt",
+  "page": "ins",
+  "en": "Why chronic high-intensity cardio can stall fat loss in females and how intentional low-intensity base work fixes it.",
+  "ar": "لماذا قد يوقف الكارديو عالي الشدة المزمن خسارة الدهون لدى المرأة وكيف يصلحه العمل الأساسي منخفض الشدة."
+ },
+ {
+  "key": "ins.articles.6.alt",
+  "page": "ins",
+  "en": "Women exercising together on pink mats in a bright studio",
+  "ar": "نساء يتمرنّ معًا على حصائر وردية في استوديو مشرق"
+ },
+ {
+  "key": "ins.articles.7.title",
+  "page": "ins",
+  "en": "Fascial Release and Mobility: Why 15 Minutes Daily Changes Everything",
+  "ar": "تحرير اللفافة والمرونة: لماذا تغير 15 دقيقة يوميًا كل شيء"
+ },
+ {
+  "key": "ins.articles.7.excerpt",
+  "page": "ins",
+  "en": "Combat posture collapse from desk work and long commutes using targeted foam roller and lacrosse ball techniques.",
+  "ar": "عالجي انهيار الوضعية الناتج عن العمل المكتبي والتنقل الطويل بتقنيات الأسطوانة الإسفنجية وكرة اللاكروس."
+ },
+ {
+  "key": "ins.articles.7.alt",
+  "page": "ins",
+  "en": "Colourful healthy salad bowl with avocado, chickpeas and tomatoes",
+  "ar": "وعاء سلطة صحي ملون مع أفوكادو وحمص وطماطم"
+ },
+ {
+  "key": "ins.articles.8.title",
+  "page": "ins",
+  "en": "Strength Training for Bone Density: Why Women in Their 40s and 50s Can't Afford to Skip It",
+  "ar": "تدريب القوة لكثافة العظام: لماذا لا تستطيع المرأة في الأربعينيات والخمسينيات تجاهله"
+ },
+ {
+  "key": "ins.articles.8.excerpt",
+  "page": "ins",
+  "en": "Protecting skeletal longevity and preventing osteoporosis through axial loading and progressive resistance training.",
+  "ar": "حماية صحة الهيكل العظمي والوقاية من هشاشة العظام عبر التحميل المحوري وتدريب المقاومة التدريجي."
+ },
+ {
+  "key": "ins.articles.8.alt",
+  "page": "ins",
+  "en": "Woman in a black sports top resting a barbell across her back",
+  "ar": "امرأة بقميص رياضي أسود تضع البار على ظهرها"
+ },
+ {
+  "key": "ins.insightsCta.tag",
+  "page": "ins",
+  "en": "Ready to start?",
+  "ar": "مستعدة للبدء؟"
+ },
+ {
+  "key": "ins.insightsCta.title",
+  "page": "ins",
+  "en": "Start with a free consult.",
+  "ar": "ابدئي باستشارة مجانية."
+ },
+ {
+  "key": "ins.insightsCta.highlight",
+  "page": "ins",
+  "en": "free consult.",
+  "ar": "استشارة مجانية."
+ },
+ {
+  "key": "ins.insightsCta.description",
+  "page": "ins",
+  "en": "Free 30-minute consultation. If our programs aren't right for you, you walk away owing nothing. Experience the sanctuary crafted for your longevity.",
+  "ar": "استشارة مجانية لمدة 30 دقيقة. إن لم تناسبك برامجنا، تغادرين دون أن تدفعي شيئًا. اختبري الملاذ المصمم لصحتك الطويلة."
+ },
+ {
+  "key": "ins.insightsCta.primaryLabel",
+  "page": "ins",
+  "en": "Book Free Consult",
+  "ar": "احجزي استشارة مجانية"
+ },
+ {
+  "key": "ins.insightsCta.secondaryLabel",
+  "page": "ins",
+  "en": "Chat on WhatsApp",
+  "ar": "تواصلي عبر واتساب"
+ },
+ {
+  "key": "ins.articleDetail.backLabel",
+  "page": "ins",
+  "en": "Back to all articles",
+  "ar": "العودة إلى كل المقالات"
+ },
+ {
+  "key": "ins.articleDetail.loading",
+  "page": "ins",
+  "en": "Loading article...",
+  "ar": "جارٍ تحميل المقال..."
+ },
+ {
+  "key": "ins.articleDetail.error",
+  "page": "ins",
+  "en": "We could not load this article right now. Please try again.",
+  "ar": "تعذر تحميل هذا المقال الآن. حاولي مرة أخرى."
+ },
+ {
+  "key": "ins.articleDetail.seoFallbackTitle",
+  "page": "ins",
+  "en": "Article",
+  "ar": "مقال"
+ },
+ {
+  "key": "ins.articleDetail.readTimeUnit",
+  "page": "ins",
+  "en": "min read",
+  "ar": "دقيقة قراءة"
+ },
+ {
+  "key": "en.joinHero.tag",
+  "page": "en",
+  "en": "Become a Member",
+  "ar": "انضمي كعضوة"
+ },
+ {
+  "key": "en.joinHero.title",
+  "page": "en",
+  "en": "Join SMARTGYM today.",
+  "ar": "انضمي إلى سمارت جيم اليوم."
+ },
+ {
+  "key": "en.joinHero.highlight",
+  "page": "en",
+  "en": "today.",
+  "ar": "اليوم."
+ },
+ {
+  "key": "en.joinHero.description",
+  "page": "en",
+  "en": "Four quick steps: your details, a live face check for gate access, your plan and a secure online payment.",
+  "ar": "أربع خطوات سريعة: بياناتك، فحص وجه مباشر للدخول، باقتك، ودفع إلكتروني آمن."
+ },
+ {
+  "key": "en.joinHero.pills.0.label",
+  "page": "en",
+  "en": "Secure Moyasar Payment",
+  "ar": "دفع آمن عبر ميسر"
+ },
+ {
+  "key": "en.joinHero.pills.1.label",
+  "page": "en",
+  "en": "100% Female-Only Space",
+  "ar": "مساحة نسائية 100%"
+ },
+ {
+  "key": "en.joinHero.pills.2.label",
+  "page": "en",
+  "en": "Mada, Visa, Mastercard & STC Pay",
+  "ar": "مدى، فيزا، ماستركارد و STC Pay"
+ },
+ {
+  "key": "en.joinHero.imageAlt",
+  "page": "en",
+  "en": "Free-weights area with dumbbell racks, benches and mirrors on the SMARTGYM floor",
+  "ar": "منطقة الأوزان الحرة مع رفوف الدمبلز والمقاعد والمرايا في صالة سمارت جيم"
+ },
+ {
+  "key": "en.joinSteps.0.label",
+  "page": "en",
+  "en": "Details",
+  "ar": "التفاصيل"
+ },
+ {
+  "key": "en.joinSteps.1.label",
+  "page": "en",
+  "en": "Face check",
+  "ar": "فحص الوجه"
+ },
+ {
+  "key": "en.joinSteps.2.label",
+  "page": "en",
+  "en": "Plan",
+  "ar": "الباقة"
+ },
+ {
+  "key": "en.joinSteps.3.label",
+  "page": "en",
+  "en": "Payment",
+  "ar": "الدفع"
+ },
+ {
+  "key": "en.genderOptions.0.label",
+  "page": "en",
+  "en": "Female",
+  "ar": "أنثى"
+ },
+ {
+  "key": "en.genderOptions.1.label",
+  "page": "en",
+  "en": "Male",
+  "ar": "ذكر"
+ },
+ {
+  "key": "en.genderOptions.2.label",
+  "page": "en",
+  "en": "Other",
+  "ar": "أخرى"
+ },
+ {
+  "key": "en.durationOptions.0.label",
+  "page": "en",
+  "en": "1 month",
+  "ar": "شهر واحد"
+ },
+ {
+  "key": "en.durationOptions.1.label",
+  "page": "en",
+  "en": "2 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.2.label",
+  "page": "en",
+  "en": "3 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.3.label",
+  "page": "en",
+  "en": "4 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.4.label",
+  "page": "en",
+  "en": "5 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.5.label",
+  "page": "en",
+  "en": "6 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.6.label",
+  "page": "en",
+  "en": "7 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.7.label",
+  "page": "en",
+  "en": "8 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.8.label",
+  "page": "en",
+  "en": "9 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.9.label",
+  "page": "en",
+  "en": "10 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.10.label",
+  "page": "en",
+  "en": "11 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.11.label",
+  "page": "en",
+  "en": "12 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.12.label",
+  "page": "en",
+  "en": "13 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.13.label",
+  "page": "en",
+  "en": "14 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.14.label",
+  "page": "en",
+  "en": "15 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.15.label",
+  "page": "en",
+  "en": "16 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.16.label",
+  "page": "en",
+  "en": "17 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.17.label",
+  "page": "en",
+  "en": "18 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.18.label",
+  "page": "en",
+  "en": "19 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.19.label",
+  "page": "en",
+  "en": "20 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.20.label",
+  "page": "en",
+  "en": "21 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.21.label",
+  "page": "en",
+  "en": "22 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.22.label",
+  "page": "en",
+  "en": "23 months",
+  "ar": ""
+ },
+ {
+  "key": "en.durationOptions.23.label",
+  "page": "en",
+  "en": "24 months",
+  "ar": ""
+ },
+ {
+  "key": "en.detailsStep.title",
+  "page": "en",
+  "en": "Your details",
+  "ar": "بياناتك"
+ },
+ {
+  "key": "en.detailsStep.description",
+  "page": "en",
+  "en": "These details create your membership. Your email and password become your member login.",
+  "ar": "تنشئ هذه البيانات عضويتك. بريدك وكلمة مرورك يصبحان بيانات دخولك."
+ },
+ {
+  "key": "en.detailsStep.submitLabel",
+  "page": "en",
+  "en": "Continue to face check",
+  "ar": "المتابعة إلى فحص الوجه"
+ },
+ {
+  "key": "en.selfieStep.title",
+  "page": "en",
+  "en": "Live face check",
+  "ar": "فحص الوجه المباشر"
+ },
+ {
+  "key": "en.selfieStep.description",
+  "page": "en",
+  "en": "Your photo is used at the gate to recognise you. We first make sure it is really you, live in front of the camera. Uploads are not accepted.",
+  "ar": "تُستخدم صورتك عند البوابة للتعرف عليكِ. نتأكد أولًا أنها أنتِ فعلًا، مباشرة أمام الكاميرا. لا تُقبل الصور المرفوعة."
+ },
+ {
+  "key": "en.selfieStep.startLabel",
+  "page": "en",
+  "en": "Start live check",
+  "ar": "بدء الفحص المباشر"
+ },
+ {
+  "key": "en.selfieStep.retryLabel",
+  "page": "en",
+  "en": "Try again",
+  "ar": "حاولي مرة أخرى"
+ },
+ {
+  "key": "en.selfieStep.captureLabel",
+  "page": "en",
+  "en": "Take photo",
+  "ar": "التقاط صورة"
+ },
+ {
+  "key": "en.selfieStep.retakeLabel",
+  "page": "en",
+  "en": "Retake",
+  "ar": "إعادة الالتقاط"
+ },
+ {
+  "key": "en.selfieStep.continueLabel",
+  "page": "en",
+  "en": "Continue to plan",
+  "ar": "المتابعة إلى الباقة"
+ },
+ {
+  "key": "en.selfieStep.backLabel",
+  "page": "en",
+  "en": "Back",
+  "ar": "رجوع"
+ },
+ {
+  "key": "en.selfieStep.verifyingLine",
+  "page": "en",
+  "en": "Checking your photo...",
+  "ar": "جارٍ فحص صورتك..."
+ },
+ {
+  "key": "en.selfieStep.previewLabel",
+  "page": "en",
+  "en": "Live camera preview",
+  "ar": "معاينة الكاميرا المباشرة"
+ },
+ {
+  "key": "en.selfieStep.previewAlt",
+  "page": "en",
+  "en": "Your live selfie",
+  "ar": "صورتك المباشرة"
+ },
+ {
+  "key": "en.selfieStep.errors.unsupported",
+  "page": "en",
+  "en": "This browser cannot open the camera. Please use a recent browser over a secure (https) connection.",
+  "ar": "لا يستطيع هذا المتصفح فتح الكاميرا. استخدمي متصفحًا حديثًا عبر اتصال آمن (https)."
+ },
+ {
+  "key": "en.selfieStep.errors.denied",
+  "page": "en",
+  "en": "Camera access was blocked. Allow the camera in your browser settings and try again.",
+  "ar": "تم حظر الوصول إلى الكاميرا. اسمحي بالكاميرا من إعدادات المتصفح وحاولي مرة أخرى."
+ },
+ {
+  "key": "en.selfieStep.errors.failed",
+  "page": "en",
+  "en": "The camera could not be started. Please check that no other app is using it.",
+  "ar": "تعذر تشغيل الكاميرا. تحققي من أن تطبيقًا آخر لا يستخدمها."
+ },
+ {
+  "key": "en.selfieStep.errors.tooLarge",
+  "page": "en",
+  "en": "The photo is too large. Please retake it.",
+  "ar": "الصورة كبيرة جدًا. أعيدي التقاطها."
+ },
+ {
+  "key": "en.liveSelfieText.progressLabels.0",
+  "page": "en",
+  "en": "Look straight",
+  "ar": "انظري مباشرة"
+ },
+ {
+  "key": "en.liveSelfieText.progressLabels.1",
+  "page": "en",
+  "en": "Turn one way",
+  "ar": "التفتي في اتجاه"
+ },
+ {
+  "key": "en.liveSelfieText.progressLabels.2",
+  "page": "en",
+  "en": "Turn the other way",
+  "ar": "التفتي في الاتجاه الآخر"
+ },
+ {
+  "key": "en.liveSelfieText.progressAriaLabel",
+  "page": "en",
+  "en": "Live check progress",
+  "ar": "تقدم الفحص المباشر"
+ },
+ {
+  "key": "en.liveSelfieText.noFaceHint",
+  "page": "en",
+  "en": "We cannot see your face. Face the camera in good light.",
+  "ar": "لا نستطيع رؤية وجهك. واجهي الكاميرا في إضاءة جيدة."
+ },
+ {
+  "key": "en.liveSelfieText.errors.start",
+  "page": "en",
+  "en": "We could not start the live check. Please try again in a moment.",
+  "ar": "تعذر بدء الفحص المباشر. حاولي بعد لحظة."
+ },
+ {
+  "key": "en.liveSelfieText.errors.timeout",
+  "page": "en",
+  "en": "The live check took too long. Please try again and follow the instructions on the screen.",
+  "ar": "استغرق الفحص المباشر وقتًا طويلًا. حاولي مرة أخرى واتبعي التعليمات على الشاشة."
+ },
+ {
+  "key": "en.liveSelfieText.errors.connection",
+  "page": "en",
+  "en": "The connection was lost during the live check. Please check your internet and try again.",
+  "ar": "انقطع الاتصال أثناء الفحص المباشر. تحققي من الإنترنت وحاولي مرة أخرى."
+ },
+ {
+  "key": "en.liveSelfieText.errors.notAccepted",
+  "page": "en",
+  "en": "We could not confirm a clear live photo. Please try again.",
+  "ar": "تعذر تأكيد صورة مباشرة واضحة. حاولي مرة أخرى."
+ },
+ {
+  "key": "en.liveSelfieText.errors.photoCheck",
+  "page": "en",
+  "en": "We could not check your photo right now. Please try again in a moment.",
+  "ar": "تعذر فحص صورتك الآن. حاولي بعد لحظة."
+ },
+ {
+  "key": "en.referralText.label",
+  "page": "en",
+  "en": "Referral Code",
+  "ar": "رمز الإحالة"
+ },
+ {
+  "key": "en.referralText.applyLabel",
+  "page": "en",
+  "en": "Apply",
+  "ar": "تطبيق"
+ },
+ {
+  "key": "en.referralText.valid",
+  "page": "en",
+  "en": "Referred by {name}.",
+  "ar": "بإحالة من {name}."
+ },
+ {
+  "key": "en.referralText.validWithoutName",
+  "page": "en",
+  "en": "Referral code applied.",
+  "ar": "تم تطبيق رمز الإحالة."
+ },
+ {
+  "key": "en.referralText.errors.unavailable",
+  "page": "en",
+  "en": "We could not check the code right now. You can still continue; it is checked again when you continue to payment.",
+  "ar": "تعذر التحقق من الرمز الآن. يمكنك المتابعة؛ وسيُتحقق منه مرة أخرى عند المتابعة إلى الدفع."
+ },
+ {
+  "key": "en.referralText.errors.invalid",
+  "page": "en",
+  "en": "This referral code isn't valid. Check it, or leave it empty.",
+  "ar": "رمز الإحالة هذا غير صالح. تحققي منه أو اتركيه فارغًا."
+ },
+ {
+  "key": "en.planStep.title",
+  "page": "en",
+  "en": "Choose your plan",
+  "ar": "اختاري باقتك"
+ },
+ {
+  "key": "en.planStep.description",
+  "page": "en",
+  "en": "Pick a plan and how long you want to join. The final amount is confirmed by the system before you pay.",
+  "ar": "اختاري باقة ومدة الانضمام. يؤكد النظام المبلغ النهائي قبل الدفع."
+ },
+ {
+  "key": "en.planStep.durationLabel",
+  "page": "en",
+  "en": "Membership length",
+  "ar": "مدة العضوية"
+ },
+ {
+  "key": "en.planStep.estimateLabel",
+  "page": "en",
+  "en": "Estimated total",
+  "ar": "الإجمالي التقديري"
+ },
+ {
+  "key": "en.planStep.estimateNote",
+  "page": "en",
+  "en": "The amount charged is confirmed on the next step.",
+  "ar": "يُؤكد المبلغ المخصوم في الخطوة التالية."
+ },
+ {
+  "key": "en.planStep.submitLabel",
+  "page": "en",
+  "en": "Continue to payment",
+  "ar": "المتابعة إلى الدفع"
+ },
+ {
+  "key": "en.planStep.backLabel",
+  "page": "en",
+  "en": "Back",
+  "ar": "رجوع"
+ },
+ {
+  "key": "en.planStep.missingPlan",
+  "page": "en",
+  "en": "Please choose a plan to continue.",
+  "ar": "اختاري باقة للمتابعة."
+ },
+ {
+  "key": "en.planStep.genericError",
+  "page": "en",
+  "en": "We could not create your signup right now. Please try again in a moment.",
+  "ar": "تعذر إنشاء تسجيلك الآن. حاولي بعد لحظة."
+ },
+ {
+  "key": "en.paymentStep.title",
+  "page": "en",
+  "en": "Pay securely",
+  "ar": "ادفعي بأمان"
+ },
+ {
+  "key": "en.paymentStep.description",
+  "page": "en",
+  "en": "Card and STC Pay details go directly to Moyasar. They never touch our servers.",
+  "ar": "بيانات البطاقة وSTC Pay تذهب مباشرة إلى ميسر ولا تمر بخوادمنا أبدًا."
+ },
+ {
+  "key": "en.paymentStep.totalLabel",
+  "page": "en",
+  "en": "Amount to pay",
+  "ar": "المبلغ المطلوب دفعه"
+ },
+ {
+  "key": "en.paymentStep.backLabel",
+  "page": "en",
+  "en": "Change plan",
+  "ar": "تغيير الباقة"
+ },
+ {
+  "key": "en.paymentStep.loading",
+  "page": "en",
+  "en": "Loading the secure payment form...",
+  "ar": "جارٍ تحميل نموذج الدفع الآمن..."
+ },
+ {
+  "key": "en.paymentStep.error",
+  "page": "en",
+  "en": "The payment form could not be loaded. Please check your connection and try again.",
+  "ar": "تعذر تحميل نموذج الدفع. تحققي من اتصالك وحاولي مرة أخرى."
+ },
+ {
+  "key": "en.paymentResult.verifying.title",
+  "page": "en",
+  "en": "Confirming your payment",
+  "ar": "جارٍ تأكيد دفعتك"
+ },
+ {
+  "key": "en.paymentResult.verifying.text",
+  "page": "en",
+  "en": "Please wait a moment while we confirm your payment.",
+  "ar": "انتظري لحظة حتى نؤكد دفعتك."
+ },
+ {
+  "key": "en.paymentResult.timeout.title",
+  "page": "en",
+  "en": "Still confirming",
+  "ar": "لا يزال قيد التأكيد"
+ },
+ {
+  "key": "en.paymentResult.timeout.text",
+  "page": "en",
+  "en": "Your payment is taking longer than usual to confirm. Please check again in a moment.",
+  "ar": "يستغرق تأكيد دفعتك وقتًا أطول من المعتاد. تحققي مرة أخرى بعد لحظة."
+ },
+ {
+  "key": "en.paymentResult.timeout.action",
+  "page": "en",
+  "en": "Check again",
+  "ar": "تحقق مرة أخرى"
+ },
+ {
+  "key": "en.paymentResult.paid.title",
+  "page": "en",
+  "en": "PAYMENT CONFIRMED",
+  "ar": "تم تأكيد الدفع"
+ },
+ {
+  "key": "en.paymentResult.paid.text",
+  "page": "en",
+  "en": "Your payment is recorded and is waiting for admin approval. Your member account becomes active only after approval, and you will receive an email once it is approved.",
+  "ar": "تم تسجيل دفعتك وهي بانتظار موافقة المسؤول. يصبح حسابك نشطًا فقط بعد الموافقة، وستصلك رسالة بالبريد عند الموافقة."
+ },
+ {
+  "key": "en.paymentResult.review.title",
+  "page": "en",
+  "en": "Payment received",
+  "ar": "تم استلام الدفعة"
+ },
+ {
+  "key": "en.paymentResult.review.text",
+  "page": "en",
+  "en": "We received your payment, but it needs a manual check before it can be confirmed. Our team will contact you by e-mail or phone. You do not need to pay again.",
+  "ar": "استلمنا دفعتك، لكنها تحتاج إلى تحقق يدوي قبل تأكيدها. سيتواصل معكِ فريقنا بالبريد أو الهاتف. لا تحتاجين إلى الدفع مرة أخرى."
+ },
+ {
+  "key": "en.paymentResult.failed.title",
+  "page": "en",
+  "en": "Payment failed",
+  "ar": "فشل الدفع"
+ },
+ {
+  "key": "en.paymentResult.failed.text",
+  "page": "en",
+  "en": "Your payment was not completed. Use the same Iqama number and email to continue your signup and pay again.",
+  "ar": "لم يكتمل الدفع. استخدمي رقم الإقامة والبريد نفسيهما لمتابعة تسجيلك والدفع مرة أخرى."
+ },
+ {
+  "key": "en.paymentResult.failed.action",
+  "page": "en",
+  "en": "Try again",
+  "ar": "حاولي مرة أخرى"
+ },
+ {
+  "key": "en.paymentResult.unreachable.title",
+  "page": "en",
+  "en": "We could not reach the payment service",
+  "ar": "تعذر الوصول إلى خدمة الدفع"
+ },
+ {
+  "key": "en.paymentResult.unreachable.text",
+  "page": "en",
+  "en": "Your payment may still have gone through. Please try again in a moment.",
+  "ar": "قد تكون دفعتك قد تمت. حاولي مرة أخرى بعد لحظة."
+ },
+ {
+  "key": "en.paymentResult.unreachable.action",
+  "page": "en",
+  "en": "Retry",
+  "ar": "إعادة المحاولة"
+ },
+ {
+  "key": "en.paymentResult.error.title",
+  "page": "en",
+  "en": "Something went wrong",
+  "ar": "حدث خطأ ما"
+ },
+ {
+  "key": "en.paymentResult.error.text",
+  "page": "en",
+  "en": "We could not verify this payment.",
+  "ar": "تعذر التحقق من هذه الدفعة."
+ },
+ {
+  "key": "en.paymentResult.missing.title",
+  "page": "en",
+  "en": "No payment found",
+  "ar": "لم يُعثر على دفعة"
+ },
+ {
+  "key": "en.paymentResult.missing.text",
+  "page": "en",
+  "en": "This page opens after a payment. Start your signup to continue.",
+  "ar": "تُفتح هذه الصفحة بعد الدفع. ابدئي التسجيل للمتابعة."
+ },
+ {
+  "key": "en.paymentResult.missing.action",
+  "page": "en",
+  "en": "Start signup",
+  "ar": "بدء التسجيل"
+ },
+ {
+  "key": "en.paymentResult.homeLabel",
+  "page": "en",
+  "en": "Back to home",
+  "ar": "العودة إلى الرئيسية"
+ },
+ {
+  "key": "mem.membershipHero.tag",
+  "page": "mem",
+  "en": "Membership Privileges",
+  "ar": "مزايا العضوية"
+ },
+ {
+  "key": "mem.membershipHero.title",
+  "page": "mem",
+  "en": "Choose your power.",
+  "ar": "اختاري قوتك."
+ },
+ {
+  "key": "mem.membershipHero.highlight",
+  "page": "mem",
+  "en": "your power.",
+  "ar": "قوتك."
+ },
+ {
+  "key": "mem.membershipHero.description",
+  "page": "mem",
+  "en": "Simple plans. No hidden fees. Tailored specifically to your lifestyle, physiological body goals, and total cultural privacy in Al Kharj.",
+  "ar": "باقات بسيطة. بلا رسوم مخفية. مصممة خصيصًا لنمط حياتك وأهداف جسمك وخصوصيتك الثقافية التامة في الخرج."
+ },
+ {
+  "key": "mem.membershipHero.pills.0.label",
+  "page": "mem",
+  "en": "Zero Lock-in Contracts",
+  "ar": "بلا عقود ملزمة"
+ },
+ {
+  "key": "mem.membershipHero.pills.1.label",
+  "page": "mem",
+  "en": "100% Female-Only Space",
+  "ar": "مساحة نسائية 100%"
+ },
+ {
+  "key": "mem.membershipHero.pills.2.label",
+  "page": "mem",
+  "en": "Complimentary InBody 570 Scans",
+  "ar": "فحوصات InBody 570 مجانية"
+ },
+ {
+  "key": "mem.membershipHero.imageAlt",
+  "page": "mem",
+  "en": "Modern SMARTGYM interior with dumbbell racks, stability balls and a sprint track",
+  "ar": "تصميم داخلي عصري لسمارت جيم مع رفوف الدمبلز وكرات التوازن ومضمار الركض"
+ },
+ {
+  "key": "mem.membershipHero.overlayTitle",
+  "page": "mem",
+  "en": "An-Nuzha Sanctuary",
+  "ar": "ملاذ النزهة"
+ },
+ {
+  "key": "mem.membershipHero.overlayCaption",
+  "page": "mem",
+  "en": "Al Kharj, Saudi Arabia",
+  "ar": "الخرج، المملكة العربية السعودية"
+ },
+ {
+  "key": "mem.membershipPlans.cycles.0.label",
+  "page": "mem",
+  "en": "Monthly",
+  "ar": "شهري"
+ },
+ {
+  "key": "mem.membershipPlans.cycles.1.label",
+  "page": "mem",
+  "en": "Quarterly",
+  "ar": "ربع سنوي"
+ },
+ {
+  "key": "mem.membershipPlans.cycles.2.label",
+  "page": "mem",
+  "en": "Yearly",
+  "ar": "سنوي"
+ },
+ {
+  "key": "mem.membershipPlans.promise",
+  "page": "mem",
+  "en": "All plans are backed by our transparent 7-day satisfaction promise.",
+  "ar": "جميع الباقات مضمونة بوعد رضا شفاف لمدة 7 أيام."
+ },
+ {
+  "key": "mem.plansStates.loading",
+  "page": "mem",
+  "en": "Loading membership plans...",
+  "ar": "جارٍ تحميل باقات العضوية..."
+ },
+ {
+  "key": "mem.plansStates.error",
+  "page": "mem",
+  "en": "We could not load the membership plans right now. Please try again.",
+  "ar": "تعذر تحميل باقات العضوية الآن. حاولي مرة أخرى."
+ },
+ {
+  "key": "mem.plansStates.empty",
+  "page": "mem",
+  "en": "Membership plans will be announced soon. Contact us on WhatsApp for details.",
+  "ar": "سيُعلن عن باقات العضوية قريبًا. تواصلي معنا عبر واتساب للتفاصيل."
+ },
+ {
+  "key": "mem.membershipComparison.tag",
+  "page": "mem",
+  "en": "Detailed Overview",
+  "ar": "نظرة مفصلة"
+ },
+ {
+  "key": "mem.membershipComparison.title",
+  "page": "mem",
+  "en": "Compare all privileges.",
+  "ar": "قارني كل المزايا."
+ },
+ {
+  "key": "mem.membershipComparison.highlight",
+  "page": "mem",
+  "en": "privileges.",
+  "ar": "المزايا."
+ },
+ {
+  "key": "mem.membershipComparison.subtitle",
+  "page": "mem",
+  "en": "Transparent inclusions with zero hidden clauses. Everything you need to select the optimal tier for your schedule.",
+  "ar": "مشمولات واضحة بلا بنود مخفية. كل ما تحتاجينه لاختيار المستوى الأمثل لجدولك."
+ },
+ {
+  "key": "mem.membershipComparison.featureColumnLabel",
+  "page": "mem",
+  "en": "Features & Privileges",
+  "ar": "المزايا والامتيازات"
+ },
+ {
+  "key": "mem.membershipComparison.visitRowLabel",
+  "page": "mem",
+  "en": "Longest single visit",
+  "ar": "أطول زيارة"
+ },
+ {
+  "key": "mem.membershipOffers.tag",
+  "page": "mem",
+  "en": "Extra Offers",
+  "ar": "عروض إضافية"
+ },
+ {
+  "key": "mem.membershipOffers.title",
+  "page": "mem",
+  "en": "Experience SMARTGYM your way.",
+  "ar": "اختبري سمارت جيم على طريقتك."
+ },
+ {
+  "key": "mem.membershipOffers.highlight",
+  "page": "mem",
+  "en": "SMARTGYM",
+  "ar": "سمارت جيم"
+ },
+ {
+  "key": "mem.membershipOffers.subtitle",
+  "page": "mem",
+  "en": "Flexible passes and community credits to experience our sanctuary before a full seasonal commitment.",
+  "ar": "تصاريح مرنة ورصيد مجتمعي لتجربة ملاذنا قبل الالتزام بموسم كامل."
+ },
+ {
+  "key": "mem.membershipOffers.items.0.title",
+  "page": "mem",
+  "en": "Free Trial Pass",
+  "ar": "تصريح تجربة مجاني"
+ },
+ {
+  "key": "mem.membershipOffers.items.0.text",
+  "page": "mem",
+  "en": "Complimentary 1-day pass with a 30-min InBody body-composition scan for first-time visitors.",
+  "ar": "تصريح مجاني ليوم واحد مع فحص تركيب الجسم InBody لمدة 30 دقيقة للزائرات لأول مرة."
+ },
+ {
+  "key": "mem.membershipOffers.items.0.ctaLabel",
+  "page": "mem",
+  "en": "Claim Pass",
+  "ar": "احصلي على البطاقة"
+ },
+ {
+  "key": "mem.membershipOffers.items.1.title",
+  "page": "mem",
+  "en": "Single Day Pass",
+  "ar": "تصريح ليوم واحد"
+ },
+ {
+  "key": "mem.membershipOffers.items.1.text",
+  "page": "mem",
+  "en": "PKR 2,500 for full day access to Olympic weights, premium cardio, and any open group class.",
+  "ar": "دخول يوم كامل إلى الأوزان الأولمبية والكارديو المميز وأي حصة جماعية مفتوحة."
+ },
+ {
+  "key": "mem.membershipOffers.items.1.ctaLabel",
+  "page": "mem",
+  "en": "Get Day Pass",
+  "ar": "احصلي على تصريح يومي"
+ },
+ {
+  "key": "mem.membershipOffers.items.2.title",
+  "page": "mem",
+  "en": "Student Discount",
+  "ar": "خصم الطالبات"
+ },
+ {
+  "key": "mem.membershipOffers.items.2.text",
+  "page": "mem",
+  "en": "15% off any quarterly or annual tier with a valid female student verification card (LUMS, IBA, etc.).",
+  "ar": "خصم 15% على أي باقة ربع سنوية أو سنوية مع بطاقة طالبة سارية."
+ },
+ {
+  "key": "mem.membershipOffers.items.2.ctaLabel",
+  "page": "mem",
+  "en": "Apply Student",
+  "ar": "تطبيق خصم الطالبة"
+ },
+ {
+  "key": "mem.membershipOffers.items.3.title",
+  "page": "mem",
+  "en": "Bring a Friend",
+  "ar": "أحضري صديقة"
+ },
+ {
+  "key": "mem.membershipOffers.items.3.text",
+  "page": "mem",
+  "en": "Refer a friend and both receive PKR 3,000 credit towards specialized reformer classes or PT packages.",
+  "ar": "أحيلي صديقة لتحصلا كلتاكما على رصيد لحصص الريفورمر أو باقات التدريب الشخصي."
+ },
+ {
+  "key": "mem.membershipOffers.items.3.ctaLabel",
+  "page": "mem",
+  "en": "Refer Friend",
+  "ar": "أحيلي صديقة"
+ },
+ {
+  "key": "mem.membershipFaq.tag",
+  "page": "mem",
+  "en": "Frequently Asked Questions",
+  "ar": "الأسئلة الشائعة"
+ },
+ {
+  "key": "mem.membershipFaq.title",
+  "page": "mem",
+  "en": "Everything you need to know about joining.",
+  "ar": "كل ما تحتاجين معرفته عن الانضمام."
+ },
+ {
+  "key": "mem.membershipFaq.highlight",
+  "page": "mem",
+  "en": "joining.",
+  "ar": "الانضمام."
+ },
+ {
+  "key": "mem.membershipFaq.items.0.question",
+  "page": "mem",
+  "en": "Can I freeze my membership if I travel or during Ramadan?",
+  "ar": "هل يمكنني تجميد عضويتي عند السفر أو خلال رمضان؟"
+ },
+ {
+  "key": "mem.membershipFaq.items.0.answer",
+  "page": "mem",
+  "en": "Yes! Quarterly members can pause for up to 30 days, and Annual members up to 60 days with zero penalty. Simply notify our front desk concierge via WhatsApp 48 hours in advance so we can safely adjust your billing cycle.",
+  "ar": "نعم! يمكن للعضوات الربع سنويات الإيقاف حتى 30 يومًا، والسنويات حتى 60 يومًا دون أي غرامة. فقط أبلغي الاستقبال عبر واتساب قبل 48 ساعة لنعدل دورة الفوترة."
+ },
+ {
+  "key": "mem.membershipFaq.items.1.question",
+  "page": "mem",
+  "en": "Is there a registration or joining fee?",
+  "ar": "هل توجد رسوم تسجيل أو انضمام؟"
+ },
+ {
+  "key": "mem.membershipFaq.items.1.answer",
+  "page": "mem",
+  "en": "No. At SMARTGYM, we believe in honest pricing. What you see is what you pay—no admission charges, card issuance penalties, or maintenance surcharges.",
+  "ar": "لا. في سمارت جيم نؤمن بالأسعار الصادقة. ما ترينه هو ما تدفعينه — لا رسوم دخول ولا رسوم إصدار بطاقة ولا رسوم صيانة."
+ },
+ {
+  "key": "mem.membershipFaq.items.2.question",
+  "page": "mem",
+  "en": "Are there really no male staff or trainers ever present?",
+  "ar": "هل لا يوجد فعلًا أي موظفين أو مدربين رجال على الإطلاق؟"
+ },
+ {
+  "key": "mem.membershipFaq.items.2.answer",
+  "page": "mem",
+  "en": "Guaranteed 100%. Our facilities operate with an exclusively female ecosystem: trainers, front desk officers, nutritionists, cleaners, and security screeners are all women. Full frosted glazing and private double-entry doors ensure privacy at all times.",
+  "ar": "مضمون 100%. تعمل مرافقنا بطاقم نسائي حصري: المدربات وموظفات الاستقبال وأخصائيات التغذية وعاملات النظافة وموظفات الأمن جميعهن نساء. زجاج معتم بالكامل وأبواب دخول مزدوجة خاصة تضمن الخصوصية دائمًا."
+ },
+ {
+  "key": "mem.membershipFaq.items.3.question",
+  "page": "mem",
+  "en": "What is your refund and cancellation policy?",
+  "ar": "ما سياسة الاسترداد والإلغاء؟"
+ },
+ {
+  "key": "mem.membershipFaq.items.3.answer",
+  "page": "mem",
+  "en": "We provide a 7-day unconditional refund window on quarterly and annual memberships. If SMARTGYM doesn't feel like your safe fitness sanctuary, we process a 100% money-back refund on the spot.",
+  "ar": "نوفر نافذة استرداد غير مشروطة لمدة 7 أيام على العضويات الربع سنوية والسنوية. إن لم تشعري أن سمارت جيم ملاذك الآمن للياقة، نسترد لكِ المبلغ كاملًا فورًا."
+ },
+ {
+  "key": "mem.membershipCta.title",
+  "page": "mem",
+  "en": "Ready to start?",
+  "ar": "مستعدة للبدء؟"
+ },
+ {
+  "key": "mem.membershipCta.highlight",
+  "page": "mem",
+  "en": "start?",
+  "ar": "للبدء؟"
+ },
+ {
+  "key": "mem.membershipCta.description",
+  "page": "mem",
+  "en": "Take the first step towards a stronger, healthier you in Al Kharj's premier women-only fitness sanctuary.",
+  "ar": "اتخذي الخطوة الأولى نحو نسخة أقوى وأكثر صحة منكِ في ملاذ اللياقة النسائي الأول في الخرج."
+ },
+ {
+  "key": "mem.membershipCta.primaryLabel",
+  "page": "mem",
+  "en": "Join Now",
+  "ar": "انضمي الآن"
+ },
+ {
+  "key": "mem.membershipCta.secondaryLabel",
+  "page": "mem",
+  "en": "Talk to us on WhatsApp",
+  "ar": "تحدثي معنا على واتساب"
+ },
+ {
+  "key": "nav.NAV_LINKS.0.label",
+  "page": "nav",
+  "en": "Home",
+  "ar": "الرئيسية"
+ },
+ {
+  "key": "nav.NAV_LINKS.1.label",
+  "page": "nav",
+  "en": "Facilities",
+  "ar": "المرافق"
+ },
+ {
+  "key": "nav.NAV_LINKS.2.label",
+  "page": "nav",
+  "en": "Services",
+  "ar": "الخدمات"
+ },
+ {
+  "key": "nav.NAV_LINKS.3.label",
+  "page": "nav",
+  "en": "Membership",
+  "ar": "العضوية"
+ },
+ {
+  "key": "nav.NAV_LINKS.4.label",
+  "page": "nav",
+  "en": "Insights",
+  "ar": "الرؤى"
+ },
+ {
+  "key": "nav.NAV_LINKS.5.label",
+  "page": "nav",
+  "en": "Contact",
+  "ar": "تواصل"
+ },
+ {
+  "key": "nf.notFoundContent.tag",
+  "page": "nf",
+  "en": "Error 404 • Navigation Sanctuary",
+  "ar": "خطأ 404 • ملاذ التنقل"
+ },
+ {
+  "key": "nf.notFoundContent.title",
+  "page": "nf",
+  "en": "Page not found.",
+  "ar": "الصفحة غير موجودة."
+ },
+ {
+  "key": "nf.notFoundContent.highlight",
+  "page": "nf",
+  "en": "not found.",
+  "ar": "غير موجود."
+ },
+ {
+  "key": "nf.notFoundContent.description",
+  "page": "nf",
+  "en": "Oops, wrong route. The page you're looking for doesn't exist or has been moved within our studio sanctuary.",
+  "ar": "عذرًا، مسار خاطئ. الصفحة التي تبحثين عنها غير موجودة أو نُقلت."
+ },
+ {
+  "key": "nf.notFoundContent.destinations.0.label",
+  "page": "nf",
+  "en": "Services",
+  "ar": "الخدمات"
+ },
+ {
+  "key": "nf.notFoundContent.destinations.1.label",
+  "page": "nf",
+  "en": "Membership",
+  "ar": "العضوية"
+ },
+ {
+  "key": "nf.notFoundContent.destinations.2.label",
+  "page": "nf",
+  "en": "Facilities",
+  "ar": "المرافق"
+ },
+ {
+  "key": "nf.notFoundContent.destinations.3.label",
+  "page": "nf",
+  "en": "Insights",
+  "ar": "الرؤى"
+ },
+ {
+  "key": "svc.servicesHero.tag",
+  "page": "svc",
+  "en": "Services & Programs",
+  "ar": "الخدمات والبرامج"
+ },
+ {
+  "key": "svc.servicesHero.title",
+  "page": "svc",
+  "en": "Train your way.",
+  "ar": "تدربي على طريقتك."
+ },
+ {
+  "key": "svc.servicesHero.highlight",
+  "page": "svc",
+  "en": "your way.",
+  "ar": "على طريقتك."
+ },
+ {
+  "key": "svc.servicesHero.description",
+  "page": "svc",
+  "en": "From clinical fat loss protocols and barbell strength mastery to restorative mindful movement and bespoke 1-on-1 female coaching. Expertly programmed for female physiology and endocrine balance.",
+  "ar": "من برامج خسارة الدهون السريرية وإتقان القوة بالبار إلى الحركة الواعية المجددة والتدريب الشخصي النسائي. مبرمجة باحتراف لفسيولوجيا المرأة وتوازن الهرمونات."
+ },
+ {
+  "key": "svc.servicesHero.pills.0.label",
+  "page": "svc",
+  "en": "Female-Certified Coaches",
+  "ar": "مدربات معتمدات"
+ },
+ {
+  "key": "svc.servicesHero.pills.1.label",
+  "page": "svc",
+  "en": "Intimate Class Sizes (Max 12)",
+  "ar": "حصص صغيرة (12 كحد أقصى)"
+ },
+ {
+  "key": "svc.servicesHero.pills.2.label",
+  "page": "svc",
+  "en": "Biometric InBody Tracking",
+  "ar": "متابعة InBody بالقياسات الحيوية"
+ },
+ {
+  "key": "svc.servicesHero.imageAlt",
+  "page": "svc",
+  "en": "Woman performing a barbell squat during an Olympic lifting session",
+  "ar": "امرأة تؤدي سكوات بالبار خلال جلسة رفع أثقال أولمبي"
+ },
+ {
+  "key": "svc.servicesHero.ratingLabel",
+  "page": "svc",
+  "en": "Community Rating",
+  "ar": "تقييم المجتمع"
+ },
+ {
+  "key": "svc.servicesHero.ratingCaption",
+  "page": "svc",
+  "en": "(1,240+ reviews)",
+  "ar": "(أكثر من 1,240 تقييمًا)"
+ },
+ {
+  "key": "svc.servicesPrograms.searchPlaceholder",
+  "page": "svc",
+  "en": "Search classes, coaches, goals...",
+  "ar": "ابحثي في الحصص والمدربات والأهداف..."
+ },
+ {
+  "key": "svc.servicesPrograms.emptyMessage",
+  "page": "svc",
+  "en": "No programs match your search. Try a different keyword or category.",
+  "ar": "لا توجد برامج مطابقة لبحثك. جربي كلمة أو فئة أخرى."
+ },
+ {
+  "key": "svc.servicesPrograms.filters.0.label",
+  "page": "svc",
+  "en": "All Programs",
+  "ar": "كل البرامج"
+ },
+ {
+  "key": "svc.servicesPrograms.filters.1.label",
+  "page": "svc",
+  "en": "Weight Loss & Metabolic",
+  "ar": "إنقاص الوزن والأيض"
+ },
+ {
+  "key": "svc.servicesPrograms.filters.2.label",
+  "page": "svc",
+  "en": "Strength & Conditioning",
+  "ar": "القوة والتكييف"
+ },
+ {
+  "key": "svc.servicesPrograms.filters.3.label",
+  "page": "svc",
+  "en": "Cardio Endurance",
+  "ar": "تحمل القلب"
+ },
+ {
+  "key": "svc.servicesPrograms.filters.4.label",
+  "page": "svc",
+  "en": "Yoga & Pilates",
+  "ar": "اليوغا والبيلاتس"
+ },
+ {
+  "key": "svc.servicesPrograms.filters.5.label",
+  "page": "svc",
+  "en": "Dance & Rhythm",
+  "ar": "الرقص والإيقاع"
+ },
+ {
+  "key": "svc.servicesPrograms.filters.6.label",
+  "page": "svc",
+  "en": "Personal Training",
+  "ar": "التدريب الشخصي"
+ },
+ {
+  "key": "svc.servicesPrograms.items.0.badge",
+  "page": "svc",
+  "en": "Weight Loss",
+  "ar": "إنقاص الوزن"
+ },
+ {
+  "key": "svc.servicesPrograms.items.0.duration",
+  "page": "svc",
+  "en": "45 Min",
+  "ar": "45 دقيقة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.0.title",
+  "page": "svc",
+  "en": "Metabolic Fat Burn",
+  "ar": "الحرق الأيضي للدهون"
+ },
+ {
+  "key": "svc.servicesPrograms.items.0.description",
+  "page": "svc",
+  "en": "High-energy circuit conditioning formulated to optimize EPOC and metabolic efficiency without cortisol spikes.",
+  "ar": "تمارين دائرية عالية الطاقة لتحسين الحرق بعد التمرين والكفاءة الأيضية دون ارتفاع الكورتيزول."
+ },
+ {
+  "key": "svc.servicesPrograms.items.0.coach",
+  "page": "svc",
+  "en": "Zara Siddiqui",
+  "ar": ""
+ },
+ {
+  "key": "svc.servicesPrograms.items.0.coachRole",
+  "page": "svc",
+  "en": "Coach",
+  "ar": "المدربة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.0.alt",
+  "page": "svc",
+  "en": "Woman in a white sports top swinging heavy battle ropes with fierce focus",
+  "ar": "امرأة بقميص رياضي أبيض تحرك حبال المعركة بتركيز شديد"
+ },
+ {
+  "key": "svc.servicesPrograms.items.1.badge",
+  "page": "svc",
+  "en": "Featured • Favorite",
+  "ar": "مميز • مفضل"
+ },
+ {
+  "key": "svc.servicesPrograms.items.1.duration",
+  "page": "svc",
+  "en": "55 Min",
+  "ar": "55 دقيقة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.1.title",
+  "page": "svc",
+  "en": "Barbell & Functional Strength",
+  "ar": "القوة بالبار والقوة الوظيفية"
+ },
+ {
+  "key": "svc.servicesPrograms.items.1.description",
+  "page": "svc",
+  "en": "Master compound lifts, deadlifts, and hip thrusts with biomechanically safe feminine ergonomics and bone-density loading.",
+  "ar": "أتقني التمارين المركبة والرفعة الميتة ودفع الورك بأوضاع آمنة ميكانيكيًا ومناسبة للمرأة مع تحميل يقوي العظام."
+ },
+ {
+  "key": "svc.servicesPrograms.items.1.coach",
+  "page": "svc",
+  "en": "Ayla Malik",
+  "ar": ""
+ },
+ {
+  "key": "svc.servicesPrograms.items.1.coachRole",
+  "page": "svc",
+  "en": "Lead Coach",
+  "ar": "المدربة الرئيسية"
+ },
+ {
+  "key": "svc.servicesPrograms.items.1.alt",
+  "page": "svc",
+  "en": "Woman in sportswear setting up for a barbell deadlift in an industrial gym",
+  "ar": "امرأة بملابس رياضية تستعد للرفعة الميتة بالبار في نادٍ صناعي"
+ },
+ {
+  "key": "svc.servicesPrograms.items.2.badge",
+  "page": "svc",
+  "en": "Pilates & Core",
+  "ar": "بيلاتس والجذع"
+ },
+ {
+  "key": "svc.servicesPrograms.items.2.duration",
+  "page": "svc",
+  "en": "50 Min",
+  "ar": "50 دقيقة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.2.title",
+  "page": "svc",
+  "en": "STOTT Reformer & Mat",
+  "ar": "ريفورمر وحصيرة STOTT"
+ },
+ {
+  "key": "svc.servicesPrograms.items.2.description",
+  "page": "svc",
+  "en": "Deep core activation, pelvic floor stabilization, and postural lengthening using precision gentle resistance.",
+  "ar": "تنشيط عميق للجذع، وتثبيت قاع الحوض، وإطالة للوضعية باستخدام مقاومة دقيقة ولطيفة."
+ },
+ {
+  "key": "svc.servicesPrograms.items.2.coach",
+  "page": "svc",
+  "en": "Fatima Noor",
+  "ar": ""
+ },
+ {
+  "key": "svc.servicesPrograms.items.2.coachRole",
+  "page": "svc",
+  "en": "Coach",
+  "ar": "المدربة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.2.alt",
+  "page": "svc",
+  "en": "Three women stretching sideways over arc barrels in a bright Pilates studio",
+  "ar": "ثلاث نساء يتمددن جانبيًا على براميل مقوسة في استوديو بيلاتس مشرق"
+ },
+ {
+  "key": "svc.servicesPrograms.items.3.badge",
+  "page": "svc",
+  "en": "Cardio Surge",
+  "ar": "اندفاع الكارديو"
+ },
+ {
+  "key": "svc.servicesPrograms.items.3.duration",
+  "page": "svc",
+  "en": "40 Min",
+  "ar": "40 دقيقة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.3.title",
+  "page": "svc",
+  "en": "HIIT Cardio Surge",
+  "ar": "اندفاع كارديو HIIT"
+ },
+ {
+  "key": "svc.servicesPrograms.items.3.description",
+  "page": "svc",
+  "en": "Low-impact, high-intensity intervals leveraging curved treadmills and Concept2 rowers to protect knees and joints.",
+  "ar": "فترات عالية الشدة منخفضة التأثير باستخدام أجهزة المشي المنحنية وأجهزة التجديف لحماية الركبتين والمفاصل."
+ },
+ {
+  "key": "svc.servicesPrograms.items.3.coach",
+  "page": "svc",
+  "en": "Zara Siddiqui",
+  "ar": ""
+ },
+ {
+  "key": "svc.servicesPrograms.items.3.coachRole",
+  "page": "svc",
+  "en": "Coach",
+  "ar": "المدربة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.3.alt",
+  "page": "svc",
+  "en": "Athletic woman driving battle ropes against a white brick wall",
+  "ar": "امرأة رياضية تحرك حبال المعركة أمام جدار من الطوب الأبيض"
+ },
+ {
+  "key": "svc.servicesPrograms.items.4.badge",
+  "page": "svc",
+  "en": "Mindful Flow",
+  "ar": "التدفق الواعي"
+ },
+ {
+  "key": "svc.servicesPrograms.items.4.duration",
+  "page": "svc",
+  "en": "60 Min",
+  "ar": "60 دقيقة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.4.title",
+  "page": "svc",
+  "en": "Vinyasa & Mobility Flow",
+  "ar": "تدفق فينياسا والمرونة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.4.description",
+  "page": "svc",
+  "en": "Restorative heat, fascial decompression, and mindful breathwork designed for autonomic nervous system recovery.",
+  "ar": "حرارة استشفائية، فك ضغط اللفافة، وتمارين تنفس واعية مصممة لتعافي الجهاز العصبي."
+ },
+ {
+  "key": "svc.servicesPrograms.items.4.coach",
+  "page": "svc",
+  "en": "Hira Farooq",
+  "ar": ""
+ },
+ {
+  "key": "svc.servicesPrograms.items.4.coachRole",
+  "page": "svc",
+  "en": "Coach",
+  "ar": "المدربة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.4.alt",
+  "page": "svc",
+  "en": "Woman in white leggings and a teal top holding a seated backbend pose on a yoga mat",
+  "ar": "امرأة بلقنز أبيض وقميص فيروزي تؤدي وضعية انحناء للخلف على حصيرة اليوغا"
+ },
+ {
+  "key": "svc.servicesPrograms.items.5.badge",
+  "page": "svc",
+  "en": "Dance & Rhythm",
+  "ar": "الرقص والإيقاع"
+ },
+ {
+  "key": "svc.servicesPrograms.items.5.duration",
+  "page": "svc",
+  "en": "50 Min",
+  "ar": "50 دقيقة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.5.title",
+  "page": "svc",
+  "en": "Zumba & Afro-Latin Dance",
+  "ar": "زومبا والرقص الأفرو لاتيني"
+ },
+ {
+  "key": "svc.servicesPrograms.items.5.description",
+  "page": "svc",
+  "en": "Uplifting, calorie-burning cardio dance choreography set to energizing rhythm in a 100% private, unjudged studio.",
+  "ar": "رقص كارديو مبهج يحرق السعرات على إيقاعات منعشة في استوديو خاص 100% بلا أحكام."
+ },
+ {
+  "key": "svc.servicesPrograms.items.5.coach",
+  "page": "svc",
+  "en": "Zoya Qureshi",
+  "ar": ""
+ },
+ {
+  "key": "svc.servicesPrograms.items.5.coachRole",
+  "page": "svc",
+  "en": "Coach",
+  "ar": "المدربة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.5.alt",
+  "page": "svc",
+  "en": "Instructor and women following a dance workout in a bright studio",
+  "ar": "مدربة ونساء يتبعن تمرين رقص في استوديو مشرق"
+ },
+ {
+  "key": "svc.servicesPrograms.items.6.badge",
+  "page": "svc",
+  "en": "Maternal Health",
+  "ar": "صحة الأم"
+ },
+ {
+  "key": "svc.servicesPrograms.items.6.duration",
+  "page": "svc",
+  "en": "45 Min",
+  "ar": "45 دقيقة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.6.title",
+  "page": "svc",
+  "en": "Prenatal & Postnatal Core",
+  "ar": "الجذع قبل وبعد الولادة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.6.description",
+  "page": "svc",
+  "en": "Certified diastasis recti recovery, pelvic floor rehabilitation, and gentle pregnancy mobility guided by women’s health specialists.",
+  "ar": "تعافٍ معتمد من انفصال عضلات البطن، وإعادة تأهيل قاع الحوض، وحركة لطيفة أثناء الحمل بإشراف أخصائيات صحة المرأة."
+ },
+ {
+  "key": "svc.servicesPrograms.items.6.coach",
+  "page": "svc",
+  "en": "Maya Khan",
+  "ar": ""
+ },
+ {
+  "key": "svc.servicesPrograms.items.6.coachRole",
+  "page": "svc",
+  "en": "Coach",
+  "ar": "المدربة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.6.alt",
+  "page": "svc",
+  "en": "Woman in a black hijab and activewear stretching her leg in soft low light",
+  "ar": "امرأة بحجاب أسود وملابس رياضية تمدد ساقها في إضاءة خافتة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.7.badge",
+  "page": "svc",
+  "en": "Hypertrophy",
+  "ar": "تضخيم العضلات"
+ },
+ {
+  "key": "svc.servicesPrograms.items.7.duration",
+  "page": "svc",
+  "en": "45 Min",
+  "ar": "45 دقيقة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.7.title",
+  "page": "svc",
+  "en": "Glute & Hamstring Sculpt",
+  "ar": "نحت الأرداف وأوتار الركبة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.7.description",
+  "page": "svc",
+  "en": "Targeted lower body hypertrophy using specialized angled machines, hip thrusts, and banded progressions.",
+  "ar": "تضخيم موجه للجزء السفلي باستخدام أجهزة مائلة متخصصة ودفع الورك وتدرجات بالأحزمة المطاطية."
+ },
+ {
+  "key": "svc.servicesPrograms.items.7.coach",
+  "page": "svc",
+  "en": "Ayla Malik",
+  "ar": ""
+ },
+ {
+  "key": "svc.servicesPrograms.items.7.coachRole",
+  "page": "svc",
+  "en": "Coach",
+  "ar": "المدربة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.7.alt",
+  "page": "svc",
+  "en": "Woman stepping onto a wooden box while holding a dumbbell",
+  "ar": "امرأة تصعد على صندوق خشبي وهي تمسك دمبل"
+ },
+ {
+  "key": "svc.servicesPrograms.items.8.badge",
+  "page": "svc",
+  "en": "Technical Strength",
+  "ar": "القوة التقنية"
+ },
+ {
+  "key": "svc.servicesPrograms.items.8.duration",
+  "page": "svc",
+  "en": "60 Min",
+  "ar": "60 دقيقة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.8.title",
+  "page": "svc",
+  "en": "Olympic Lifting Fundamentals",
+  "ar": "أساسيات رفع الأثقال الأولمبي"
+ },
+ {
+  "key": "svc.servicesPrograms.items.8.description",
+  "page": "svc",
+  "en": "Technical bar path mechanics, clean & jerk, and snatch regressions in a dedicated secluded lifting platform setting.",
+  "ar": "ميكانيكا مسار البار، الكلين أند جيرك، وتدرجات السناتش في منصة رفع منعزلة مخصصة."
+ },
+ {
+  "key": "svc.servicesPrograms.items.8.coach",
+  "page": "svc",
+  "en": "Mahnoor Tariq",
+  "ar": ""
+ },
+ {
+  "key": "svc.servicesPrograms.items.8.coachRole",
+  "page": "svc",
+  "en": "Coach",
+  "ar": "المدربة"
+ },
+ {
+  "key": "svc.servicesPrograms.items.8.alt",
+  "page": "svc",
+  "en": "Woman in a barbell back squat with a loaded bar across her shoulders",
+  "ar": "امرأة تؤدي سكوات خلفي بالبار محمّلًا على كتفيها"
+ },
+ {
+  "key": "svc.servicesSchedule.tag",
+  "page": "svc",
+  "en": "Weekly schedule",
+  "ar": "الجدول الأسبوعي"
+ },
+ {
+  "key": "svc.servicesSchedule.title",
+  "page": "svc",
+  "en": "Reserve your spot on the floor.",
+  "ar": "احجزي مكانك في الصالة."
+ },
+ {
+  "key": "svc.servicesSchedule.highlight",
+  "page": "svc",
+  "en": "your spot",
+  "ar": "مكانك"
+ },
+ {
+  "key": "svc.servicesSchedule.subtitle",
+  "page": "svc",
+  "en": "Filtered by time of day and training focus. Intimate studio classes capped at 12 members to ensure personalized form correction.",
+  "ar": "مصفّاة حسب وقت اليوم ونوع التدريب. حصص الاستوديو محدودة بـ 12 عضوة لضمان تصحيح الأداء الشخصي."
+ },
+ {
+  "key": "svc.servicesSchedule.days.0.label",
+  "page": "svc",
+  "en": "Mon",
+  "ar": "الاثنين"
+ },
+ {
+  "key": "svc.servicesSchedule.days.1.label",
+  "page": "svc",
+  "en": "Tue",
+  "ar": "الثلاثاء"
+ },
+ {
+  "key": "svc.servicesSchedule.days.2.label",
+  "page": "svc",
+  "en": "Wed",
+  "ar": "الأربعاء"
+ },
+ {
+  "key": "svc.servicesSchedule.days.3.label",
+  "page": "svc",
+  "en": "Thu",
+  "ar": "الخميس"
+ },
+ {
+  "key": "svc.servicesSchedule.days.4.label",
+  "page": "svc",
+  "en": "Fri",
+  "ar": "الجمعة"
+ },
+ {
+  "key": "svc.servicesSchedule.days.5.label",
+  "page": "svc",
+  "en": "Sat",
+  "ar": "السبت"
+ },
+ {
+  "key": "svc.servicesSchedule.days.6.label",
+  "page": "svc",
+  "en": "Sun",
+  "ar": "الأحد"
+ },
+ {
+  "key": "svc.servicesSchedule.restMessage",
+  "page": "svc",
+  "en": "Rest Day (Spa Open) — group classes resume on Saturday.",
+  "ar": "يوم راحة (السبا مفتوح) — تُستأنف الحصص الجماعية يوم السبت."
+ },
+ {
+  "key": "svc.servicesSchedule.emptyMessage",
+  "page": "svc",
+  "en": "No classes in this time window. Try another time of day.",
+  "ar": "لا توجد حصص في هذه الفترة. جربي وقتًا آخر."
+ },
+ {
+  "key": "svc.servicesSchedule.periods.0.label",
+  "page": "svc",
+  "en": "All Times",
+  "ar": "كل الأوقات"
+ },
+ {
+  "key": "svc.servicesSchedule.periods.1.label",
+  "page": "svc",
+  "en": "Morning (6:00 - 11:00 AM)",
+  "ar": "الصباح (6:00 - 11:00 ص)"
+ },
+ {
+  "key": "svc.servicesSchedule.periods.2.label",
+  "page": "svc",
+  "en": "Afternoon (11:00 AM - 4:00 PM)",
+  "ar": "بعد الظهر (11:00 ص - 4:00 م)"
+ },
+ {
+  "key": "svc.servicesSchedule.periods.3.label",
+  "page": "svc",
+  "en": "Evening (4:00 - 9:00 PM)",
+  "ar": "المساء (4:00 - 9:00 م)"
+ },
+ {
+  "key": "svc.servicesSchedule.columns.0",
+  "page": "svc",
+  "en": "Time",
+  "ar": "الوقت"
+ },
+ {
+  "key": "svc.servicesSchedule.columns.1",
+  "page": "svc",
+  "en": "Class Name",
+  "ar": "اسم الحصة"
+ },
+ {
+  "key": "svc.servicesSchedule.columns.2",
+  "page": "svc",
+  "en": "Coach",
+  "ar": "المدربة"
+ },
+ {
+  "key": "svc.servicesSchedule.columns.3",
+  "page": "svc",
+  "en": "Focus & Level",
+  "ar": "التركيز والمستوى"
+ },
+ {
+  "key": "svc.servicesSchedule.columns.4",
+  "page": "svc",
+  "en": "Capacity / Spots",
+  "ar": "السعة / الأماكن"
+ },
+ {
+  "key": "svc.servicesSchedule.columns.5",
+  "page": "svc",
+  "en": "Action",
+  "ar": "إجراء"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.0.time",
+  "page": "svc",
+  "en": "06:30 AM – 07:15 AM",
+  "ar": "06:30 ص – 07:15 ص"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.0.name",
+  "page": "svc",
+  "en": "Sunrise Vinyasa Flow",
+  "ar": "تدفق فينياسا الشروق"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.0.coach",
+  "page": "svc",
+  "en": "Coach Hira Farooq",
+  "ar": "المدربة حرا فاروق"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.0.focus",
+  "page": "svc",
+  "en": "Mobility • All Levels",
+  "ar": "مرونة • كل المستويات"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.1.time",
+  "page": "svc",
+  "en": "08:00 AM – 08:55 AM",
+  "ar": "08:00 ص – 08:55 ص"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.1.name",
+  "page": "svc",
+  "en": "Barbell Strength Foundations",
+  "ar": "أساسيات القوة بالبار"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.1.coach",
+  "page": "svc",
+  "en": "Coach Ayla Malik",
+  "ar": "المدربة أيلا مالك"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.1.focus",
+  "page": "svc",
+  "en": "Strength • Intermediate",
+  "ar": "قوة • متوسط"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.2.time",
+  "page": "svc",
+  "en": "10:00 AM – 10:45 AM",
+  "ar": "10:00 ص – 10:45 ص"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.2.name",
+  "page": "svc",
+  "en": "Metabolic Fat Burn",
+  "ar": "الحرق الأيضي للدهون"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.2.coach",
+  "page": "svc",
+  "en": "Coach Zara Siddiqui",
+  "ar": "المدربة زارا صديقي"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.2.focus",
+  "page": "svc",
+  "en": "HIIT • All Levels",
+  "ar": "HIIT • كل المستويات"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.3.time",
+  "page": "svc",
+  "en": "11:30 AM – 12:20 PM",
+  "ar": "11:30 ص – 12:20 م"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.3.name",
+  "page": "svc",
+  "en": "Reformer Pilates Core",
+  "ar": "بيلاتس ريفورمر للجذع"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.3.coach",
+  "page": "svc",
+  "en": "Coach Fatima Noor",
+  "ar": "المدربة فاطمة نور"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.3.focus",
+  "page": "svc",
+  "en": "Core/Pelvic • Beginner",
+  "ar": "الجذع/الحوض • مبتدئ"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.4.time",
+  "page": "svc",
+  "en": "04:30 PM – 05:20 PM",
+  "ar": "04:30 م – 05:20 م"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.4.name",
+  "page": "svc",
+  "en": "Glute & Hamstring Sculpt",
+  "ar": "نحت الأرداف وأوتار الركبة"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.4.coach",
+  "page": "svc",
+  "en": "Coach Ayla Malik",
+  "ar": "المدربة أيلا مالك"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.4.focus",
+  "page": "svc",
+  "en": "Hypertrophy • Intermediate",
+  "ar": "تضخيم • متوسط"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.5.time",
+  "page": "svc",
+  "en": "06:00 PM – 06:50 PM",
+  "ar": "06:00 م – 06:50 م"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.5.name",
+  "page": "svc",
+  "en": "Zumba Dance Cardio",
+  "ar": "كارديو رقص زومبا"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.5.coach",
+  "page": "svc",
+  "en": "Coach Zoya Qureshi",
+  "ar": "المدربة زويا قريشي"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.5.focus",
+  "page": "svc",
+  "en": "Dance • All Levels",
+  "ar": "رقص • كل المستويات"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.6.time",
+  "page": "svc",
+  "en": "07:30 PM – 08:15 PM",
+  "ar": "07:30 م – 08:15 م"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.6.name",
+  "page": "svc",
+  "en": "HIIT Cardio Surge",
+  "ar": "اندفاع كارديو HIIT"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.6.coach",
+  "page": "svc",
+  "en": "Coach Zara Siddiqui",
+  "ar": "المدربة زارا صديقي"
+ },
+ {
+  "key": "svc.servicesSchedule.classes.6.focus",
+  "page": "svc",
+  "en": "Conditioning • Advanced",
+  "ar": "تكييف • متقدم"
+ },
+ {
+  "key": "svc.servicesGoals.tag",
+  "page": "svc",
+  "en": "Goal matchmaking",
+  "ar": "مطابقة الهدف"
+ },
+ {
+  "key": "svc.servicesGoals.title",
+  "page": "svc",
+  "en": "Find your perfect training rhythm.",
+  "ar": "اعثري على إيقاع التدريب المثالي لكِ."
+ },
+ {
+  "key": "svc.servicesGoals.highlight",
+  "page": "svc",
+  "en": "training rhythm.",
+  "ar": "إيقاع التدريب المثالي لكِ."
+ },
+ {
+  "key": "svc.servicesGoals.subtitle",
+  "page": "svc",
+  "en": "Structured trajectories configured around what your physiology specifically requires today.",
+  "ar": "مسارات منظمة مصممة حول ما تحتاجه فسيولوجيتك اليوم تحديدًا."
+ },
+ {
+  "key": "svc.servicesGoals.items.0.title",
+  "page": "svc",
+  "en": "I want to lose weight & build stamina",
+  "ar": "أريد إنقاص الوزن وزيادة التحمل"
+ },
+ {
+  "key": "svc.servicesGoals.items.0.text",
+  "page": "svc",
+  "en": "High-calorie burn with metabolic conditioning, built to melt fat without chronic cortisol spikes.",
+  "ar": "حرق سعرات عالٍ مع تكييف أيضي، مصمم لإذابة الدهون دون ارتفاع مزمن في الكورتيزول."
+ },
+ {
+  "key": "svc.servicesGoals.items.0.pairing",
+  "page": "svc",
+  "en": "Metabolic Fat Burn + HIIT Cardio",
+  "ar": "الحرق الأيضي للدهون + كارديو HIIT"
+ },
+ {
+  "key": "svc.servicesGoals.items.0.linkLabel",
+  "page": "svc",
+  "en": "Explore Weight Loss Plan",
+  "ar": "اكتشفي خطة إنقاص الوزن"
+ },
+ {
+  "key": "svc.servicesGoals.items.1.title",
+  "page": "svc",
+  "en": "I want to sculpt muscle & build bone density",
+  "ar": "أريد نحت العضلات وتقوية كثافة العظام"
+ },
+ {
+  "key": "svc.servicesGoals.items.1.text",
+  "page": "svc",
+  "en": "Progressive barbell and resistance training engineered for lasting bone density and posture.",
+  "ar": "تدريب تدريجي بالبار والمقاومة مصمم لكثافة عظام ووضعية تدوم."
+ },
+ {
+  "key": "svc.servicesGoals.items.1.pairing",
+  "page": "svc",
+  "en": "Barbell Strength + Glute Sculpt",
+  "ar": "قوة البار ونحت الأرداف"
+ },
+ {
+  "key": "svc.servicesGoals.items.1.linkLabel",
+  "page": "svc",
+  "en": "Explore Strength Plan",
+  "ar": "اكتشفي خطة القوة"
+ },
+ {
+  "key": "svc.servicesGoals.items.2.title",
+  "page": "svc",
+  "en": "I want to de-stress, tone & stay flexible",
+  "ar": "أريد التخلص من التوتر وشد الجسم والحفاظ على المرونة"
+ },
+ {
+  "key": "svc.servicesGoals.items.2.text",
+  "page": "svc",
+  "en": "Low-impact lengthening, core work and deep release to calm your nervous system.",
+  "ar": "إطالة منخفضة التأثير، تمارين جذع واسترخاء عميق لتهدئة جهازك العصبي."
+ },
+ {
+  "key": "svc.servicesGoals.items.2.pairing",
+  "page": "svc",
+  "en": "STOTT Pilates + Vinyasa Mobility",
+  "ar": "بيلاتس STOTT + مرونة فينياسا"
+ },
+ {
+  "key": "svc.servicesGoals.items.2.linkLabel",
+  "page": "svc",
+  "en": "Explore Mindful Movement",
+  "ar": "اكتشفي الحركة الواعية"
+ },
+ {
+  "key": "svc.servicesPersonalTraining.tag",
+  "page": "svc",
+  "en": "1-on-1 Dedicated Coaching",
+  "ar": "تدريب شخصي مخصص"
+ },
+ {
+  "key": "svc.servicesPersonalTraining.title",
+  "page": "svc",
+  "en": "Accelerate with tailored female personal training.",
+  "ar": "تقدّمي أسرع مع تدريب شخصي نسائي مصمم لكِ."
+ },
+ {
+  "key": "svc.servicesPersonalTraining.highlight",
+  "page": "svc",
+  "en": "tailored female personal training.",
+  "ar": "تدريب شخصي نسائي مصمم لكِ."
+ },
+ {
+  "key": "svc.servicesPersonalTraining.text",
+  "page": "svc",
+  "en": "Work directly with our leading female sports scientists and nutritionists. Every program is customized around your menstrual cycle phases, body composition goals, and daily schedule.",
+  "ar": "تعاملي مباشرة مع أبرز أخصائيات علوم الرياضة والتغذية لدينا. كل برنامج مخصص لمراحل دورتك الشهرية وأهداف تركيب جسمك وجدولك اليومي."
+ },
+ {
+  "key": "svc.servicesPersonalTraining.imageAlt",
+  "page": "svc",
+  "en": "Woman in a hijab standing beside a cable machine, ready for a personal training session",
+  "ar": "امرأة بحجاب تقف بجانب جهاز كابلات، مستعدة لجلسة تدريب شخصي"
+ },
+ {
+  "key": "svc.servicesPersonalTraining.benefits.0.title",
+  "page": "svc",
+  "en": "Biomarker & Hormonal-Synced Programming",
+  "ar": "برامج متوافقة مع المؤشرات الحيوية والهرمونات"
+ },
+ {
+  "key": "svc.servicesPersonalTraining.benefits.0.text",
+  "page": "svc",
+  "en": "Workouts precisely adapted to follicular and luteal phases for peak energy and accelerated recovery.",
+  "ar": "تمارين مكيفة بدقة لمرحلتي الجريب والأصفر لطاقة قصوى وتعافٍ أسرع."
+ },
+ {
+  "key": "svc.servicesPersonalTraining.benefits.1.title",
+  "page": "svc",
+  "en": "Clinical Dietitian Guidance",
+  "ar": "إرشاد أخصائية تغذية سريرية"
+ },
+ {
+  "key": "svc.servicesPersonalTraining.benefits.1.text",
+  "page": "svc",
+  "en": "Customized dietary protocols addressing PCOS, insulin sensitivity, and high-protein satiety goals.",
+  "ar": "أنظمة غذائية مخصصة لتكيس المبايض وحساسية الإنسولين وأهداف الشبع عالي البروتين."
+ },
+ {
+  "key": "svc.servicesPersonalTraining.benefits.2.title",
+  "page": "svc",
+  "en": "Dedicated 100% Private PT Pods",
+  "ar": "غرف تدريب شخصي خاصة 100%"
+ },
+ {
+  "key": "svc.servicesPersonalTraining.benefits.2.text",
+  "page": "svc",
+  "en": "Zero distractions, zero onlookers, full equipment exclusivity during your private hours.",
+  "ar": "بلا مشتتات، بلا متفرجين، وحصرية كاملة للمعدات خلال ساعاتك الخاصة."
+ },
+ {
+  "key": "svc.servicesPersonalTraining.primaryLabel",
+  "page": "svc",
+  "en": "Ask About Personal Training",
+  "ar": "اسألي عن التدريب الشخصي"
+ },
+ {
+  "key": "svc.servicesPersonalTraining.secondaryLabel",
+  "page": "svc",
+  "en": "Download PT Brochure",
+  "ar": "تنزيل كتيب التدريب الشخصي"
+ },
+ {
+  "key": "svc.servicesCta.title",
+  "page": "svc",
+  "en": "Not sure where to start?",
+  "ar": "لستِ متأكدة من أين تبدئين؟"
+ },
+ {
+  "key": "svc.servicesCta.highlight",
+  "page": "svc",
+  "en": "start?",
+  "ar": "للبدء؟"
+ },
+ {
+  "key": "svc.servicesCta.description",
+  "page": "svc",
+  "en": "Book a complimentary 30-minute fitness consultation and InBody 570 body composition assessment with our Head Coach. Completely pressure-free.",
+  "ar": "احجزي استشارة لياقة مجانية لمدة 30 دقيقة وتقييم تركيب الجسم InBody 570 مع المدربة الرئيسية. دون أي ضغط."
+ },
+ {
+  "key": "svc.servicesCta.ctaLabel",
+  "page": "svc",
+  "en": "Book Free Consult",
+  "ar": "احجزي استشارة مجانية"
+ },
+ {
+  "key": "site.siteConfig.brandName",
+  "page": "site",
+  "en": "SMARTGYM",
+  "ar": "سمارت جيم"
+ },
+ {
+  "key": "site.siteConfig.ogImageAlt",
+  "page": "site",
+  "en": "SMARTGYM logo with the tagline Strong. Private. Yours.",
+  "ar": "شعار سمارت جيم مع شعار: قوية. خاصة. لكِ."
+ },
+ {
+  "key": "site.siteConfig.tagline",
+  "page": "site",
+  "en": "Strong. Private. Yours.",
+  "ar": "قوية. خاصة. لكِ."
+ },
+ {
+  "key": "site.siteConfig.description",
+  "page": "site",
+  "en": "An elevated fitness sanctuary engineered exclusively for women's physiological strength, privacy, and long-term wellness.",
+  "ar": "ملاذ لياقة راقٍ مصمم حصريًا لقوة المرأة الجسدية وخصوصيتها وصحتها على المدى الطويل."
+ },
+ {
+  "key": "site.siteConfig.safeSpaceBadge",
+  "page": "site",
+  "en": "100% Women-Only Space",
+  "ar": "مساحة نسائية 100%"
+ },
+ {
+  "key": "site.siteConfig.locationShort",
+  "page": "site",
+  "en": "An-Nuzha District, Al Kharj, Saudi Arabia",
+  "ar": "حي النزهة، الخرج، المملكة العربية السعودية"
+ },
+ {
+  "key": "site.siteConfig.addressFull",
+  "page": "site",
+  "en": "Imam Muhammad bin Abdulwahhab Street, next to Al-Birr Charity Society, An-Nuzha, Al Kharj 16439",
+  "ar": "شارع الإمام محمد بن عبدالوهاب، بجوار جمعية البر الخيرية، النزهة، الخرج 16439"
+ },
+ {
+  "key": "site.siteConfig.hours.summary",
+  "page": "site",
+  "en": "Open 7 days a week",
+  "ar": "مفتوح 7 أيام في الأسبوع"
+ },
+ {
+  "key": "site.siteConfig.hours.schedule.0.time",
+  "page": "site",
+  "en": "11:00 AM – 11:00 PM",
+  "ar": "11:00 ص – 11:00 م"
+ },
+ {
+  "key": "site.siteConfig.hours.schedule.1.time",
+  "page": "site",
+  "en": "7:00 AM – 11:00 PM",
+  "ar": "7:00 ص – 11:00 م"
+ },
+ {
+  "key": "site.siteConfig.hours.schedule.2.time",
+  "page": "site",
+  "en": "7:00 AM – 10:00 PM",
+  "ar": "7:00 ص – 10:00 م"
+ },
+ {
+  "key": "site.siteConfig.hours.schedule.3.time",
+  "page": "site",
+  "en": "3:00 PM – 11:00 PM",
+  "ar": "3:00 م – 11:00 م"
+ },
+ {
+  "key": "site.siteConfig.address.street",
+  "page": "site",
+  "en": "Imam Muhammad bin Abdulwahhab Street, An-Nuzha",
+  "ar": "شارع الإمام محمد بن عبدالوهاب، النزهة"
+ },
+ {
+  "key": "site.siteConfig.address.city",
+  "page": "site",
+  "en": "Al Kharj",
+  "ar": "الخرج"
+ },
+ {
+  "key": "site.siteConfig.address.region",
+  "page": "site",
+  "en": "Riyadh Province",
+  "ar": "منطقة الرياض"
+ },
+ {
+  "key": "site.siteConfig.instagramHandle",
+  "page": "site",
+  "en": "@smartgym.pk",
+  "ar": ""
+ }
+]

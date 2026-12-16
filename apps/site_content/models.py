@@ -26,6 +26,10 @@ PAGES = {
     'pay': 'Payment result',
     'art': 'Article page',
     'nf': 'Page not found (404)',
+    # Pages of the female gym's website (its own layout; seed/female_*.json).
+    'mem': 'Membership',
+    'cta': 'Call-to-action banners',
+    'site': 'Address, hours and contact',
 }
 
 

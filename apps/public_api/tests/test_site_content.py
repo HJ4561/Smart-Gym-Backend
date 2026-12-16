@@ -52,8 +52,9 @@ class ContentTestBase(APITestCase):
 
 class SeededContentTests(ContentTestBase):
     def test_migration_seeds_every_text_and_image(self):
-        self.assertEqual(SiteText.objects.count(), 874)
-        self.assertEqual(SiteImage.objects.count(), 25)
+        # The male website's slots (the female website has its own, seeded in 0014).
+        self.assertEqual(SiteText.objects.filter(side='male').count(), 874)
+        self.assertEqual(SiteImage.objects.filter(side='male').count(), 25)
         self.assertFalse(SiteText.objects.filter(page='bkm').exists())      # booking removed
         self.assertFalse(SiteImage.objects.filter(key__startswith='home.sectors.').exists())  # home uses the facilities list
         self.assertTrue(SiteText.objects.filter(key='ct.phone').exists())                     # added in 0005
@@ -64,7 +65,7 @@ class SeededContentTests(ContentTestBase):
         self.assertFalse(nav.is_customized)
 
     def test_public_endpoint_returns_all_texts_and_images(self):
-        r = self.client.get('/api/public/site-content/')
+        r = self.client.get('/api/public/site-content/', HTTP_ORIGIN='https://smart-gym-three.vercel.app')
         self.assertEqual(r.status_code, 200)
         self.assertEqual(len(r.data["texts"]), 874)
         self.assertEqual(set(r.data['texts']['nav.home']), {'en', 'ar'})
@@ -108,7 +109,7 @@ class TextEditingTests(ContentTestBase):
     def test_pages_overview_counts(self):
         self.as_admin()
         self.client.patch(f'{ADMIN}/texts/nav.home/', {'en': 'Changed'}, format='json')
-        pages = {p['page']: p for p in self.client.get(f'{ADMIN}/pages/').data}
+        pages = {p['page']: p for p in self.client.get(f'{ADMIN}/pages/', HTTP_ORIGIN='https://gym-member-and-admin.vercel.app').data}
         self.assertEqual(pages['nav']['texts_customized'], 1)
         self.assertEqual(pages['fac']['images'], 1)       # hero; card images moved to the facilities list
         self.assertEqual(sum(p['texts'] for p in pages.values()), 874)   # every page is listed
