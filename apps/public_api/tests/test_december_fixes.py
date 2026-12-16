@@ -39,6 +39,10 @@ class DecemberFixesTests(APITestCase):
         self.assertEqual(sides.side_of_request(request), 'female')
         request = RequestFactory().get('/', HTTP_ORIGIN='https://smart-gym-female.vercel.app/')
         self.assertEqual(sides.side_of_request(request), 'female')
+        request = RequestFactory().get('/', HTTP_ORIGIN='https://female-smart-gym.vercel.app')   # old female site
+        self.assertEqual(sides.side_of_request(request), 'female')
+        from django.conf import settings
+        self.assertEqual(settings.FEMALE_FRONTEND_ORIGINS[0], 'https://smart-gym-female.vercel.app')
         request = RequestFactory().get('/', HTTP_ORIGIN='https://gym-member-and-admin.vercel.app')
         self.assertEqual(sides.side_of_request(request), 'male')
 

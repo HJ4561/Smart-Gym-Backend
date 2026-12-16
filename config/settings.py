@@ -320,7 +320,9 @@ FRONTEND_URL = config('FRONTEND_URL', default='http://localhost:5173')
 # links in the admin Settings page. Added last, so emails keep using the first https portal in FRONTEND_URL.
 # The female gym's website(s): requests from these are the female side, everything else the male side
 # (apps.core.sides). The first one is where female members' and staff's email links point.
-FEMALE_FRONTEND_ORIGINS = config('FEMALE_FRONTEND_ORIGINS', default='https://smart-gym-female.vercel.app/',
+# The new female site first (emails link to it); the old female address stays the female gym, never the male one.
+FEMALE_FRONTEND_ORIGINS = config('FEMALE_FRONTEND_ORIGINS',
+                                 default='https://smart-gym-female.vercel.app/,https://female-smart-gym.vercel.app',
                                  cast=lambda v: [s.strip().rstrip('/') for s in v.split(',') if s.strip()])
 EXTRA_FRONTEND_ORIGINS = list(FEMALE_FRONTEND_ORIGINS)
 for _origin in EXTRA_FRONTEND_ORIGINS:
