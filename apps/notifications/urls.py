@@ -10,4 +10,5 @@ urlpatterns = [
     path('mark-all-read/', views.mark_all_read, name='mark-all-read'),
     path('<int:notification_id>/', views.delete_notification, name='delete'),
     path('preferences/', views.my_preferences, name='preferences'),
+    path('devices/', views.push_device, name='push-device'),
 ]

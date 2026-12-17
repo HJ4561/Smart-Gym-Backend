@@ -4,7 +4,7 @@ from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
 from django.utils import timezone
 
-from .models import Notification, NotificationPreference
+from .models import Notification, NotificationPreference, PushDevice
 from .serializers import NotificationSerializer, NotificationPreferenceSerializer
 
 
@@ -84,3 +84,20 @@ def my_preferences(request):
         serializer.save()
         return Response(serializer.data)
     return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
+
+@api_view(['POST', 'DELETE'])
+@permission_classes([IsAuthenticated])
+def push_device(request):
+    """
+    The Smart Gym app's push token. POST {token, platform} after sign-in (moves the token to this
+    account if another account used the phone before); DELETE {token} at sign-out.
+    """
+    token = str(request.data.get('token') or '').strip()
+    if not (token.startswith('ExponentPushToken[') or token.startswith('ExpoPushToken[')) or len(token) > 255:
+        return Response({'detail': 'Not a valid push token.'}, status=status.HTTP_400_BAD_REQUEST)
+    if request.method == 'DELETE':
+        PushDevice.objects.filter(token=token, user=request.user).delete()
+        return Response(status=status.HTTP_204_NO_CONTENT)
+    platform = str(request.data.get('platform') or '')[:10]
+    PushDevice.objects.update_or_create(token=token, defaults={'user': request.user, 'platform': platform})
+    return Response({'registered': True}, status=status.HTTP_201_CREATED)

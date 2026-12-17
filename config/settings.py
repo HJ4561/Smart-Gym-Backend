@@ -405,3 +405,6 @@ if not DEBUG:
     SECURE_HSTS_PRELOAD = True
 
  
+# Phone push for notifications (the Smart Gym app), through Expo — apps.notifications.push.
+EXPO_PUSH_ENABLED = config('EXPO_PUSH_ENABLED', default=True, cast=bool)
+EXPO_ACCESS_TOKEN = config('EXPO_ACCESS_TOKEN', default='')   # only if Expo "enhanced push security" is on

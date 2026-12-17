@@ -195,6 +195,7 @@ MESSAGES = {
     'Not allowed.': 'غير مسموح.',
     'Not enough locker credit (balance SAR {0}).': 'رصيد الخزانة غير كافٍ (الرصيد {0} ريال).',
     'Not found.': 'غير موجود.',
+    'Not a valid push token.': 'رمز الإشعارات غير صالح.',
     'Nothing to pay for.': 'لا يوجد ما يُدفع.',
     'One or more selected facilities can’t be booked.': 'لا يمكن حجز مرفق أو أكثر من المرافق المختارة.',
     'Online payments are not configured yet.': 'الدفع الإلكتروني غير مُعدّ بعد.',

@@ -76,3 +76,17 @@ class NotificationPreference(models.Model):
 
     def __str__(self):
         return f"Prefs — {self.user.email}"
+
+class PushDevice(models.Model):
+    """A phone signed in to the Smart Gym app: its Expo push token, so notifications also pop up there."""
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name='push_devices')
+    token = models.CharField(max_length=255, unique=True)   # ExponentPushToken[…]
+    platform = models.CharField(max_length=10, blank=True)  # android | ios
+    created_at = models.DateTimeField(auto_now_add=True)
+    last_seen_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        db_table = 'push_devices'
+
+    def __str__(self):
+        return f"{self.user.email} — {self.platform or 'device'}"
