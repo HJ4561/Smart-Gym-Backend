@@ -30,7 +30,7 @@ from .models import TrustedDevice, TwoFactor, TwoFactorChallenge
 
 logger = logging.getLogger(__name__)
 
-REQUIRED_ROLES = {'admin', 'manager', 'trainer'}
+REQUIRED_ROLES = {'admin', 'manager', 'trainer', 'owner'}
 METHODS = ('totp', 'email')
 ISSUER = 'Smart Gym'
 STEP_SECONDS = 30

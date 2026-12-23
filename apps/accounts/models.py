@@ -18,6 +18,7 @@ class User(AbstractUser):
         ('shop_manager', 'Shop Manager'),
         ('manager', 'Branch Manager'),
         ('admin', 'Super Admin'),
+        ('owner', 'Owner'),            # sees both gyms' numbers (read-only owner dashboard)
     ]
 
     email = models.EmailField(unique=True)

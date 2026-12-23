@@ -60,3 +60,28 @@ class StaffProfile(models.Model):
         if self.shift_start and self.shift_end:
             return f"{self.shift_start.strftime('%H:%M')} - {self.shift_end.strftime('%H:%M')}"
         return 'Full Access'
+
+class StaffShift(models.Model):
+    """
+    One stretch of work: clock in → clock out (apps.staff.clock). Where they were is kept to show it was at
+    the gym; a shift left open is closed automatically when they next clock in (auto_closed).
+    """
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name='shifts')
+    clock_in = models.DateTimeField(db_index=True)
+    clock_out = models.DateTimeField(null=True, blank=True)
+    minutes = models.PositiveIntegerField(null=True, blank=True)
+    in_distance_m = models.PositiveIntegerField(null=True, blank=True)    # from the gym, when it has a location
+    out_distance_m = models.PositiveIntegerField(null=True, blank=True)
+    auto_closed = models.BooleanField(default=False)
+    late_minutes = models.PositiveIntegerField(default=0)                 # after their shift start (first in of the day)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    side = side_field()
+    objects = SideManager()
+
+    class Meta:
+        db_table = 'staff_shifts'
+        ordering = ['-clock_in']
+
+    def __str__(self):
+        return f"{self.user.email} {self.clock_in:%Y-%m-%d %H:%M}"

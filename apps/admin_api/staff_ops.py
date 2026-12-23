@@ -62,8 +62,20 @@ def _on_shift(p, now_t):
     return now_t >= p.shift_start or now_t < p.shift_end
 
 
-def _row(u, now_t=None):
+def _clocked_in_ids(users):
+    """Who is clocked in right now (apps.staff.clock) among these people."""
+    from apps.staff.clock import MAX_OPEN
+    from apps.staff.models import StaffShift
+    since = timezone.now() - MAX_OPEN
+    return set(StaffShift.objects.filter(user__in=users, clock_out__isnull=True, clock_in__gte=since)
+               .values_list('user_id', flat=True))
+
+
+def _row(u, now_t=None, clocked=None):
+    """clocked: ids of people clocked in now (pass it for lists; looked up for one person otherwise)."""
     p = getattr(u, 'staff_profile', None)
+    if clocked is None:
+        clocked = _clocked_in_ids([u])
     now_t = now_t or timezone.localtime().time()
     name = u.full_name or u.email
     joined = (p.joined_at if p and p.joined_at else timezone.localtime(u.date_joined).date())
@@ -79,7 +91,8 @@ def _row(u, now_t=None):
         'shift_start': p.shift_start.strftime('%H:%M') if p and p.shift_start else '',
         'shift_end': p.shift_end.strftime('%H:%M') if p and p.shift_end else '',
         'shift_display': (p.shift_display if p and p.shift_start and p.shift_end else 'Hours not set'),
-        'on_shift': _on_shift(p, now_t) and u.is_active,
+        'on_shift': u.id in clocked and u.is_active,                    # clocked in right now
+        'scheduled_now': _on_shift(p, now_t) and u.is_active,          # their shift hours cover now
         'joined_at': joined, 'notes': p.notes if p else '',
         'can_sign_in': u.role in SIGN_IN_ROLES and u.is_active and u.has_usable_password(),
         'last_login': u.last_login,
@@ -248,7 +261,9 @@ def staff(request):
         if q:
             qs = qs.filter(Q(first_name__icontains=q) | Q(last_name__icontains=q) | Q(email__icontains=q) | Q(phone__icontains=q))
         now_t = timezone.localtime().time()
-        rows = [_row(u, now_t) for u in qs]
+        qs = list(qs)
+        clocked = _clocked_in_ids(qs)
+        rows = [_row(u, now_t, clocked) for u in qs]
         st = request.query_params.get('status')
         if st == 'on_shift':
             rows = [r for r in rows if r['on_shift']]
@@ -444,12 +459,14 @@ def staff_stats(request):
     """GET /api/admin/staff/stats/ — all from the roster; tenure from the start date (or account date)."""
     users = list(User.objects.filter(role__in=STAFF_ROLES).select_related('staff_profile'))
     now_t, today = timezone.localtime().time(), timezone.localdate()
-    rows = [_row(u, now_t) for u in users]
+    clocked = _clocked_in_ids(users)
+    rows = [_row(u, now_t, clocked) for u in users]
     active = [r for r in rows if r['status'] != 'suspended']
     tenure = [(today - r['joined_at']).days / 365.25 for r in active]
     return Response({
         'total': len(active),
-        'on_shift_now': sum(r['on_shift'] for r in rows),
+        'on_shift_now': sum(r['on_shift'] for r in rows),                 # clocked in
+        'scheduled_now': sum(r['scheduled_now'] for r in rows),
         'on_leave': sum(r['status'] == 'on_leave' for r in rows),
         'suspended': sum(r['status'] == 'suspended' for r in rows),
         'hours_not_set': sum(r['shift_display'] == 'Hours not set' for r in active),

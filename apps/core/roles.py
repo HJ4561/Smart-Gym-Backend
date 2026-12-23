@@ -6,6 +6,7 @@ Who works where. Every portal and back-office endpoint asks these helpers, so th
   nutritionist       the nutritionist portal
   receptionist       the front desk: only the modules an admin ticks on their staff profile
   shop_manager       the shop portal: orders directly, catalog changes go to the admin for approval
+  owner              the owner dashboard: both gyms' numbers, read-only (apps.owner)
 """
 from rest_framework.permissions import BasePermission
 
@@ -21,6 +22,26 @@ DESK_MODULES = {
     'classes': ('Class timetable and rosters (view)', 'جدول الحصص وقوائم الحضور (عرض)'),
     'inbox': ('Website contact messages', 'رسائل التواصل من الموقع'),
 }
+
+
+def is_owner(user):
+    return bool(user and user.is_authenticated and user.role == 'owner')
+
+
+class IsOwner(BasePermission):
+    message = 'Only the owner can see this.'
+
+    def has_permission(self, request, view):
+        return is_owner(request.user)
+
+
+class IsStaffMember(BasePermission):
+    """Anyone who works at the gym (clock in / out)."""
+    message = 'Only gym staff can clock in.'
+
+    def has_permission(self, request, view):
+        u = request.user
+        return bool(u and u.is_authenticated and u.role in STAFF_ROLES)
 
 
 def is_admin(user):

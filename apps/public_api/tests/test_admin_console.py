@@ -315,7 +315,12 @@ class StaffTests(ConsoleBase):
     def test_suspend_blocks_login_and_stats_are_real(self):
         uid = self.add(shift_start='00:00', shift_end='23:59', joined_at='2024-01-01').data['id']
         stats = self.client.get('/api/admin/staff/stats/').data
-        self.assertEqual(stats['on_shift_now'], 1)
+        self.assertEqual(stats['scheduled_now'], 1)          # their hours cover now…
+        self.assertEqual(stats['on_shift_now'], 0)           # …but "on shift" means clocked in
+        from django.utils import timezone
+        from apps.staff.models import StaffShift
+        StaffShift.objects.create(user_id=uid, clock_in=timezone.now())
+        self.assertEqual(self.client.get('/api/admin/staff/stats/').data['on_shift_now'], 1)
         self.assertGreater(stats['avg_tenure_years'], 0)
         self.assertEqual(self.add(shift_start='09:00').status_code, 400)        # end missing / duplicate email
         self.client.patch(f'/api/admin/staff/{uid}/', {'status': 'suspended'}, format='json')

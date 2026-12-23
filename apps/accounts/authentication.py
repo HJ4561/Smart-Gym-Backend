@@ -27,6 +27,12 @@ class PasswordChangeRequired(PermissionDenied):
 
 
 class EnforcingJWTAuthentication(JWTAuthentication):
+    def get_user(self, validated_token):
+        # Look the account up on both sides: the owner signs in from either gym's website or app.
+        from apps.core.sides import all_sides
+        with all_sides():
+            return super().get_user(validated_token)
+
     def authenticate(self, request):
         result = super().authenticate(request)
         if result is None:
@@ -36,10 +42,15 @@ class EnforcingJWTAuthentication(JWTAuthentication):
         from rest_framework.exceptions import AuthenticationFailed
         from apps.core.sides import set_side, side_of_request
         asked = side_of_request(request)
-        if asked and asked != user.side:
-            raise AuthenticationFailed('This account belongs to the other gym. Sign in on its own website.')
-        set_side(user.side)          # everything in this request is the account's side
-        request._request.gym_side = user.side
+        if user.role == 'owner':
+            # The owner owns both gyms: no side for the request (owner endpoints pick one with ?side=).
+            set_side(None)
+            request._request.gym_side = None
+        else:
+            if asked and asked != user.side:
+                raise AuthenticationFailed('This account belongs to the other gym. Sign in on its own website.')
+            set_side(user.side)          # everything in this request is the account's side
+            request._request.gym_side = user.side
         if user.must_change_password and request.path not in ALLOWED_WHILE_PASSWORD_CHANGE_REQUIRED:
             raise PasswordChangeRequired()
         return user, token

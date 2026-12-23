@@ -36,6 +36,7 @@ urlpatterns = [
     path('api/admin/', include((approvals_admin_urls, 'approvals_admin'))),
     path('api/approvals/', include((approvals_staff_urls, 'approvals_staff'))),
     path('api/coach/', include('apps.coach.urls')),
+    path('api/owner/', include('apps.owner.urls')),
     path('api/nutritionist/', include('apps.nutrition.portal_urls')),
 
     # ----- Public site (no auth) -----

@@ -60,6 +60,7 @@ INSTALLED_APPS = [
     'apps.site_content',
     'apps.zatca',
     'apps.approvals',
+    'apps.owner',
 ]
 
 MIDDLEWARE = [
@@ -408,3 +409,6 @@ if not DEBUG:
 # Phone push for notifications (the Smart Gym app), through Expo — apps.notifications.push.
 EXPO_PUSH_ENABLED = config('EXPO_PUSH_ENABLED', default=True, cast=bool)
 EXPO_ACCESS_TOKEN = config('EXPO_ACCESS_TOKEN', default='')   # only if Expo "enhanced push security" is on
+
+# Sign-in knows the two gyms: the owner (both gyms) signs in from either side's site — apps.accounts.backends.
+AUTHENTICATION_BACKENDS = ['apps.accounts.backends.SideAwareModelBackend']

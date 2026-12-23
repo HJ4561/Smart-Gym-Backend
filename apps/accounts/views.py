@@ -3,7 +3,7 @@ from rest_framework.decorators import api_view, permission_classes
 from rest_framework.exceptions import AuthenticationFailed
 from rest_framework.permissions import AllowAny, IsAuthenticated
 from rest_framework.response import Response
-from rest_framework_simplejwt.views import TokenObtainPairView
+from rest_framework_simplejwt.views import TokenObtainPairView, TokenRefreshView
 from rest_framework_simplejwt.tokens import RefreshToken
 
 from datetime import timedelta
@@ -488,3 +488,22 @@ def logout(request):
             {'detail': 'Invalid or expired token.'},
             status=status.HTTP_400_BAD_REQUEST,
         )
+
+class SideAwareTokenRefreshView(TokenRefreshView):
+    """POST /api/auth/refresh/ — the account is looked up on both sides (the owner uses either gym's site),
+    then held to the same rule as every request: other accounts only on their own gym's site."""
+    def post(self, request, *args, **kwargs):
+        from rest_framework_simplejwt.tokens import RefreshToken as RT
+        from apps.core.sides import all_sides, side_of_request
+        try:
+            uid = RT(request.data.get('refresh')).payload.get('user_id')
+        except Exception:   # noqa: BLE001 — invalid/expired: let the normal view answer
+            uid = None
+        if uid is not None:
+            u = User._base_manager.filter(pk=uid).only('role', 'side').first()
+            asked = side_of_request(request)
+            if u and u.role != 'owner' and asked and asked != u.side:
+                return Response({'detail': 'This account belongs to the other gym. Sign in on its own website.'},
+                                status=status.HTTP_401_UNAUTHORIZED)
+        with all_sides():
+            return super().post(request, *args, **kwargs)
