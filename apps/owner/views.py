@@ -1,7 +1,7 @@
 """
 The owner dashboard — both gyms' numbers in one place, read-only.
 
-  GET /api/owner/dashboard/?side=all|male|female
+  GET /api/owner/dashboard/?branch=all|male|female   (the branch switch; see BRANCHES)
 
 Every figure is counted from live records:
   new members      member accounts created in the month (accounts are made when a signup is approved)
@@ -25,7 +25,7 @@ from rest_framework.decorators import api_view, permission_classes
 from rest_framework.response import Response
 
 from apps.core.roles import IsOwner, STAFF_ROLES
-from apps.core.sides import SIDES, all_sides, using_side
+from apps.core.sides import all_sides, using_side
 
 from . import forecast as fc
 
@@ -296,11 +296,19 @@ def side_report(side, today, now, full=True):
         return out
 
 
+# The branches the owner can switch between. Today: the male and the female gym (apps.core.sides).
+# When the gym grows to more branches, this list grows and the apps and websites follow it — they build
+# the branch switch and the side-by-side comparison from it rather than knowing the branches themselves.
+BRANCHES = [{'id': 'male', 'name': 'Male gym', 'name_ar': 'نادي الرجال'},
+            {'id': 'female', 'name': 'Female gym', 'name_ar': 'نادي السيدات'}]
+
+
 @api_view(['GET'])
 @permission_classes([IsOwner])
 def dashboard(request):
-    side = request.query_params.get('side', 'all')
-    if side not in (*SIDES, 'all'):
+    """GET /api/owner/dashboard/?branch=all|<branch id> (?side= is the same thing)."""
+    side = request.query_params.get('branch') or request.query_params.get('side') or 'all'
+    if side not in (*[b['id'] for b in BRANCHES], 'all'):
         side = 'all'
     now = timezone.now()
     today = timezone.localdate()
@@ -309,6 +317,6 @@ def dashboard(request):
                          'in_gym_now': data['visits']['in_gym_now'], 'staff_total': data['staff']['total'],
                          'coaches': data['staff']['coaches'], 'on_shift_now': len(data['staff']['on_shift_now'])})
     if side == 'all':
-        data['by_side'] = {s: side_report(s, today, now, full=False)['kpis'] for s in SIDES}
-    data.update({'side': side, 'generated_at': now, 'currency': 'SAR', 'today': today})
+        data['by_branch'] = {b['id']: side_report(b['id'], today, now, full=False)['kpis'] for b in BRANCHES}
+    data.update({'branch': side, 'branches': BRANCHES, 'generated_at': now, 'currency': 'SAR', 'today': today})
     return Response(data)

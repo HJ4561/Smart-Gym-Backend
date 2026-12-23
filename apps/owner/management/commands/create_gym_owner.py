@@ -5,7 +5,7 @@ either gym's website or app.
     python manage.py create_gym_owner --email owner@example.com --first-name Ahmed
 
 Asks for the password (typed twice, not shown). The owner sets up 2-step verification at first sign-in.
-Refuses an email already used at either gym.
+Refuses an email already used at either gym, and a second owner (there is one owner account).
 """
 import getpass
 
@@ -31,6 +31,9 @@ class Command(BaseCommand):
         msg = email_error(email)
         if msg:
             raise CommandError(msg)
+        current = User._base_manager.filter(role='owner').first()
+        if current:
+            raise CommandError(f'There is already an owner ({current.email}). The gym has one owner account.')
         if User._base_manager.filter(email__iexact=email).exists():
             raise CommandError('This email already has an account (at one of the two gyms).')
         password = getpass.getpass('Password: ')

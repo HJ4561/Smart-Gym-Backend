@@ -142,7 +142,7 @@ class DashboardTests(APITestCase):
         self.client.force_authenticate(self.owner)
 
     def get(self, side):
-        r = self.client.get('/api/owner/dashboard/', {'side': side})
+        r = self.client.get('/api/owner/dashboard/', {'side': side})          # ?side= still works
         self.assertEqual(r.status_code, 200, r.data)
         return r.data
 
@@ -159,12 +159,13 @@ class DashboardTests(APITestCase):
         self.assertEqual(cur['revenue_by_type'], {'subscription': 340.0, 'retail': 50.0})
         self.assertEqual(cur['visits'], 3)
         self.assertEqual(cur['avg_visit_minutes'], 75)
-        self.assertEqual(set(d['by_side']), {'male', 'female'})
+        self.assertEqual(set(d['by_branch']), {'male', 'female'})
+        self.assertEqual([b['id'] for b in d['branches']], ['male', 'female'])
         this_month = d['forecast']['this_month']
         self.assertGreaterEqual(this_month['revenue']['value'], 390.0)          # never below what already happened
         self.assertEqual(this_month['revenue']['so_far'], 390.0)
         self.assertEqual(k['revenue_same_days_last_month'], 0.0)
-        self.assertEqual(d['by_side']['female']['active_members'], 1)
+        self.assertEqual(d['by_branch']['female']['active_members'], 1)
         self.assertEqual(len(d['monthly']), 25)
         self.assertEqual(len(d['forecast']['months']), 12)
         for key in ('new_members', 'renewals', 'not_renewed', 'revenue', 'visits', 'hours_in_gym'):
@@ -177,7 +178,8 @@ class DashboardTests(APITestCase):
         self.assertEqual((m['renewals_this_month'], f['renewals_this_month']), (1, 1))
         lapsed_male = sum(r['not_renewed'] for r in self.get('male')['monthly'])
         self.assertEqual(lapsed_male, 1)
-        self.assertNotIn('by_side', self.get('male'))
+        self.assertNotIn('by_branch', self.get('male'))
+        self.assertEqual(self.client.get('/api/owner/dashboard/', {'branch': 'female'}).data['kpis']['active_members'], 1)
 
     def test_staff_and_shifts(self):
         from apps.staff.models import StaffProfile, StaffShift
